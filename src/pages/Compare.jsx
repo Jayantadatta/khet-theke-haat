@@ -1,100 +1,131 @@
 import { Link, useSearchParams } from "react-router";
-import { MapPin, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, Trophy } from "lucide-react";
 import { useLang, num, label } from "../i18n";
 import { crops, cities, marketsInCity, findJourney, cropById, fairRange, fairStatus } from "../data";
 import { AiBadge, CityPicker, CropIcon, CropPicker, StatusChip } from "../components/ui";
+
+const field =
+  "min-h-12 w-full rounded-lg bg-sheet px-3 text-base font-semibold ring-1 ring-hair outline-none focus:ring-2 focus:ring-tarp-600";
 
 export default function Compare() {
   const { t, lang } = useLang();
   const [params, setParams] = useSearchParams();
   const cityId = cities.some((c) => c.id === params.get("city")) ? params.get("city") : "dhaka";
   const cropId = crops.some((c) => c.id === params.get("crop")) ? params.get("crop") : "begun";
-  const set = (k, v) => {
+  const mkts = marketsInCity(cityId);
+  const set = (patch) => {
     const next = new URLSearchParams(params);
     next.set("city", cityId);
     next.set("crop", cropId);
-    next.set(k, v);
+    for (const [k, v] of Object.entries(patch)) v == null ? next.delete(k) : next.set(k, v);
     setParams(next, { replace: true });
   };
 
   const crop = cropById(cropId);
   const unit = t.units[crop.unit];
-  const [a, b] = marketsInCity(cityId);
   const range = fairRange(cropId, cityId);
-  // Display arithmetic only: compare two literal mock prices.
-  const side = (m) => {
-    const j = findJourney(cropId, m.id);
-    return { m, j, price: j.prices.retailer, status: fairStatus(j.prices.retailer, range) };
-  };
-  const A = side(a);
-  const B = side(b);
-  const diff = Math.abs(A.price - B.price);
-  const best = A.price === B.price ? null : A.price < B.price ? A : B;
-  const other = best === A ? B : A;
-  const savePct = best ? Math.round((diff / other.price) * 100) : 0;
-
   const short = (m) => label(m, lang).split(",")[0];
-  const rows = crops.map((c) => {
-    const pa = findJourney(c.id, a.id).prices.retailer;
-    const pb = findJourney(c.id, b.id).prices.retailer;
-    return { c, pa, pb };
-  });
-  const cheaperAtB = rows.filter((r) => r.pb < r.pa).length;
+  const priceAt = (cId, mId) => findJourney(cId, mId).prices.retailer;
+
+  // Display arithmetic only: sort the literal mock prices of every market in the city.
+  const ranked = mkts
+    .map((m) => {
+      const j = findJourney(cropId, m.id);
+      return { m, j, price: j.prices.retailer, status: fairStatus(j.prices.retailer, range) };
+    })
+    .sort((x, y) => x.price - y.price);
+  const cheapest = ranked[0];
+  const dearest = ranked[ranked.length - 1];
+  const max = dearest.price;
+  const spread = dearest.price - cheapest.price;
+  const spreadPct = spread ? Math.round((spread / dearest.price) * 100) : 0;
+
+  // Which market is cheapest for the most items in this city.
+  const wins = Object.fromEntries(mkts.map((m) => [m.id, 0]));
+  for (const c of crops) {
+    const best = mkts.reduce((b, m) => (priceAt(c.id, m.id) < priceAt(c.id, b.id) ? m : b));
+    wins[best.id] += 1;
+  }
+  const leader = mkts.reduce((b, m) => (wins[m.id] > wins[b.id] ? m : b));
+
+  // Head to head: two markets the shopper picks (default: cheapest vs dearest for this item).
+  const valid = (id) => mkts.some((m) => m.id === id);
+  const aId = valid(params.get("a")) ? params.get("a") : cheapest.m.id;
+  let bId = valid(params.get("b")) ? params.get("b") : dearest.m.id;
+  if (bId === aId) bId = mkts.find((m) => m.id !== aId).id;
+  const a = mkts.find((m) => m.id === aId);
+  const b = mkts.find((m) => m.id === bId);
+  const rows = crops.map((c) => ({ c, pa: priceAt(c.id, a.id), pb: priceAt(c.id, b.id) }));
   const cheaperAtA = rows.filter((r) => r.pa < r.pb).length;
-  const leader = cheaperAtB >= cheaperAtA ? b : a;
+  const cheaperAtB = rows.filter((r) => r.pb < r.pa).length;
 
   return (
     <div>
       {/* the canopy: city and item are chosen under the tarp */}
       <div className="-mx-4 -mt-5 space-y-3 bg-tarp-600 px-4 pb-4 pt-5 text-white lg:mx-0 lg:mt-0 lg:rounded-xl lg:p-6">
         <h1 className="font-display text-[26px] font-extrabold leading-tight sm:text-[32px]">{t.compare.title}</h1>
-        <CityPicker value={cityId} onChange={(v) => set("city", v)} legend={t.compare.city} tone="tarp" cities={cities} />
-        <CropPicker value={cropId} onChange={(v) => set("crop", v)} legend={t.journey.crop} tone="tarp" />
+        <CityPicker value={cityId} onChange={(v) => set({ city: v, a: null, b: null })} legend={t.compare.city} tone="tarp" cities={cities} />
+        <CropPicker value={cropId} onChange={(v) => set({ crop: v })} legend={t.journey.crop} tone="tarp" />
       </div>
 
+      {/* every market in the city, cheapest first */}
       <section className="mt-4 rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)] sm:p-6" aria-live="polite">
-        <h2 className="mb-3 flex items-center gap-2 font-semibold">
+        <h2 className="flex items-center gap-2 font-semibold">
           <CropIcon id={cropId} size={26} /> {label(crop, lang)} · {t.compare.retail} (৳/{unit})
         </h2>
-        <div className="grid grid-cols-2 gap-3">
-          {[A, B].map((s) => {
-            const win = best === s;
+        <p className="mt-1 text-sm text-muted">{t.compare.rankSub(num(mkts.length, lang))}</p>
+
+        <ol className="mt-3 space-y-2">
+          {ranked.map((s, i) => {
+            const win = i === 0 && spread > 0;
+            const extra = s.price - cheapest.price;
             return (
-              <div
-                key={s.m.id}
-                className={`flex flex-col rounded-lg p-3 sm:p-4 ${win ? "bg-fair-50 ring-2 ring-fair" : "bg-ground"}`}
-              >
-                <p className="flex min-h-10 items-start gap-1 text-sm font-semibold leading-tight">
-                  <MapPin size={15} className="mt-0.5 shrink-0" aria-hidden="true" />
-                  {short(s.m)}
-                </p>
-                <p className="font-display mt-1 text-[40px] font-extrabold leading-none sm:text-[48px]">৳{num(s.price, lang)}</p>
-                <p className="mt-1 text-xs text-muted">
-                  {t.compare.farmer}: ৳{num(s.j.prices.farmer, lang)}
-                </p>
-                <div className="mt-2">
-                  <StatusChip status={s.status} compact />
+              <li key={s.m.id} className={`rounded-lg p-3 ${win ? "bg-fair-50 ring-2 ring-fair" : "bg-ground"}`}>
+                <div className="flex items-center gap-3">
+                  <span
+                    className={`font-display grid size-9 shrink-0 place-items-center rounded-md text-lg font-extrabold ${
+                      win ? "bg-fair text-white" : "bg-sheet text-ink ring-1 ring-hair"
+                    }`}
+                  >
+                    {num(i + 1, lang)}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <p className="font-semibold leading-tight">{short(s.m)}</p>
+                    <p className="text-xs text-muted">
+                      {t.compare.farmer}: ৳{num(s.j.prices.farmer, lang)} · {t.priceSrc[s.j.reported ? "report" : "estimate"]}
+                    </p>
+                  </div>
+                  <div className="text-right">
+                    <p className="font-display text-[30px] font-extrabold leading-none sm:text-[36px]">৳{num(s.price, lang)}</p>
+                    <p className={`text-xs font-bold ${extra ? "text-muted" : "text-fair"}`}>
+                      {extra ? `+৳${num(extra, lang)}` : t.compare.lowest}
+                    </p>
+                  </div>
                 </div>
-                {win && (
-                  <p className="mt-3 flex items-center gap-1 font-bold text-fair">
-                    <CheckCircle2 size={18} aria-hidden="true" /> {t.compare.buyHere}
-                  </p>
-                )}
-              </div>
+                {/* bar: this market's price against the dearest in the city */}
+                <div className="mt-2 h-2.5 w-full overflow-hidden rounded-full bg-sheet" aria-hidden="true">
+                  <div
+                    className={`h-full rounded-full ${win ? "bg-fair" : "bg-tarp-600"}`}
+                    style={{ width: `${Math.round((s.price / max) * 100)}%` }}
+                  />
+                </div>
+                <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+                  <StatusChip status={s.status} compact />
+                  {win && (
+                    <span className="flex items-center gap-1 text-sm font-bold text-fair">
+                      <CheckCircle2 size={17} aria-hidden="true" /> {t.compare.buyHere}
+                    </span>
+                  )}
+                </div>
+              </li>
             );
           })}
-        </div>
+        </ol>
+
         <p className="mt-3 text-[15px] font-semibold">
-          {best ? (
-            <>
-              {short(best.m)}: {t.compare.save(num(diff, lang), unit, num(savePct, lang))}
-            </>
-          ) : (
-            t.compare.same
-          )}
-        </p>
-        <p className="mt-1 text-xs text-muted">
-          {[A, B].map((s) => `${short(s.m)}: ${t.priceSrc[s.j.reported ? "report" : "estimate"]}`).join(" · ")}
+          {spread
+            ? t.compare.spread(short(cheapest.m), short(dearest.m), num(spread, lang), unit, num(spreadPct, lang))
+            : t.compare.same}
         </p>
         <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-hair pt-3 text-sm">
           <AiBadge />
@@ -108,23 +139,53 @@ export default function Compare() {
         </div>
       </section>
 
+      {/* the city's overall cheapest market */}
+      <section className="mt-4 flex items-center gap-3 rounded-xl bg-tarp-50 p-4 sm:p-5">
+        <span className="grid size-11 shrink-0 place-items-center rounded-lg bg-tarp-600 text-white">
+          <Trophy size={22} aria-hidden="true" />
+        </span>
+        <p className="text-[15px]">
+          {t.compare.leader(short(leader), num(wins[leader.id], lang), num(crops.length, lang))}
+        </p>
+      </section>
+
+      {/* head to head, item by item */}
       <section className="mt-6" aria-labelledby="all-title">
         <h2 id="all-title" className="font-display text-2xl font-extrabold">{t.compare.allTitle}</h2>
-        <p className="text-sm text-muted">
-          {t.compare.allSub(num(leader === b ? cheaperAtB : cheaperAtA, lang), num(rows.length, lang), short(leader))}
+        <div className="mt-3 grid grid-cols-2 gap-2">
+          {[
+            ["a", a, t.compare.marketA],
+            ["b", b, t.compare.marketB],
+          ].map(([key, m, lbl]) => (
+            <label key={key} className="min-w-0">
+              <span className="mb-1 block text-sm font-semibold text-muted">{lbl}</span>
+              <select value={m.id} onChange={(e) => set({ [key]: e.target.value })} className={field}>
+                {mkts
+                  .filter((x) => x.id === m.id || x.id !== (key === "a" ? b.id : a.id))
+                  .map((x) => (
+                    <option key={x.id} value={x.id}>
+                      {short(x)}
+                    </option>
+                  ))}
+              </select>
+            </label>
+          ))}
+        </div>
+        <p className="mt-2 text-sm text-muted">
+          {t.compare.allSub(short(a), num(cheaperAtA, lang), short(b), num(cheaperAtB, lang), num(rows.length, lang))}
         </p>
         <div className="mt-3 overflow-hidden rounded-xl bg-sheet shadow-[0_1px_3px_rgba(20,30,20,0.08)]">
-          <div className="grid grid-cols-[minmax(0,1fr)_76px_76px] gap-2 border-b border-hair px-4 py-2 text-xs font-bold text-muted sm:grid-cols-[minmax(0,1fr)_120px_120px]">
+          <div className="grid grid-cols-[minmax(0,1fr)_84px_84px] gap-2 border-b border-hair px-4 py-2 text-xs font-bold text-muted sm:grid-cols-[minmax(0,1fr)_140px_140px]">
             <span />
-            <span className="text-right">{short(a)}</span>
-            <span className="text-right">{short(b)}</span>
+            <span className="truncate text-right">{short(a)}</span>
+            <span className="truncate text-right">{short(b)}</span>
           </div>
           <ul className="divide-y divide-hair">
             {rows.map(({ c, pa, pb }) => (
               <li key={c.id}>
                 <Link
-                  to={`/compare?city=${cityId}&crop=${c.id}`}
-                  className={`grid min-h-14 grid-cols-[minmax(0,1fr)_76px_76px] items-center gap-2 px-4 py-2 hover:bg-tarp-50 sm:grid-cols-[minmax(0,1fr)_120px_120px] ${
+                  to={`/compare?city=${cityId}&crop=${c.id}&a=${a.id}&b=${b.id}`}
+                  className={`grid min-h-14 grid-cols-[minmax(0,1fr)_84px_84px] items-center gap-2 px-4 py-2 hover:bg-tarp-50 sm:grid-cols-[minmax(0,1fr)_140px_140px] ${
                     c.id === cropId ? "bg-tarp-50" : ""
                   }`}
                 >
@@ -145,7 +206,10 @@ export default function Compare() {
             ))}
           </ul>
         </div>
-        <Link to={`/journey?crop=${cropId}&market=${best ? best.m.id : a.id}`} className="mt-3 inline-flex min-h-11 items-center gap-1 font-semibold text-tarp-700 hover:underline">
+        <Link
+          to={`/journey?crop=${cropId}&market=${cheapest.m.id}`}
+          className="mt-3 inline-flex min-h-11 items-center gap-1 font-semibold text-tarp-700 hover:underline"
+        >
           {t.home.see} <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </section>

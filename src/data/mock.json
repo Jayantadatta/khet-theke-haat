@@ -180,6 +180,34 @@
       "en": "Laxmipur Bazar, Rajshahi",
       "city": "rajshahi",
       "priceSource": "estimate"
+    },
+    {
+      "id": "jatrabari",
+      "bn": "যাত্রাবাড়ী কাঁচাবাজার, ঢাকা",
+      "en": "Jatrabari Kacha Bazar, Dhaka",
+      "city": "dhaka",
+      "priceSource": "estimate"
+    },
+    {
+      "id": "hatirpool",
+      "bn": "হাতিরপুল বাজার, ঢাকা",
+      "en": "Hatirpool Bazar, Dhaka",
+      "city": "dhaka",
+      "priceSource": "estimate"
+    },
+    {
+      "id": "kazirdewri",
+      "bn": "কাজীর দেউড়ি বাজার, চট্টগ্রাম",
+      "en": "Kazir Dewri Bazar, Chattogram",
+      "city": "ctg",
+      "priceSource": "estimate"
+    },
+    {
+      "id": "binodpur",
+      "bn": "বিনোদপুর বাজার, রাজশাহী",
+      "en": "Binodpur Bazar, Rajshahi",
+      "city": "rajshahi",
+      "priceSource": "estimate"
     }
   ],
   "journeys": [
@@ -254,10 +282,10 @@
       "date": "2026-12-05",
       "reports": 36,
       "prices": {
-        "farmer": 55,
-        "aratdar": 70,
-        "wholesaler": 90,
-        "retailer": 130
+        "farmer": 53,
+        "aratdar": 65,
+        "wholesaler": 85,
+        "retailer": 125
       },
       "reported": false
     },
@@ -267,10 +295,10 @@
       "date": "2026-12-05",
       "reports": 36,
       "prices": {
-        "farmer": 31,
-        "aratdar": 37,
-        "wholesaler": 43,
-        "retailer": 52
+        "farmer": 34,
+        "aratdar": 41,
+        "wholesaler": 46,
+        "retailer": 56
       },
       "reported": false
     },
@@ -293,10 +321,10 @@
       "date": "2026-12-05",
       "reports": 34,
       "prices": {
-        "farmer": 16,
-        "aratdar": 21,
-        "wholesaler": 24,
-        "retailer": 29
+        "farmer": 15,
+        "aratdar": 20,
+        "wholesaler": 23,
+        "retailer": 28
       },
       "reported": false
     },
@@ -306,10 +334,10 @@
       "date": "2026-12-05",
       "reports": 37,
       "prices": {
-        "farmer": 54,
-        "aratdar": 70,
-        "wholesaler": 85,
-        "retailer": 135
+        "farmer": 50,
+        "aratdar": 65,
+        "wholesaler": 80,
+        "retailer": 125
       },
       "reported": false
     },
@@ -332,10 +360,10 @@
       "date": "2026-12-05",
       "reports": 27,
       "prices": {
-        "farmer": 26,
-        "aratdar": 31,
-        "wholesaler": 35,
-        "retailer": 43
+        "farmer": 25,
+        "aratdar": 30,
+        "wholesaler": 34,
+        "retailer": 42
       },
       "reported": false
     },
@@ -360,8 +388,8 @@
       "prices": {
         "farmer": 13,
         "aratdar": 17,
-        "wholesaler": 20,
-        "retailer": 24
+        "wholesaler": 19,
+        "retailer": 23
       },
       "reported": false
     },
@@ -410,10 +438,10 @@
       "date": "2026-12-05",
       "reports": 22,
       "prices": {
-        "farmer": 21,
-        "aratdar": 26,
-        "wholesaler": 33,
-        "retailer": 55
+        "farmer": 22,
+        "aratdar": 27,
+        "wholesaler": 34,
+        "retailer": 57
       },
       "reported": false
     },
@@ -475,10 +503,10 @@
       "date": "2026-12-05",
       "reports": 45,
       "prices": {
-        "farmer": 53,
+        "farmer": 50,
         "aratdar": 70,
-        "wholesaler": 85,
-        "retailer": 125
+        "wholesaler": 80,
+        "retailer": 120
       },
       "reported": false
     },
@@ -488,10 +516,10 @@
       "date": "2026-12-05",
       "reports": 45,
       "prices": {
-        "farmer": 42,
-        "aratdar": 57,
+        "farmer": 44,
+        "aratdar": 59,
         "wholesaler": 70,
-        "retailer": 100
+        "retailer": 105
       },
       "reported": false
     },
@@ -527,10 +555,10 @@
       "date": "2026-12-05",
       "reports": 39,
       "prices": {
-        "farmer": 60,
-        "aratdar": 70,
-        "wholesaler": 85,
-        "retailer": 100
+        "farmer": 54,
+        "aratdar": 65,
+        "wholesaler": 75,
+        "retailer": 90
       },
       "reported": false
     },
@@ -605,10 +633,10 @@
       "date": "2026-12-05",
       "reports": 10,
       "prices": {
-        "farmer": 39,
-        "aratdar": 43,
-        "wholesaler": 46,
-        "retailer": 49
+        "farmer": 38,
+        "aratdar": 42,
+        "wholesaler": 44,
+        "retailer": 47
       },
       "reported": false
     },
@@ -631,10 +659,10 @@
       "date": "2026-12-05",
       "reports": 31,
       "prices": {
-        "farmer": 115,
-        "aratdar": 125,
-        "wholesaler": 135,
-        "retailer": 150
+        "farmer": 110,
+        "aratdar": 120,
+        "wholesaler": 130,
+        "retailer": 145
       },
       "reported": false
     },
@@ -644,10 +672,10 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 95,
-        "aratdar": 105,
-        "wholesaler": 115,
-        "retailer": 125
+        "farmer": 90,
+        "aratdar": 100,
+        "wholesaler": 110,
+        "retailer": 120
       },
       "reported": false
     },
@@ -670,10 +698,10 @@
       "date": "2026-12-05",
       "reports": 14,
       "prices": {
-        "farmer": 265,
-        "aratdar": 300,
-        "wholesaler": 340,
-        "retailer": 410
+        "farmer": 285,
+        "aratdar": 325,
+        "wholesaler": 360,
+        "retailer": 435
       },
       "reported": false
     },
@@ -683,10 +711,10 @@
       "date": "2026-12-05",
       "reports": 33,
       "prices": {
-        "farmer": 220,
-        "aratdar": 250,
-        "wholesaler": 280,
-        "retailer": 340
+        "farmer": 230,
+        "aratdar": 260,
+        "wholesaler": 295,
+        "retailer": 355
       },
       "reported": false
     },
@@ -709,10 +737,10 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 32,
-        "aratdar": 35,
-        "wholesaler": 38,
-        "retailer": 43
+        "farmer": 30,
+        "aratdar": 33,
+        "wholesaler": 36,
+        "retailer": 40
       },
       "reported": false
     },
@@ -722,10 +750,10 @@
       "date": "2026-12-05",
       "reports": 40,
       "prices": {
-        "farmer": 27,
-        "aratdar": 30,
-        "wholesaler": 32,
-        "retailer": 36
+        "farmer": 25,
+        "aratdar": 27,
+        "wholesaler": 29,
+        "retailer": 33
       },
       "reported": false
     },
@@ -748,10 +776,10 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 145,
-        "aratdar": 155,
-        "wholesaler": 165,
-        "retailer": 180
+        "farmer": 155,
+        "aratdar": 170,
+        "wholesaler": 180,
+        "retailer": 195
       },
       "reported": false
     },
@@ -761,10 +789,10 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 120,
-        "aratdar": 130,
-        "wholesaler": 140,
-        "retailer": 150
+        "farmer": 115,
+        "aratdar": 125,
+        "wholesaler": 135,
+        "retailer": 145
       },
       "reported": false
     },
@@ -774,10 +802,10 @@
       "date": "2026-12-05",
       "reports": 26,
       "prices": {
-        "farmer": 48,
-        "aratdar": 60,
-        "wholesaler": 80,
-        "retailer": 115
+        "farmer": 46,
+        "aratdar": 59,
+        "wholesaler": 75,
+        "retailer": 110
       },
       "reported": false
     },
@@ -787,10 +815,10 @@
       "date": "2026-12-05",
       "reports": 24,
       "prices": {
-        "farmer": 57,
-        "aratdar": 75,
-        "wholesaler": 90,
-        "retailer": 135
+        "farmer": 53,
+        "aratdar": 65,
+        "wholesaler": 85,
+        "retailer": 125
       },
       "reported": false
     },
@@ -813,10 +841,10 @@
       "date": "2026-12-05",
       "reports": 24,
       "prices": {
-        "farmer": 28,
-        "aratdar": 34,
-        "wholesaler": 38,
-        "retailer": 47
+        "farmer": 29,
+        "aratdar": 35,
+        "wholesaler": 39,
+        "retailer": 48
       },
       "reported": false
     },
@@ -826,10 +854,10 @@
       "date": "2026-12-05",
       "reports": 15,
       "prices": {
-        "farmer": 32,
-        "aratdar": 39,
-        "wholesaler": 44,
-        "retailer": 54
+        "farmer": 34,
+        "aratdar": 41,
+        "wholesaler": 46,
+        "retailer": 56
       },
       "reported": false
     },
@@ -839,10 +867,10 @@
       "date": "2026-12-05",
       "reports": 22,
       "prices": {
-        "farmer": 25,
-        "aratdar": 30,
-        "wholesaler": 34,
-        "retailer": 41
+        "farmer": 23,
+        "aratdar": 28,
+        "wholesaler": 31,
+        "retailer": 38
       },
       "reported": false
     },
@@ -852,10 +880,10 @@
       "date": "2026-12-05",
       "reports": 29,
       "prices": {
-        "farmer": 43,
-        "aratdar": 51,
-        "wholesaler": 70,
-        "retailer": 95
+        "farmer": 41,
+        "aratdar": 48,
+        "wholesaler": 65,
+        "retailer": 90
       },
       "reported": false
     },
@@ -865,10 +893,10 @@
       "date": "2026-12-05",
       "reports": 22,
       "prices": {
-        "farmer": 50,
-        "aratdar": 59,
-        "wholesaler": 80,
-        "retailer": 110
+        "farmer": 45,
+        "aratdar": 53,
+        "wholesaler": 75,
+        "retailer": 100
       },
       "reported": false
     },
@@ -878,10 +906,10 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 36,
-        "aratdar": 43,
-        "wholesaler": 58,
-        "retailer": 80
+        "farmer": 38,
+        "aratdar": 45,
+        "wholesaler": 60,
+        "retailer": 85
       },
       "reported": false
     },
@@ -891,10 +919,10 @@
       "date": "2026-12-05",
       "reports": 35,
       "prices": {
-        "farmer": 14,
-        "aratdar": 18,
-        "wholesaler": 21,
-        "retailer": 26
+        "farmer": 13,
+        "aratdar": 17,
+        "wholesaler": 20,
+        "retailer": 24
       },
       "reported": false
     },
@@ -904,10 +932,10 @@
       "date": "2026-12-05",
       "reports": 44,
       "prices": {
-        "farmer": 17,
-        "aratdar": 22,
-        "wholesaler": 25,
-        "retailer": 30
+        "farmer": 18,
+        "aratdar": 23,
+        "wholesaler": 26,
+        "retailer": 32
       },
       "reported": false
     },
@@ -943,10 +971,10 @@
       "date": "2026-12-05",
       "reports": 21,
       "prices": {
-        "farmer": 56,
+        "farmer": 58,
         "aratdar": 75,
-        "wholesaler": 90,
-        "retailer": 140
+        "wholesaler": 95,
+        "retailer": 145
       },
       "reported": false
     },
@@ -956,10 +984,10 @@
       "date": "2026-12-05",
       "reports": 36,
       "prices": {
-        "farmer": 42,
-        "aratdar": 55,
-        "wholesaler": 65,
-        "retailer": 105
+        "farmer": 46,
+        "aratdar": 60,
+        "wholesaler": 75,
+        "retailer": 115
       },
       "reported": false
     },
@@ -982,10 +1010,10 @@
       "date": "2026-12-05",
       "reports": 29,
       "prices": {
-        "farmer": 27,
-        "aratdar": 33,
-        "wholesaler": 42,
-        "retailer": 70
+        "farmer": 25,
+        "aratdar": 31,
+        "wholesaler": 39,
+        "retailer": 65
       },
       "reported": false
     },
@@ -995,10 +1023,10 @@
       "date": "2026-12-05",
       "reports": 17,
       "prices": {
-        "farmer": 20,
-        "aratdar": 25,
-        "wholesaler": 32,
-        "retailer": 53
+        "farmer": 21,
+        "aratdar": 26,
+        "wholesaler": 33,
+        "retailer": 56
       },
       "reported": false
     },
@@ -1008,10 +1036,10 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 38,
-        "aratdar": 49,
+        "farmer": 36,
+        "aratdar": 47,
         "wholesaler": 65,
-        "retailer": 95
+        "retailer": 90
       },
       "reported": false
     },
@@ -1021,10 +1049,10 @@
       "date": "2026-12-05",
       "reports": 10,
       "prices": {
-        "farmer": 44,
-        "aratdar": 57,
-        "wholesaler": 75,
-        "retailer": 110
+        "farmer": 46,
+        "aratdar": 60,
+        "wholesaler": 80,
+        "retailer": 115
       },
       "reported": false
     },
@@ -1034,10 +1062,10 @@
       "date": "2026-12-05",
       "reports": 26,
       "prices": {
-        "farmer": 32,
-        "aratdar": 42,
-        "wholesaler": 56,
-        "retailer": 80
+        "farmer": 34,
+        "aratdar": 44,
+        "wholesaler": 60,
+        "retailer": 85
       },
       "reported": false
     },
@@ -1047,10 +1075,10 @@
       "date": "2026-12-05",
       "reports": 25,
       "prices": {
-        "farmer": 46,
-        "aratdar": 60,
-        "wholesaler": 75,
-        "retailer": 110
+        "farmer": 44,
+        "aratdar": 59,
+        "wholesaler": 70,
+        "retailer": 105
       },
       "reported": false
     },
@@ -1087,9 +1115,9 @@
       "reports": 33,
       "prices": {
         "farmer": 65,
-        "aratdar": 75,
+        "aratdar": 80,
         "wholesaler": 90,
-        "retailer": 105
+        "retailer": 110
       },
       "reported": false
     },
@@ -1099,10 +1127,10 @@
       "date": "2026-12-05",
       "reports": 16,
       "prices": {
-        "farmer": 75,
-        "aratdar": 90,
-        "wholesaler": 105,
-        "retailer": 125
+        "farmer": 80,
+        "aratdar": 95,
+        "wholesaler": 110,
+        "retailer": 130
       },
       "reported": false
     },
@@ -1112,10 +1140,10 @@
       "date": "2026-12-05",
       "reports": 28,
       "prices": {
-        "farmer": 57,
+        "farmer": 60,
         "aratdar": 70,
-        "wholesaler": 80,
-        "retailer": 95
+        "wholesaler": 85,
+        "retailer": 100
       },
       "reported": false
     },
@@ -1125,10 +1153,10 @@
       "date": "2026-12-05",
       "reports": 22,
       "prices": {
-        "farmer": 75,
-        "aratdar": 90,
-        "wholesaler": 110,
-        "retailer": 135
+        "farmer": 70,
+        "aratdar": 85,
+        "wholesaler": 105,
+        "retailer": 130
       },
       "reported": false
     },
@@ -1138,10 +1166,10 @@
       "date": "2026-12-05",
       "reports": 26,
       "prices": {
-        "farmer": 85,
-        "aratdar": 105,
-        "wholesaler": 125,
-        "retailer": 155
+        "farmer": 80,
+        "aratdar": 95,
+        "wholesaler": 115,
+        "retailer": 145
       },
       "reported": false
     },
@@ -1154,7 +1182,7 @@
         "farmer": 65,
         "aratdar": 80,
         "wholesaler": 95,
-        "retailer": 115
+        "retailer": 120
       },
       "reported": false
     },
@@ -1190,10 +1218,10 @@
       "date": "2026-12-05",
       "reports": 38,
       "prices": {
-        "farmer": 38,
-        "aratdar": 42,
-        "wholesaler": 44,
-        "retailer": 47
+        "farmer": 36,
+        "aratdar": 40,
+        "wholesaler": 42,
+        "retailer": 45
       },
       "reported": false
     },
@@ -1203,10 +1231,10 @@
       "date": "2026-12-05",
       "reports": 19,
       "prices": {
-        "farmer": 100,
-        "aratdar": 110,
-        "wholesaler": 120,
-        "retailer": 135
+        "farmer": 95,
+        "aratdar": 105,
+        "wholesaler": 115,
+        "retailer": 125
       },
       "reported": false
     },
@@ -1216,10 +1244,10 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 115,
-        "aratdar": 125,
-        "wholesaler": 140,
-        "retailer": 155
+        "farmer": 125,
+        "aratdar": 135,
+        "wholesaler": 150,
+        "retailer": 165
       },
       "reported": false
     },
@@ -1242,10 +1270,10 @@
       "date": "2026-12-05",
       "reports": 51,
       "prices": {
-        "farmer": 240,
-        "aratdar": 275,
-        "wholesaler": 305,
-        "retailer": 370
+        "farmer": 230,
+        "aratdar": 260,
+        "wholesaler": 290,
+        "retailer": 350
       },
       "reported": false
     },
@@ -1255,10 +1283,10 @@
       "date": "2026-12-05",
       "reports": 39,
       "prices": {
-        "farmer": 280,
-        "aratdar": 320,
-        "wholesaler": 355,
-        "retailer": 430
+        "farmer": 300,
+        "aratdar": 340,
+        "wholesaler": 380,
+        "retailer": 460
       },
       "reported": false
     },
@@ -1268,10 +1296,10 @@
       "date": "2026-12-05",
       "reports": 39,
       "prices": {
-        "farmer": 210,
-        "aratdar": 240,
-        "wholesaler": 270,
-        "retailer": 325
+        "farmer": 225,
+        "aratdar": 255,
+        "wholesaler": 285,
+        "retailer": 345
       },
       "reported": false
     },
@@ -1281,10 +1309,10 @@
       "date": "2026-12-05",
       "reports": 33,
       "prices": {
-        "farmer": 29,
-        "aratdar": 32,
-        "wholesaler": 35,
-        "retailer": 39
+        "farmer": 31,
+        "aratdar": 34,
+        "wholesaler": 37,
+        "retailer": 41
       },
       "reported": false
     },
@@ -1307,10 +1335,10 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 26,
-        "aratdar": 28,
-        "wholesaler": 30,
-        "retailer": 34
+        "farmer": 24,
+        "aratdar": 26,
+        "wholesaler": 28,
+        "retailer": 32
       },
       "reported": false
     },
@@ -1320,10 +1348,10 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 130,
-        "aratdar": 140,
-        "wholesaler": 150,
-        "retailer": 165
+        "farmer": 135,
+        "aratdar": 145,
+        "wholesaler": 155,
+        "retailer": 170
       },
       "reported": false
     },
@@ -1333,10 +1361,10 @@
       "date": "2026-12-05",
       "reports": 27,
       "prices": {
-        "farmer": 150,
-        "aratdar": 165,
-        "wholesaler": 175,
-        "retailer": 190
+        "farmer": 140,
+        "aratdar": 150,
+        "wholesaler": 160,
+        "retailer": 175
       },
       "reported": false
     },
@@ -1346,10 +1374,790 @@
       "date": "2026-12-05",
       "reports": 43,
       "prices": {
+        "farmer": 105,
+        "aratdar": 115,
+        "wholesaler": 120,
+        "retailer": 130
+      },
+      "reported": false
+    },
+    {
+      "crop": "begun",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 34,
+      "prices": {
+        "farmer": 50,
+        "aratdar": 65,
+        "wholesaler": 80,
+        "retailer": 120
+      },
+      "reported": false
+    },
+    {
+      "crop": "peyaj",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 28,
+      "prices": {
+        "farmer": 28,
+        "aratdar": 33,
+        "wholesaler": 38,
+        "retailer": 46
+      },
+      "reported": false
+    },
+    {
+      "crop": "kachamorich",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 31,
+      "prices": {
+        "farmer": 41,
+        "aratdar": 48,
+        "wholesaler": 65,
+        "retailer": 90
+      },
+      "reported": false
+    },
+    {
+      "crop": "alu",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 36,
+      "prices": {
+        "farmer": 15,
+        "aratdar": 20,
+        "wholesaler": 23,
+        "retailer": 28
+      },
+      "reported": false
+    },
+    {
+      "crop": "tomato",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 24,
+      "prices": {
+        "farmer": 52,
+        "aratdar": 70,
+        "wholesaler": 85,
+        "retailer": 130
+      },
+      "reported": false
+    },
+    {
+      "crop": "fulkopi",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 20,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 27,
+        "wholesaler": 35,
+        "retailer": 58
+      },
+      "reported": false
+    },
+    {
+      "crop": "lau",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 23,
+      "prices": {
+        "farmer": 42,
+        "aratdar": 55,
+        "wholesaler": 75,
+        "retailer": 105
+      },
+      "reported": false
+    },
+    {
+      "crop": "potol",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 32,
+      "prices": {
+        "farmer": 50,
+        "aratdar": 70,
+        "wholesaler": 80,
+        "retailer": 120
+      },
+      "reported": false
+    },
+    {
+      "crop": "rosun",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 36,
+      "prices": {
+        "farmer": 70,
+        "aratdar": 85,
+        "wholesaler": 100,
+        "retailer": 120
+      },
+      "reported": false
+    },
+    {
+      "crop": "ada",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 8,
+      "prices": {
+        "farmer": 70,
+        "aratdar": 85,
+        "wholesaler": 105,
+        "retailer": 130
+      },
+      "reported": false
+    },
+    {
+      "crop": "chal",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 45,
+        "aratdar": 49,
+        "wholesaler": 53,
+        "retailer": 56
+      },
+      "reported": false
+    },
+    {
+      "crop": "dal",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 19,
+      "prices": {
         "farmer": 110,
         "aratdar": 120,
         "wholesaler": 130,
+        "retailer": 145
+      },
+      "reported": false
+    },
+    {
+      "crop": "rui",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 37,
+      "prices": {
+        "farmer": 265,
+        "aratdar": 300,
+        "wholesaler": 335,
+        "retailer": 405
+      },
+      "reported": false
+    },
+    {
+      "crop": "dim",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 28,
+      "prices": {
+        "farmer": 30,
+        "aratdar": 33,
+        "wholesaler": 36,
+        "retailer": 40
+      },
+      "reported": false
+    },
+    {
+      "crop": "murgi",
+      "market": "jatrabari",
+      "date": "2026-12-05",
+      "reports": 12,
+      "prices": {
+        "farmer": 130,
+        "aratdar": 140,
+        "wholesaler": 150,
+        "retailer": 160
+      },
+      "reported": false
+    },
+    {
+      "crop": "begun",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 16,
+      "prices": {
+        "farmer": 59,
+        "aratdar": 75,
+        "wholesaler": 95,
         "retailer": 140
+      },
+      "reported": false
+    },
+    {
+      "crop": "peyaj",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 10,
+      "prices": {
+        "farmer": 32,
+        "aratdar": 38,
+        "wholesaler": 44,
+        "retailer": 53
+      },
+      "reported": false
+    },
+    {
+      "crop": "kachamorich",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 25,
+      "prices": {
+        "farmer": 50,
+        "aratdar": 59,
+        "wholesaler": 80,
+        "retailer": 110
+      },
+      "reported": false
+    },
+    {
+      "crop": "alu",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 10,
+      "prices": {
+        "farmer": 18,
+        "aratdar": 23,
+        "wholesaler": 26,
+        "retailer": 32
+      },
+      "reported": false
+    },
+    {
+      "crop": "tomato",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 58,
+        "aratdar": 75,
+        "wholesaler": 95,
+        "retailer": 145
+      },
+      "reported": false
+    },
+    {
+      "crop": "fulkopi",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 33,
+      "prices": {
+        "farmer": 30,
+        "aratdar": 38,
+        "wholesaler": 48,
+        "retailer": 80
+      },
+      "reported": false
+    },
+    {
+      "crop": "lau",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 27,
+      "prices": {
+        "farmer": 46,
+        "aratdar": 60,
+        "wholesaler": 80,
+        "retailer": 115
+      },
+      "reported": false
+    },
+    {
+      "crop": "potol",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 14,
+      "prices": {
+        "farmer": 57,
+        "aratdar": 75,
+        "wholesaler": 90,
+        "retailer": 135
+      },
+      "reported": false
+    },
+    {
+      "crop": "rosun",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 35,
+      "prices": {
+        "farmer": 75,
+        "aratdar": 90,
+        "wholesaler": 105,
+        "retailer": 125
+      },
+      "reported": false
+    },
+    {
+      "crop": "ada",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 12,
+      "prices": {
+        "farmer": 95,
+        "aratdar": 115,
+        "wholesaler": 135,
+        "retailer": 170
+      },
+      "reported": false
+    },
+    {
+      "crop": "chal",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 29,
+      "prices": {
+        "farmer": 52,
+        "aratdar": 57,
+        "wholesaler": 60,
+        "retailer": 65
+      },
+      "reported": false
+    },
+    {
+      "crop": "dal",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 23,
+      "prices": {
+        "farmer": 125,
+        "aratdar": 135,
+        "wholesaler": 150,
+        "retailer": 165
+      },
+      "reported": false
+    },
+    {
+      "crop": "rui",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 28,
+      "prices": {
+        "farmer": 265,
+        "aratdar": 300,
+        "wholesaler": 340,
+        "retailer": 410
+      },
+      "reported": false
+    },
+    {
+      "crop": "dim",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 32,
+      "prices": {
+        "farmer": 34,
+        "aratdar": 37,
+        "wholesaler": 40,
+        "retailer": 45
+      },
+      "reported": false
+    },
+    {
+      "crop": "murgi",
+      "market": "hatirpool",
+      "date": "2026-12-05",
+      "reports": 24,
+      "prices": {
+        "farmer": 150,
+        "aratdar": 160,
+        "wholesaler": 170,
+        "retailer": 185
+      },
+      "reported": false
+    },
+    {
+      "crop": "begun",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 16,
+      "prices": {
+        "farmer": 65,
+        "aratdar": 85,
+        "wholesaler": 105,
+        "retailer": 155
+      },
+      "reported": false
+    },
+    {
+      "crop": "peyaj",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 10,
+      "prices": {
+        "farmer": 35,
+        "aratdar": 42,
+        "wholesaler": 48,
+        "retailer": 58
+      },
+      "reported": false
+    },
+    {
+      "crop": "kachamorich",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 19,
+      "prices": {
+        "farmer": 50,
+        "aratdar": 59,
+        "wholesaler": 80,
+        "retailer": 110
+      },
+      "reported": false
+    },
+    {
+      "crop": "alu",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 29,
+      "prices": {
+        "farmer": 17,
+        "aratdar": 22,
+        "wholesaler": 25,
+        "retailer": 30
+      },
+      "reported": false
+    },
+    {
+      "crop": "tomato",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 30,
+      "prices": {
+        "farmer": 56,
+        "aratdar": 75,
+        "wholesaler": 90,
+        "retailer": 140
+      },
+      "reported": false
+    },
+    {
+      "crop": "fulkopi",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 36,
+      "prices": {
+        "farmer": 29,
+        "aratdar": 36,
+        "wholesaler": 45,
+        "retailer": 75
+      },
+      "reported": false
+    },
+    {
+      "crop": "lau",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 16,
+      "prices": {
+        "farmer": 44,
+        "aratdar": 57,
+        "wholesaler": 75,
+        "retailer": 110
+      },
+      "reported": false
+    },
+    {
+      "crop": "potol",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 31,
+      "prices": {
+        "farmer": 55,
+        "aratdar": 75,
+        "wholesaler": 90,
+        "retailer": 130
+      },
+      "reported": false
+    },
+    {
+      "crop": "rosun",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 35,
+      "prices": {
+        "farmer": 80,
+        "aratdar": 95,
+        "wholesaler": 115,
+        "retailer": 135
+      },
+      "reported": false
+    },
+    {
+      "crop": "ada",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 31,
+      "prices": {
+        "farmer": 90,
+        "aratdar": 110,
+        "wholesaler": 130,
+        "retailer": 160
+      },
+      "reported": false
+    },
+    {
+      "crop": "chal",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 10,
+      "prices": {
+        "farmer": 56,
+        "aratdar": 60,
+        "wholesaler": 65,
+        "retailer": 70
+      },
+      "reported": false
+    },
+    {
+      "crop": "dal",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 12,
+      "prices": {
+        "farmer": 115,
+        "aratdar": 125,
+        "wholesaler": 140,
+        "retailer": 155
+      },
+      "reported": false
+    },
+    {
+      "crop": "rui",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 30,
+      "prices": {
+        "farmer": 280,
+        "aratdar": 320,
+        "wholesaler": 355,
+        "retailer": 430
+      },
+      "reported": false
+    },
+    {
+      "crop": "dim",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 21,
+      "prices": {
+        "farmer": 38,
+        "aratdar": 42,
+        "wholesaler": 45,
+        "retailer": 50
+      },
+      "reported": false
+    },
+    {
+      "crop": "murgi",
+      "market": "kazirdewri",
+      "date": "2026-12-05",
+      "reports": 24,
+      "prices": {
+        "farmer": 160,
+        "aratdar": 175,
+        "wholesaler": 185,
+        "retailer": 200
+      },
+      "reported": false
+    },
+    {
+      "crop": "begun",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 30,
+      "prices": {
+        "farmer": 48,
+        "aratdar": 60,
+        "wholesaler": 80,
+        "retailer": 115
+      },
+      "reported": false
+    },
+    {
+      "crop": "peyaj",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 24,
+      "prices": {
+        "farmer": 26,
+        "aratdar": 31,
+        "wholesaler": 36,
+        "retailer": 44
+      },
+      "reported": false
+    },
+    {
+      "crop": "kachamorich",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 36,
+        "aratdar": 43,
+        "wholesaler": 58,
+        "retailer": 80
+      },
+      "reported": false
+    },
+    {
+      "crop": "alu",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 13,
+        "aratdar": 17,
+        "wholesaler": 19,
+        "retailer": 23
+      },
+      "reported": false
+    },
+    {
+      "crop": "tomato",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 8,
+      "prices": {
+        "farmer": 46,
+        "aratdar": 60,
+        "wholesaler": 75,
+        "retailer": 115
+      },
+      "reported": false
+    },
+    {
+      "crop": "fulkopi",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 23,
+      "prices": {
+        "farmer": 21,
+        "aratdar": 26,
+        "wholesaler": 33,
+        "retailer": 54
+      },
+      "reported": false
+    },
+    {
+      "crop": "lau",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 13,
+      "prices": {
+        "farmer": 34,
+        "aratdar": 44,
+        "wholesaler": 60,
+        "retailer": 85
+      },
+      "reported": false
+    },
+    {
+      "crop": "potol",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 15,
+      "prices": {
+        "farmer": 42,
+        "aratdar": 57,
+        "wholesaler": 70,
+        "retailer": 100
+      },
+      "reported": false
+    },
+    {
+      "crop": "rosun",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 19,
+      "prices": {
+        "farmer": 60,
+        "aratdar": 70,
+        "wholesaler": 85,
+        "retailer": 100
+      },
+      "reported": false
+    },
+    {
+      "crop": "ada",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 28,
+      "prices": {
+        "farmer": 70,
+        "aratdar": 85,
+        "wholesaler": 100,
+        "retailer": 125
+      },
+      "reported": false
+    },
+    {
+      "crop": "chal",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 9,
+      "prices": {
+        "farmer": 38,
+        "aratdar": 42,
+        "wholesaler": 44,
+        "retailer": 47
+      },
+      "reported": false
+    },
+    {
+      "crop": "dal",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 100,
+        "aratdar": 110,
+        "wholesaler": 120,
+        "retailer": 130
+      },
+      "reported": false
+    },
+    {
+      "crop": "rui",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 14,
+      "prices": {
+        "farmer": 235,
+        "aratdar": 265,
+        "wholesaler": 300,
+        "retailer": 360
+      },
+      "reported": false
+    },
+    {
+      "crop": "dim",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 35,
+      "prices": {
+        "farmer": 26,
+        "aratdar": 29,
+        "wholesaler": 31,
+        "retailer": 35
+      },
+      "reported": false
+    },
+    {
+      "crop": "murgi",
+      "market": "binodpur",
+      "date": "2026-12-05",
+      "reports": 25,
+      "prices": {
+        "farmer": 130,
+        "aratdar": 140,
+        "wholesaler": 150,
+        "retailer": 160
       },
       "reported": false
     }
@@ -2317,35 +3125,35 @@
   "fairPrices": {
     "begun": {
       "dhaka": {
-        "low": 90,
-        "high": 105,
+        "low": 95,
+        "high": 110,
         "confidence": 75
       },
       "ctg": {
-        "low": 100,
-        "high": 115,
+        "low": 105,
+        "high": 120,
         "confidence": 81
       },
       "rajshahi": {
-        "low": 75,
-        "high": 85,
+        "low": 80,
+        "high": 90,
         "confidence": 77
       }
     },
     "peyaj": {
       "dhaka": {
-        "low": 44,
-        "high": 51,
+        "low": 45,
+        "high": 53,
         "confidence": 76
       },
       "ctg": {
-        "low": 49,
-        "high": 57,
+        "low": 52,
+        "high": 60,
         "confidence": 77
       },
       "rajshahi": {
-        "low": 39,
-        "high": 45,
+        "low": 38,
+        "high": 44,
         "confidence": 85
       }
     },
@@ -2368,25 +3176,25 @@
     },
     "alu": {
       "dhaka": {
-        "low": 25,
-        "high": 29,
+        "low": 26,
+        "high": 30,
         "confidence": 71
       },
       "ctg": {
-        "low": 27,
+        "low": 28,
         "high": 32,
         "confidence": 78
       },
       "rajshahi": {
-        "low": 22,
+        "low": 21,
         "high": 25,
         "confidence": 73
       }
     },
     "tomato": {
       "dhaka": {
-        "low": 90,
-        "high": 105,
+        "low": 95,
+        "high": 110,
         "confidence": 71
       },
       "ctg": {
@@ -2395,32 +3203,32 @@
         "confidence": 89
       },
       "rajshahi": {
-        "low": 75,
-        "high": 90,
+        "low": 80,
+        "high": 95,
         "confidence": 74
       }
     },
     "fulkopi": {
       "dhaka": {
-        "low": 42,
-        "high": 49,
+        "low": 44,
+        "high": 51,
         "confidence": 82
       },
       "ctg": {
-        "low": 45,
+        "low": 46,
         "high": 53,
         "confidence": 72
       },
       "rajshahi": {
-        "low": 36,
-        "high": 42,
+        "low": 37,
+        "high": 43,
         "confidence": 79
       }
     },
     "lau": {
       "dhaka": {
-        "low": 75,
-        "high": 90,
+        "low": 80,
+        "high": 95,
         "confidence": 81
       },
       "ctg": {
@@ -2430,18 +3238,18 @@
       },
       "rajshahi": {
         "low": 65,
-        "high": 75,
+        "high": 80,
         "confidence": 88
       }
     },
     "potol": {
       "dhaka": {
-        "low": 85,
-        "high": 100,
+        "low": 90,
+        "high": 105,
         "confidence": 87
       },
       "ctg": {
-        "low": 100,
+        "low": 95,
         "high": 115,
         "confidence": 87
       },
@@ -2453,13 +3261,13 @@
     },
     "rosun": {
       "dhaka": {
-        "low": 105,
-        "high": 120,
+        "low": 110,
+        "high": 125,
         "confidence": 88
       },
       "ctg": {
-        "low": 115,
-        "high": 135,
+        "low": 120,
+        "high": 140,
         "confidence": 85
       },
       "rajshahi": {
@@ -2470,8 +3278,8 @@
     },
     "ada": {
       "dhaka": {
-        "low": 125,
-        "high": 145,
+        "low": 130,
+        "high": 150,
         "confidence": 70
       },
       "ctg": {
@@ -2481,7 +3289,7 @@
       },
       "rajshahi": {
         "low": 110,
-        "high": 125,
+        "high": 130,
         "confidence": 71
       }
     },
@@ -2492,20 +3300,20 @@
         "confidence": 70
       },
       "ctg": {
-        "low": 65,
-        "high": 75,
+        "low": 70,
+        "high": 80,
         "confidence": 82
       },
       "rajshahi": {
-        "low": 50,
-        "high": 59,
+        "low": 49,
+        "high": 56,
         "confidence": 74
       }
     },
     "dal": {
       "dhaka": {
-        "low": 140,
-        "high": 165,
+        "low": 145,
+        "high": 170,
         "confidence": 84
       },
       "ctg": {
@@ -2521,47 +3329,47 @@
     },
     "rui": {
       "dhaka": {
-        "low": 355,
-        "high": 415,
+        "low": 365,
+        "high": 420,
         "confidence": 74
       },
       "ctg": {
-        "low": 390,
-        "high": 450,
+        "low": 410,
+        "high": 475,
         "confidence": 87
       },
       "rajshahi": {
-        "low": 310,
-        "high": 360,
+        "low": 330,
+        "high": 380,
         "confidence": 74
       }
     },
     "dim": {
       "dhaka": {
-        "low": 41,
-        "high": 47,
+        "low": 42,
+        "high": 49,
         "confidence": 77
       },
       "ctg": {
-        "low": 44,
-        "high": 51,
+        "low": 45,
+        "high": 52,
         "confidence": 87
       },
       "rajshahi": {
-        "low": 35,
-        "high": 40,
+        "low": 33,
+        "high": 38,
         "confidence": 72
       }
     },
     "murgi": {
       "dhaka": {
-        "low": 175,
-        "high": 200,
+        "low": 180,
+        "high": 205,
         "confidence": 79
       },
       "ctg": {
-        "low": 190,
-        "high": 220,
+        "low": 195,
+        "high": 230,
         "confidence": 70
       },
       "rajshahi": {
