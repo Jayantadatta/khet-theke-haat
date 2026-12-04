@@ -6,7 +6,7 @@
 
 **Status: static frontend mockup for Round 1. Backend, database and AI will be built during the official build phase (Dec 11–20).**
 
-Live demo: _add Vercel link here_
+Live demo: https://khet-theke-haat.vercel.app
 
 ## Problem
 In Bangladesh, vegetable prices can rise steeply between the farm and the city market as produce passes through several middlemen: farmer → aratdar (commission agent) → wholesaler (paikar) → retailer/street vendor → consumer. Farmers often sell at a low farm-gate price while consumers pay several times more, and nobody along the chain can see where along the way the money is added. _(Markup figures quoted in our pitch will be cited from verified sources, e.g. the Department of Agricultural Marketing (DAM) and TCB.)_
