@@ -151,7 +151,7 @@
       "bn": "রিয়াজউদ্দিন বাজার, চট্টগ্রাম",
       "en": "Reazuddin Bazar, Chattogram",
       "city": "ctg",
-      "priceSource": "partial"
+      "priceSource": "estimate"
     },
     {
       "id": "shaheb",
@@ -280,12 +280,12 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 59,
-        "aratdar": 70,
-        "wholesaler": 95,
-        "retailer": 130
+        "farmer": 47,
+        "aratdar": 56,
+        "wholesaler": 75,
+        "retailer": 105
       },
-      "reported": true
+      "reported": false
     },
     {
       "crop": "alu",
@@ -709,12 +709,12 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 34,
-        "aratdar": 37,
-        "wholesaler": 40,
-        "retailer": 45
+        "farmer": 32,
+        "aratdar": 35,
+        "wholesaler": 38,
+        "retailer": 43
       },
-      "reported": true
+      "reported": false
     },
     {
       "crop": "dim",
@@ -748,12 +748,12 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 150,
-        "aratdar": 160,
-        "wholesaler": 170,
-        "retailer": 185
+        "farmer": 145,
+        "aratdar": 155,
+        "wholesaler": 165,
+        "retailer": 180
       },
-      "reported": true
+      "reported": false
     },
     {
       "crop": "murgi",
@@ -1709,163 +1709,163 @@
       "series": [
         {
           "date": "2026-11-05",
-          "actual": 48
+          "actual": 38
         },
         {
           "date": "2026-11-06",
-          "actual": 51
+          "actual": 41
         },
         {
           "date": "2026-11-07",
-          "actual": 50
+          "actual": 40
         },
         {
           "date": "2026-11-08",
-          "actual": 46
+          "actual": 37
         },
         {
           "date": "2026-11-09",
-          "actual": 47
+          "actual": 37
         },
         {
           "date": "2026-11-10",
-          "actual": 50
+          "actual": 40
         },
         {
           "date": "2026-11-11",
-          "actual": 53
+          "actual": 42
         },
         {
           "date": "2026-11-12",
-          "actual": 51
+          "actual": 41
         },
         {
           "date": "2026-11-13",
-          "actual": 48
+          "actual": 38
         },
         {
           "date": "2026-11-14",
-          "actual": 47
+          "actual": 37
         },
         {
           "date": "2026-11-15",
-          "actual": 52
+          "actual": 41
         },
         {
           "date": "2026-11-16",
-          "actual": 53
+          "actual": 42
         },
         {
           "date": "2026-11-17",
-          "actual": 52
+          "actual": 41
         },
         {
           "date": "2026-11-18",
-          "actual": 49
+          "actual": 39
         },
         {
           "date": "2026-11-19",
-          "actual": 50
+          "actual": 40
         },
         {
           "date": "2026-11-20",
-          "actual": 53
+          "actual": 42
         },
         {
           "date": "2026-11-21",
-          "actual": 53
+          "actual": 42
         },
         {
           "date": "2026-11-22",
-          "actual": 52
+          "actual": 41
         },
         {
           "date": "2026-11-23",
-          "actual": 49
+          "actual": 39
         },
         {
           "date": "2026-11-24",
-          "actual": 52
+          "actual": 41
         },
         {
           "date": "2026-11-25",
-          "actual": 54
+          "actual": 43
         },
         {
           "date": "2026-11-26",
-          "actual": 56
+          "actual": 45
         },
         {
           "date": "2026-11-27",
-          "actual": 53
+          "actual": 42
         },
         {
           "date": "2026-11-28",
-          "actual": 52
+          "actual": 41
         },
         {
           "date": "2026-11-29",
-          "actual": 53
+          "actual": 42
         },
         {
           "date": "2026-11-30",
-          "actual": 56
+          "actual": 45
         },
         {
           "date": "2026-12-01",
-          "actual": 56
+          "actual": 45
         },
         {
           "date": "2026-12-02",
-          "actual": 53
+          "actual": 42
         },
         {
           "date": "2026-12-03",
-          "actual": 53
+          "actual": 42
         },
         {
           "date": "2026-12-04",
-          "actual": 55
+          "actual": 44
         },
         {
           "date": "2026-12-05",
-          "actual": 59,
-          "forecast": 59
+          "actual": 47,
+          "forecast": 47
         },
         {
           "date": "2026-12-06",
-          "forecast": 56
+          "forecast": 45
         },
         {
           "date": "2026-12-07",
-          "forecast": 58
+          "forecast": 46
         },
         {
           "date": "2026-12-08",
-          "forecast": 59
+          "forecast": 47
         },
         {
           "date": "2026-12-09",
-          "forecast": 61
+          "forecast": 49
         },
         {
           "date": "2026-12-10",
-          "forecast": 57
+          "forecast": 45
         },
         {
           "date": "2026-12-11",
-          "forecast": 53
+          "forecast": 42
         },
         {
           "date": "2026-12-12",
-          "forecast": 53
+          "forecast": 42
         }
       ],
       "best": {
         "date": "2026-12-09",
         "dayBn": "বুধবার",
         "dayEn": "Wednesday",
-        "price": 61
+        "price": 49
       },
       "whyBn": [
         "বৃষ্টির পর ফলন কম",
@@ -2356,8 +2356,8 @@
         "confidence": 87
       },
       "ctg": {
-        "low": 100,
-        "high": 115,
+        "low": 85,
+        "high": 100,
         "confidence": 72
       },
       "rajshahi": {
@@ -2543,8 +2543,8 @@
         "confidence": 77
       },
       "ctg": {
-        "low": 45,
-        "high": 52,
+        "low": 44,
+        "high": 51,
         "confidence": 87
       },
       "rajshahi": {
@@ -2560,8 +2560,8 @@
         "confidence": 79
       },
       "ctg": {
-        "low": 195,
-        "high": 225,
+        "low": 190,
+        "high": 220,
         "confidence": 70
       },
       "rajshahi": {
