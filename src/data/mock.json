@@ -1,0 +1,1188 @@
+{
+  "today": "2026-12-05",
+  "demoNotice": true,
+  "crops": [
+    {
+      "id": "begun",
+      "bn": "বেগুন",
+      "en": "Brinjal",
+      "emoji": "🍆",
+      "sourceBn": "বগুড়া",
+      "sourceEn": "Bogura"
+    },
+    {
+      "id": "peyaj",
+      "bn": "পেঁয়াজ",
+      "en": "Onion",
+      "emoji": "🧅",
+      "sourceBn": "পাবনা",
+      "sourceEn": "Pabna"
+    },
+    {
+      "id": "kachamorich",
+      "bn": "কাঁচামরিচ",
+      "en": "Green chili",
+      "emoji": "🌶️",
+      "sourceBn": "বগুড়া",
+      "sourceEn": "Bogura"
+    },
+    {
+      "id": "alu",
+      "bn": "আলু",
+      "en": "Potato",
+      "emoji": "🥔",
+      "sourceBn": "মুন্সীগঞ্জ",
+      "sourceEn": "Munshiganj"
+    },
+    {
+      "id": "tomato",
+      "bn": "টমেটো",
+      "en": "Tomato",
+      "emoji": "🍅",
+      "sourceBn": "যশোর",
+      "sourceEn": "Jashore"
+    }
+  ],
+  "markets": [
+    {
+      "id": "kawran",
+      "bn": "কারওয়ান বাজার, ঢাকা",
+      "en": "Kawran Bazar, Dhaka"
+    },
+    {
+      "id": "reazuddin",
+      "bn": "রিয়াজউদ্দিন বাজার, চট্টগ্রাম",
+      "en": "Reazuddin Bazar, Chattogram"
+    },
+    {
+      "id": "shaheb",
+      "bn": "সাহেব বাজার, রাজশাহী",
+      "en": "Shaheb Bazar, Rajshahi"
+    }
+  ],
+  "journeys": [
+    {
+      "crop": "begun",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 52,
+      "prices": {
+        "farmer": 20,
+        "aratdar": 26,
+        "wholesaler": 35,
+        "retailer": 60
+      }
+    },
+    {
+      "crop": "peyaj",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 52,
+      "prices": {
+        "farmer": 45,
+        "aratdar": 52,
+        "wholesaler": 60,
+        "retailer": 80
+      }
+    },
+    {
+      "crop": "kachamorich",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 58,
+      "prices": {
+        "farmer": 40,
+        "aratdar": 55,
+        "wholesaler": 70,
+        "retailer": 120
+      }
+    },
+    {
+      "crop": "alu",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 50,
+      "prices": {
+        "farmer": 14,
+        "aratdar": 18,
+        "wholesaler": 22,
+        "retailer": 35
+      }
+    },
+    {
+      "crop": "tomato",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 53,
+      "prices": {
+        "farmer": 25,
+        "aratdar": 32,
+        "wholesaler": 45,
+        "retailer": 80
+      }
+    },
+    {
+      "crop": "begun",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 36,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 28,
+        "wholesaler": 38,
+        "retailer": 65
+      }
+    },
+    {
+      "crop": "peyaj",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 36,
+      "prices": {
+        "farmer": 46,
+        "aratdar": 54,
+        "wholesaler": 62,
+        "retailer": 85
+      }
+    },
+    {
+      "crop": "kachamorich",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 42,
+      "prices": {
+        "farmer": 45,
+        "aratdar": 58,
+        "wholesaler": 75,
+        "retailer": 130
+      }
+    },
+    {
+      "crop": "alu",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 34,
+      "prices": {
+        "farmer": 15,
+        "aratdar": 19,
+        "wholesaler": 24,
+        "retailer": 38
+      }
+    },
+    {
+      "crop": "tomato",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 37,
+      "prices": {
+        "farmer": 28,
+        "aratdar": 35,
+        "wholesaler": 48,
+        "retailer": 85
+      }
+    },
+    {
+      "crop": "begun",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 27,
+      "prices": {
+        "farmer": 18,
+        "aratdar": 22,
+        "wholesaler": 28,
+        "retailer": 45
+      }
+    },
+    {
+      "crop": "peyaj",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 27,
+      "prices": {
+        "farmer": 44,
+        "aratdar": 50,
+        "wholesaler": 56,
+        "retailer": 70
+      }
+    },
+    {
+      "crop": "kachamorich",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 33,
+      "prices": {
+        "farmer": 35,
+        "aratdar": 45,
+        "wholesaler": 55,
+        "retailer": 90
+      }
+    },
+    {
+      "crop": "alu",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 25,
+      "prices": {
+        "farmer": 13,
+        "aratdar": 16,
+        "wholesaler": 19,
+        "retailer": 28
+      }
+    },
+    {
+      "crop": "tomato",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 28,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 28,
+        "wholesaler": 36,
+        "retailer": 60
+      }
+    }
+  ],
+  "forecasts": {
+    "begun": {
+      "market": "kawran",
+      "confidence": 78,
+      "series": [
+        {
+          "date": "2026-11-05",
+          "actual": 21
+        },
+        {
+          "date": "2026-11-06",
+          "actual": 22
+        },
+        {
+          "date": "2026-11-07",
+          "actual": 22
+        },
+        {
+          "date": "2026-11-08",
+          "actual": 21
+        },
+        {
+          "date": "2026-11-09",
+          "actual": 21
+        },
+        {
+          "date": "2026-11-10",
+          "actual": 22
+        },
+        {
+          "date": "2026-11-11",
+          "actual": 23
+        },
+        {
+          "date": "2026-11-12",
+          "actual": 23
+        },
+        {
+          "date": "2026-11-13",
+          "actual": 22
+        },
+        {
+          "date": "2026-11-14",
+          "actual": 22
+        },
+        {
+          "date": "2026-11-15",
+          "actual": 23
+        },
+        {
+          "date": "2026-11-16",
+          "actual": 24
+        },
+        {
+          "date": "2026-11-17",
+          "actual": 24
+        },
+        {
+          "date": "2026-11-18",
+          "actual": 23
+        },
+        {
+          "date": "2026-11-19",
+          "actual": 23
+        },
+        {
+          "date": "2026-11-20",
+          "actual": 25
+        },
+        {
+          "date": "2026-11-21",
+          "actual": 25
+        },
+        {
+          "date": "2026-11-22",
+          "actual": 24
+        },
+        {
+          "date": "2026-11-23",
+          "actual": 23
+        },
+        {
+          "date": "2026-11-24",
+          "actual": 24
+        },
+        {
+          "date": "2026-11-25",
+          "actual": 26
+        },
+        {
+          "date": "2026-11-26",
+          "actual": 26
+        },
+        {
+          "date": "2026-11-27",
+          "actual": 25
+        },
+        {
+          "date": "2026-11-28",
+          "actual": 25
+        },
+        {
+          "date": "2026-11-29",
+          "actual": 26
+        },
+        {
+          "date": "2026-11-30",
+          "actual": 27
+        },
+        {
+          "date": "2026-12-01",
+          "actual": 27
+        },
+        {
+          "date": "2026-12-02",
+          "actual": 26
+        },
+        {
+          "date": "2026-12-03",
+          "actual": 26
+        },
+        {
+          "date": "2026-12-04",
+          "actual": 27
+        },
+        {
+          "date": "2026-12-05",
+          "actual": 28,
+          "forecast": 28
+        },
+        {
+          "date": "2026-12-06",
+          "forecast": 28
+        },
+        {
+          "date": "2026-12-07",
+          "forecast": 29
+        },
+        {
+          "date": "2026-12-08",
+          "forecast": 30
+        },
+        {
+          "date": "2026-12-09",
+          "forecast": 31
+        },
+        {
+          "date": "2026-12-10",
+          "forecast": 32
+        },
+        {
+          "date": "2026-12-11",
+          "forecast": 30
+        },
+        {
+          "date": "2026-12-12",
+          "forecast": 29
+        }
+      ],
+      "best": {
+        "date": "2026-12-10",
+        "dayBn": "বৃহস্পতিবার",
+        "dayEn": "Thursday",
+        "price": 32
+      },
+      "whyBn": [
+        "গত ৩ বছরে ডিসেম্বরের ২য় সপ্তাহে ঢাকায় সরবরাহ কমেছে",
+        "বৃহস্পতিবার কারওয়ান বাজারে পাইকারদের চাহিদা বেশি",
+        "বগুড়ায় শীতের কুয়াশায় তোলা কমার সম্ভাবনা"
+      ],
+      "whyEn": [
+        "Dhaka supply dipped in the 2nd week of December in the last 3 years",
+        "Wholesaler demand at Kawran Bazar peaks on Thursdays",
+        "Winter fog in Bogura may slow harvesting"
+      ]
+    },
+    "peyaj": {
+      "market": "kawran",
+      "confidence": 71,
+      "series": [
+        {
+          "date": "2026-11-05",
+          "actual": 48
+        },
+        {
+          "date": "2026-11-06",
+          "actual": 49
+        },
+        {
+          "date": "2026-11-07",
+          "actual": 49
+        },
+        {
+          "date": "2026-11-08",
+          "actual": 48
+        },
+        {
+          "date": "2026-11-09",
+          "actual": 48
+        },
+        {
+          "date": "2026-11-10",
+          "actual": 49
+        },
+        {
+          "date": "2026-11-11",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-12",
+          "actual": 49
+        },
+        {
+          "date": "2026-11-13",
+          "actual": 49
+        },
+        {
+          "date": "2026-11-14",
+          "actual": 48
+        },
+        {
+          "date": "2026-11-15",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-16",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-17",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-18",
+          "actual": 49
+        },
+        {
+          "date": "2026-11-19",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-20",
+          "actual": 51
+        },
+        {
+          "date": "2026-11-21",
+          "actual": 51
+        },
+        {
+          "date": "2026-11-22",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-23",
+          "actual": 49
+        },
+        {
+          "date": "2026-11-24",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-25",
+          "actual": 51
+        },
+        {
+          "date": "2026-11-26",
+          "actual": 52
+        },
+        {
+          "date": "2026-11-27",
+          "actual": 51
+        },
+        {
+          "date": "2026-11-28",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-29",
+          "actual": 51
+        },
+        {
+          "date": "2026-11-30",
+          "actual": 52
+        },
+        {
+          "date": "2026-12-01",
+          "actual": 52
+        },
+        {
+          "date": "2026-12-02",
+          "actual": 51
+        },
+        {
+          "date": "2026-12-03",
+          "actual": 51
+        },
+        {
+          "date": "2026-12-04",
+          "actual": 52
+        },
+        {
+          "date": "2026-12-05",
+          "actual": 53,
+          "forecast": 53
+        },
+        {
+          "date": "2026-12-06",
+          "forecast": 53
+        },
+        {
+          "date": "2026-12-07",
+          "forecast": 54
+        },
+        {
+          "date": "2026-12-08",
+          "forecast": 56
+        },
+        {
+          "date": "2026-12-09",
+          "forecast": 55
+        },
+        {
+          "date": "2026-12-10",
+          "forecast": 54
+        },
+        {
+          "date": "2026-12-11",
+          "forecast": 53
+        },
+        {
+          "date": "2026-12-12",
+          "forecast": 53
+        }
+      ],
+      "best": {
+        "date": "2026-12-08",
+        "dayBn": "মঙ্গলবার",
+        "dayEn": "Tuesday",
+        "price": 56
+      },
+      "whyBn": [
+        "আমদানি এলসি খোলা কম",
+        "নতুন মুড়িকাটা পেঁয়াজ আসতে আরও ২ সপ্তাহ"
+      ],
+      "whyEn": [
+        "Fewer import LCs opened",
+        "New 'murikata' onion arrives in ~2 weeks"
+      ]
+    },
+    "kachamorich": {
+      "market": "reazuddin",
+      "confidence": 62,
+      "series": [
+        {
+          "date": "2026-11-05",
+          "actual": 52
+        },
+        {
+          "date": "2026-11-06",
+          "actual": 55
+        },
+        {
+          "date": "2026-11-07",
+          "actual": 54
+        },
+        {
+          "date": "2026-11-08",
+          "actual": 50
+        },
+        {
+          "date": "2026-11-09",
+          "actual": 51
+        },
+        {
+          "date": "2026-11-10",
+          "actual": 54
+        },
+        {
+          "date": "2026-11-11",
+          "actual": 58
+        },
+        {
+          "date": "2026-11-12",
+          "actual": 55
+        },
+        {
+          "date": "2026-11-13",
+          "actual": 52
+        },
+        {
+          "date": "2026-11-14",
+          "actual": 51
+        },
+        {
+          "date": "2026-11-15",
+          "actual": 56
+        },
+        {
+          "date": "2026-11-16",
+          "actual": 57
+        },
+        {
+          "date": "2026-11-17",
+          "actual": 56
+        },
+        {
+          "date": "2026-11-18",
+          "actual": 53
+        },
+        {
+          "date": "2026-11-19",
+          "actual": 54
+        },
+        {
+          "date": "2026-11-20",
+          "actual": 58
+        },
+        {
+          "date": "2026-11-21",
+          "actual": 58
+        },
+        {
+          "date": "2026-11-22",
+          "actual": 56
+        },
+        {
+          "date": "2026-11-23",
+          "actual": 53
+        },
+        {
+          "date": "2026-11-24",
+          "actual": 56
+        },
+        {
+          "date": "2026-11-25",
+          "actual": 59
+        },
+        {
+          "date": "2026-11-26",
+          "actual": 61
+        },
+        {
+          "date": "2026-11-27",
+          "actual": 57
+        },
+        {
+          "date": "2026-11-28",
+          "actual": 56
+        },
+        {
+          "date": "2026-11-29",
+          "actual": 58
+        },
+        {
+          "date": "2026-11-30",
+          "actual": 61
+        },
+        {
+          "date": "2026-12-01",
+          "actual": 61
+        },
+        {
+          "date": "2026-12-02",
+          "actual": 57
+        },
+        {
+          "date": "2026-12-03",
+          "actual": 57
+        },
+        {
+          "date": "2026-12-04",
+          "actual": 60
+        },
+        {
+          "date": "2026-12-05",
+          "actual": 64,
+          "forecast": 64
+        },
+        {
+          "date": "2026-12-06",
+          "forecast": 61
+        },
+        {
+          "date": "2026-12-07",
+          "forecast": 63
+        },
+        {
+          "date": "2026-12-08",
+          "forecast": 64
+        },
+        {
+          "date": "2026-12-09",
+          "forecast": 66
+        },
+        {
+          "date": "2026-12-10",
+          "forecast": 62
+        },
+        {
+          "date": "2026-12-11",
+          "forecast": 58
+        },
+        {
+          "date": "2026-12-12",
+          "forecast": 57
+        }
+      ],
+      "best": {
+        "date": "2026-12-09",
+        "dayBn": "বুধবার",
+        "dayEn": "Wednesday",
+        "price": 66
+      },
+      "whyBn": [
+        "বৃষ্টির পর ফলন কম",
+        "চট্টগ্রামে বিয়ের মৌসুমে চাহিদা বেশি"
+      ],
+      "whyEn": [
+        "Lower yield after late rain",
+        "Wedding-season demand in Chattogram"
+      ]
+    },
+    "alu": {
+      "market": "kawran",
+      "confidence": 84,
+      "series": [
+        {
+          "date": "2026-11-05",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-06",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-07",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-08",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-09",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-10",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-11",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-12",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-13",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-14",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-15",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-16",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-17",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-18",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-19",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-20",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-21",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-22",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-23",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-24",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-25",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-26",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-27",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-28",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-29",
+          "actual": 16
+        },
+        {
+          "date": "2026-11-30",
+          "actual": 16
+        },
+        {
+          "date": "2026-12-01",
+          "actual": 16
+        },
+        {
+          "date": "2026-12-02",
+          "actual": 16
+        },
+        {
+          "date": "2026-12-03",
+          "actual": 16
+        },
+        {
+          "date": "2026-12-04",
+          "actual": 16
+        },
+        {
+          "date": "2026-12-05",
+          "actual": 16,
+          "forecast": 16
+        },
+        {
+          "date": "2026-12-06",
+          "forecast": 16
+        },
+        {
+          "date": "2026-12-07",
+          "forecast": 16
+        },
+        {
+          "date": "2026-12-08",
+          "forecast": 17
+        },
+        {
+          "date": "2026-12-09",
+          "forecast": 17
+        },
+        {
+          "date": "2026-12-10",
+          "forecast": 17
+        },
+        {
+          "date": "2026-12-11",
+          "forecast": 18
+        },
+        {
+          "date": "2026-12-12",
+          "forecast": 18
+        }
+      ],
+      "best": {
+        "date": "2026-12-11",
+        "dayBn": "শুক্রবার",
+        "dayEn": "Friday",
+        "price": 18
+      },
+      "whyBn": [
+        "হিমাগারের পুরনো আলু ধীরে বের হচ্ছে",
+        "নতুন আলুর আগে দাম সামান্য বাড়বে"
+      ],
+      "whyEn": [
+        "Cold-storage stock is released slowly",
+        "Small rise expected before the new harvest"
+      ]
+    },
+    "tomato": {
+      "market": "shaheb",
+      "confidence": 74,
+      "series": [
+        {
+          "date": "2026-11-05",
+          "actual": 34
+        },
+        {
+          "date": "2026-11-06",
+          "actual": 35
+        },
+        {
+          "date": "2026-11-07",
+          "actual": 34
+        },
+        {
+          "date": "2026-11-08",
+          "actual": 32
+        },
+        {
+          "date": "2026-11-09",
+          "actual": 32
+        },
+        {
+          "date": "2026-11-10",
+          "actual": 33
+        },
+        {
+          "date": "2026-11-11",
+          "actual": 34
+        },
+        {
+          "date": "2026-11-12",
+          "actual": 33
+        },
+        {
+          "date": "2026-11-13",
+          "actual": 32
+        },
+        {
+          "date": "2026-11-14",
+          "actual": 31
+        },
+        {
+          "date": "2026-11-15",
+          "actual": 32
+        },
+        {
+          "date": "2026-11-16",
+          "actual": 33
+        },
+        {
+          "date": "2026-11-17",
+          "actual": 32
+        },
+        {
+          "date": "2026-11-18",
+          "actual": 31
+        },
+        {
+          "date": "2026-11-19",
+          "actual": 31
+        },
+        {
+          "date": "2026-11-20",
+          "actual": 32
+        },
+        {
+          "date": "2026-11-21",
+          "actual": 32
+        },
+        {
+          "date": "2026-11-22",
+          "actual": 31
+        },
+        {
+          "date": "2026-11-23",
+          "actual": 29
+        },
+        {
+          "date": "2026-11-24",
+          "actual": 30
+        },
+        {
+          "date": "2026-11-25",
+          "actual": 31
+        },
+        {
+          "date": "2026-11-26",
+          "actual": 31
+        },
+        {
+          "date": "2026-11-27",
+          "actual": 29
+        },
+        {
+          "date": "2026-11-28",
+          "actual": 29
+        },
+        {
+          "date": "2026-11-29",
+          "actual": 29
+        },
+        {
+          "date": "2026-11-30",
+          "actual": 30
+        },
+        {
+          "date": "2026-12-01",
+          "actual": 29
+        },
+        {
+          "date": "2026-12-02",
+          "actual": 28
+        },
+        {
+          "date": "2026-12-03",
+          "actual": 28
+        },
+        {
+          "date": "2026-12-04",
+          "actual": 28
+        },
+        {
+          "date": "2026-12-05",
+          "actual": 29,
+          "forecast": 29
+        },
+        {
+          "date": "2026-12-06",
+          "forecast": 28
+        },
+        {
+          "date": "2026-12-07",
+          "forecast": 27
+        },
+        {
+          "date": "2026-12-08",
+          "forecast": 26
+        },
+        {
+          "date": "2026-12-09",
+          "forecast": 25
+        },
+        {
+          "date": "2026-12-10",
+          "forecast": 24
+        },
+        {
+          "date": "2026-12-11",
+          "forecast": 23
+        },
+        {
+          "date": "2026-12-12",
+          "forecast": 22
+        }
+      ],
+      "best": {
+        "date": "2026-12-06",
+        "dayBn": "রবিবার",
+        "dayEn": "Sunday",
+        "price": 28
+      },
+      "whyBn": [
+        "শীতের টমেটোর সরবরাহ দ্রুত বাড়ছে",
+        "দেরি করলে দাম আরও কমতে পারে — তাড়াতাড়ি বিক্রি করুন"
+      ],
+      "whyEn": [
+        "Winter tomato supply is rising fast",
+        "Waiting likely lowers the price — sell soon"
+      ]
+    }
+  },
+  "traders": [
+    {
+      "id": "t1",
+      "nameBn": "সবুজ মাঠ আড়ত",
+      "nameEn": "Sobuj Math Arot",
+      "role": "aratdar",
+      "market": "kawran",
+      "verified": true,
+      "trust": 92,
+      "reports": 214,
+      "markupVsAvg": -4
+    },
+    {
+      "id": "t2",
+      "nameBn": "নদীপাড় সবজি ভান্ডার",
+      "nameEn": "Nodipar Sobji Bhandar",
+      "role": "wholesaler",
+      "market": "kawran",
+      "verified": true,
+      "trust": 88,
+      "reports": 156,
+      "markupVsAvg": 2
+    },
+    {
+      "id": "t3",
+      "nameBn": "গ্রামের হাট কৃষক সমিতি",
+      "nameEn": "Gramer Haat Farmers' Group",
+      "role": "farmer",
+      "market": "shaheb",
+      "verified": true,
+      "trust": 95,
+      "reports": 98,
+      "markupVsAvg": 0
+    },
+    {
+      "id": "t4",
+      "nameBn": "ভোরের বাজার সবজি দোকান",
+      "nameEn": "Bhorer Bazar Veg Shop",
+      "role": "retailer",
+      "market": "reazuddin",
+      "verified": true,
+      "trust": 81,
+      "reports": 73,
+      "markupVsAvg": 6
+    },
+    {
+      "id": "t5",
+      "nameBn": "ডেমো ট্রেডার্স (কাল্পনিক)",
+      "nameEn": "Demo Traders (fictional)",
+      "role": "retailer",
+      "market": "kawran",
+      "verified": false,
+      "trust": 34,
+      "reports": 12,
+      "markupVsAvg": 58,
+      "flag": {
+        "crop": "begun",
+        "reported": 95,
+        "marketAvg": 60,
+        "zScore": 3.4
+      }
+    },
+    {
+      "id": "t6",
+      "nameBn": "মাটির গন্ধ পাইকারি",
+      "nameEn": "Matir Gondho Wholesale",
+      "role": "wholesaler",
+      "market": "shaheb",
+      "verified": false,
+      "trust": 67,
+      "reports": 41,
+      "markupVsAvg": 9
+    }
+  ]
+}
