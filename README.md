@@ -1,6 +1,4 @@
-# Field to Market (FTM) — ক্ষেত থেকে হাট (Khet Theke Haat, "from field to market")
-
-> খামার থেকে প্লেট, প্রতিটি টাকা দৃশ্যমান — *Farm to plate, every taka visible.*
+# Field to Market (FTM) — ক্ষেত থেকে হাট
 
 **Category:** Agriculture · **UN SDG target:** 2.c (also supports 2.3)
 
@@ -61,10 +59,10 @@ Deploys to Vercel with no settings: Vercel detects Vite. `vercel.json` only make
 ## Team
 | Name | Role |
 |------|------|
-| _Member 1_ | _role_ |
-| _Member 2_ | _role_ |
-| _Member 3_ | _role_ |
-| _Member 4_ | _role_ |
+| Apurba | Idea |
+| Fahim | Research |
+| Srabon | Market Analysis |
+| Jayanta | Technical Stuffs |
 
 ## License
 [MIT](LICENSE)
