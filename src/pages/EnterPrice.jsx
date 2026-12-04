@@ -7,7 +7,7 @@ import { CropPicker, PageTitle, ROLE_COLOR, ROLE_ICON, Toast } from "../componen
 const ROLES = ["farmer", "aratdar", "wholesaler", "retailer", "consumer"];
 const EMPTY = { role: "farmer", crop: "begun", market: "kawran", price: "", date: today };
 // What the demo "voice input" fills in. No microphone or speech API is used.
-const VOICE_DEMO = { role: "farmer", crop: "begun", market: "kawran", price: "30", date: today };
+const VOICE_DEMO = { role: "farmer", crop: "begun", market: "kawran", price: "55", date: today };
 
 export default function EnterPrice() {
   const { t, lang } = useLang();

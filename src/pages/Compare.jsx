@@ -93,6 +93,9 @@ export default function Compare() {
             t.compare.same
           )}
         </p>
+        <p className="mt-1 text-xs text-muted">
+          {[A, B].map((s) => `${short(s.m)}: ${t.priceSrc[s.j.reported ? "report" : "estimate"]}`).join(" · ")}
+        </p>
         <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-hair pt-3 text-sm">
           <AiBadge />
           <span>

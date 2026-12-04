@@ -143,37 +143,43 @@
       "id": "kawran",
       "bn": "কারওয়ান বাজার, ঢাকা",
       "en": "Kawran Bazar, Dhaka",
-      "city": "dhaka"
+      "city": "dhaka",
+      "priceSource": "report"
     },
     {
       "id": "reazuddin",
       "bn": "রিয়াজউদ্দিন বাজার, চট্টগ্রাম",
       "en": "Reazuddin Bazar, Chattogram",
-      "city": "ctg"
+      "city": "ctg",
+      "priceSource": "partial"
     },
     {
       "id": "shaheb",
       "bn": "সাহেব বাজার, রাজশাহী",
       "en": "Shaheb Bazar, Rajshahi",
-      "city": "rajshahi"
+      "city": "rajshahi",
+      "priceSource": "partial"
     },
     {
       "id": "mohammadpur",
       "bn": "মোহাম্মদপুর কৃষি মার্কেট, ঢাকা",
       "en": "Mohammadpur Krishi Market, Dhaka",
-      "city": "dhaka"
+      "city": "dhaka",
+      "priceSource": "partial"
     },
     {
       "id": "chawkbazar",
       "bn": "চকবাজার, চট্টগ্রাম",
       "en": "Chawkbazar, Chattogram",
-      "city": "ctg"
+      "city": "ctg",
+      "priceSource": "estimate"
     },
     {
       "id": "laxmipur",
       "bn": "লক্ষ্মীপুর বাজার, রাজশাহী",
       "en": "Laxmipur Bazar, Rajshahi",
-      "city": "rajshahi"
+      "city": "rajshahi",
+      "priceSource": "estimate"
     }
   ],
   "journeys": [
@@ -183,11 +189,12 @@
       "date": "2026-12-05",
       "reports": 52,
       "prices": {
-        "farmer": 20,
-        "aratdar": 26,
-        "wholesaler": 35,
-        "retailer": 60
-      }
+        "farmer": 53,
+        "aratdar": 65,
+        "wholesaler": 85,
+        "retailer": 125
+      },
+      "reported": true
     },
     {
       "crop": "peyaj",
@@ -195,11 +202,12 @@
       "date": "2026-12-05",
       "reports": 52,
       "prices": {
-        "farmer": 45,
-        "aratdar": 52,
-        "wholesaler": 60,
-        "retailer": 80
-      }
+        "farmer": 30,
+        "aratdar": 36,
+        "wholesaler": 41,
+        "retailer": 50
+      },
+      "reported": true
     },
     {
       "crop": "kachamorich",
@@ -207,11 +215,12 @@
       "date": "2026-12-05",
       "reports": 58,
       "prices": {
-        "farmer": 40,
-        "aratdar": 55,
-        "wholesaler": 70,
-        "retailer": 120
-      }
+        "farmer": 45,
+        "aratdar": 53,
+        "wholesaler": 75,
+        "retailer": 100
+      },
+      "reported": true
     },
     {
       "crop": "alu",
@@ -219,11 +228,12 @@
       "date": "2026-12-05",
       "reports": 50,
       "prices": {
-        "farmer": 14,
-        "aratdar": 18,
-        "wholesaler": 22,
-        "retailer": 35
-      }
+        "farmer": 15,
+        "aratdar": 20,
+        "wholesaler": 23,
+        "retailer": 28
+      },
+      "reported": true
     },
     {
       "crop": "tomato",
@@ -231,11 +241,12 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 25,
-        "aratdar": 32,
-        "wholesaler": 45,
-        "retailer": 80
-      }
+        "farmer": 52,
+        "aratdar": 70,
+        "wholesaler": 85,
+        "retailer": 130
+      },
+      "reported": true
     },
     {
       "crop": "begun",
@@ -243,11 +254,12 @@
       "date": "2026-12-05",
       "reports": 36,
       "prices": {
-        "farmer": 22,
-        "aratdar": 28,
-        "wholesaler": 38,
-        "retailer": 65
-      }
+        "farmer": 55,
+        "aratdar": 70,
+        "wholesaler": 90,
+        "retailer": 130
+      },
+      "reported": false
     },
     {
       "crop": "peyaj",
@@ -255,11 +267,12 @@
       "date": "2026-12-05",
       "reports": 36,
       "prices": {
-        "farmer": 46,
-        "aratdar": 54,
-        "wholesaler": 62,
-        "retailer": 85
-      }
+        "farmer": 31,
+        "aratdar": 37,
+        "wholesaler": 43,
+        "retailer": 52
+      },
+      "reported": false
     },
     {
       "crop": "kachamorich",
@@ -267,11 +280,12 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 45,
-        "aratdar": 58,
-        "wholesaler": 75,
+        "farmer": 59,
+        "aratdar": 70,
+        "wholesaler": 95,
         "retailer": 130
-      }
+      },
+      "reported": true
     },
     {
       "crop": "alu",
@@ -279,11 +293,12 @@
       "date": "2026-12-05",
       "reports": 34,
       "prices": {
-        "farmer": 15,
-        "aratdar": 19,
+        "farmer": 16,
+        "aratdar": 21,
         "wholesaler": 24,
-        "retailer": 38
-      }
+        "retailer": 29
+      },
+      "reported": false
     },
     {
       "crop": "tomato",
@@ -291,11 +306,12 @@
       "date": "2026-12-05",
       "reports": 37,
       "prices": {
-        "farmer": 28,
-        "aratdar": 35,
-        "wholesaler": 48,
-        "retailer": 85
-      }
+        "farmer": 54,
+        "aratdar": 70,
+        "wholesaler": 85,
+        "retailer": 135
+      },
+      "reported": false
     },
     {
       "crop": "begun",
@@ -303,11 +319,12 @@
       "date": "2026-12-05",
       "reports": 27,
       "prices": {
-        "farmer": 18,
-        "aratdar": 22,
-        "wholesaler": 28,
-        "retailer": 45
-      }
+        "farmer": 38,
+        "aratdar": 48,
+        "wholesaler": 60,
+        "retailer": 90
+      },
+      "reported": true
     },
     {
       "crop": "peyaj",
@@ -315,11 +332,12 @@
       "date": "2026-12-05",
       "reports": 27,
       "prices": {
-        "farmer": 44,
-        "aratdar": 50,
-        "wholesaler": 56,
-        "retailer": 70
-      }
+        "farmer": 26,
+        "aratdar": 31,
+        "wholesaler": 35,
+        "retailer": 43
+      },
+      "reported": false
     },
     {
       "crop": "kachamorich",
@@ -327,11 +345,12 @@
       "date": "2026-12-05",
       "reports": 33,
       "prices": {
-        "farmer": 35,
+        "farmer": 38,
         "aratdar": 45,
-        "wholesaler": 55,
-        "retailer": 90
-      }
+        "wholesaler": 60,
+        "retailer": 85
+      },
+      "reported": false
     },
     {
       "crop": "alu",
@@ -340,10 +359,11 @@
       "reports": 25,
       "prices": {
         "farmer": 13,
-        "aratdar": 16,
-        "wholesaler": 19,
-        "retailer": 28
-      }
+        "aratdar": 17,
+        "wholesaler": 20,
+        "retailer": 24
+      },
+      "reported": false
     },
     {
       "crop": "tomato",
@@ -351,11 +371,12 @@
       "date": "2026-12-05",
       "reports": 28,
       "prices": {
-        "farmer": 22,
-        "aratdar": 28,
-        "wholesaler": 36,
-        "retailer": 60
-      }
+        "farmer": 44,
+        "aratdar": 57,
+        "wholesaler": 70,
+        "retailer": 110
+      },
+      "reported": false
     },
     {
       "crop": "fulkopi",
@@ -363,11 +384,12 @@
       "date": "2026-12-05",
       "reports": 8,
       "prices": {
-        "farmer": 14,
-        "aratdar": 18,
-        "wholesaler": 24,
-        "retailer": 40
-      }
+        "farmer": 25,
+        "aratdar": 31,
+        "wholesaler": 39,
+        "retailer": 65
+      },
+      "reported": true
     },
     {
       "crop": "fulkopi",
@@ -375,11 +397,12 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 14,
-        "aratdar": 18,
-        "wholesaler": 25,
-        "retailer": 42
-      }
+        "farmer": 25,
+        "aratdar": 31,
+        "wholesaler": 39,
+        "retailer": 65
+      },
+      "reported": false
     },
     {
       "crop": "fulkopi",
@@ -387,11 +410,12 @@
       "date": "2026-12-05",
       "reports": 22,
       "prices": {
-        "farmer": 13,
-        "aratdar": 17,
-        "wholesaler": 22,
-        "retailer": 36
-      }
+        "farmer": 21,
+        "aratdar": 26,
+        "wholesaler": 33,
+        "retailer": 55
+      },
+      "reported": false
     },
     {
       "crop": "lau",
@@ -399,11 +423,12 @@
       "date": "2026-12-05",
       "reports": 18,
       "prices": {
-        "farmer": 22,
-        "aratdar": 28,
-        "wholesaler": 34,
-        "retailer": 55
-      }
+        "farmer": 40,
+        "aratdar": 52,
+        "wholesaler": 70,
+        "retailer": 100
+      },
+      "reported": true
     },
     {
       "crop": "lau",
@@ -411,11 +436,12 @@
       "date": "2026-12-05",
       "reports": 44,
       "prices": {
-        "farmer": 22,
-        "aratdar": 29,
-        "wholesaler": 35,
-        "retailer": 58
-      }
+        "farmer": 42,
+        "aratdar": 55,
+        "wholesaler": 75,
+        "retailer": 105
+      },
+      "reported": false
     },
     {
       "crop": "lau",
@@ -423,11 +449,12 @@
       "date": "2026-12-05",
       "reports": 34,
       "prices": {
-        "farmer": 20,
-        "aratdar": 26,
-        "wholesaler": 31,
-        "retailer": 50
-      }
+        "farmer": 34,
+        "aratdar": 44,
+        "wholesaler": 60,
+        "retailer": 85
+      },
+      "reported": false
     },
     {
       "crop": "potol",
@@ -435,11 +462,12 @@
       "date": "2026-12-05",
       "reports": 24,
       "prices": {
-        "farmer": 28,
-        "aratdar": 34,
-        "wholesaler": 42,
-        "retailer": 65
-      }
+        "farmer": 50,
+        "aratdar": 70,
+        "wholesaler": 80,
+        "retailer": 120
+      },
+      "reported": true
     },
     {
       "crop": "potol",
@@ -447,11 +475,12 @@
       "date": "2026-12-05",
       "reports": 45,
       "prices": {
-        "farmer": 29,
-        "aratdar": 35,
-        "wholesaler": 43,
-        "retailer": 68
-      }
+        "farmer": 53,
+        "aratdar": 70,
+        "wholesaler": 85,
+        "retailer": 125
+      },
+      "reported": false
     },
     {
       "crop": "potol",
@@ -459,11 +488,12 @@
       "date": "2026-12-05",
       "reports": 45,
       "prices": {
-        "farmer": 26,
-        "aratdar": 32,
-        "wholesaler": 38,
-        "retailer": 59
-      }
+        "farmer": 42,
+        "aratdar": 57,
+        "wholesaler": 70,
+        "retailer": 100
+      },
+      "reported": false
     },
     {
       "crop": "rosun",
@@ -471,11 +501,12 @@
       "date": "2026-12-05",
       "reports": 35,
       "prices": {
-        "farmer": 120,
-        "aratdar": 140,
-        "wholesaler": 165,
-        "retailer": 220
-      }
+        "farmer": 70,
+        "aratdar": 85,
+        "wholesaler": 95,
+        "retailer": 115
+      },
+      "reported": true
     },
     {
       "crop": "rosun",
@@ -483,11 +514,12 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 122,
-        "aratdar": 143,
-        "wholesaler": 171,
-        "retailer": 231
-      }
+        "farmer": 70,
+        "aratdar": 85,
+        "wholesaler": 100,
+        "retailer": 120
+      },
+      "reported": false
     },
     {
       "crop": "rosun",
@@ -495,11 +527,12 @@
       "date": "2026-12-05",
       "reports": 39,
       "prices": {
-        "farmer": 112,
-        "aratdar": 130,
-        "wholesaler": 151,
-        "retailer": 198
-      }
+        "farmer": 60,
+        "aratdar": 70,
+        "wholesaler": 85,
+        "retailer": 100
+      },
+      "reported": false
     },
     {
       "crop": "ada",
@@ -507,11 +540,12 @@
       "date": "2026-12-05",
       "reports": 48,
       "prices": {
-        "farmer": 110,
-        "aratdar": 130,
-        "wholesaler": 150,
-        "retailer": 200
-      }
+        "farmer": 80,
+        "aratdar": 95,
+        "wholesaler": 115,
+        "retailer": 145
+      },
+      "reported": true
     },
     {
       "crop": "ada",
@@ -519,11 +553,12 @@
       "date": "2026-12-05",
       "reports": 20,
       "prices": {
-        "farmer": 112,
-        "aratdar": 133,
-        "wholesaler": 155,
-        "retailer": 210
-      }
+        "farmer": 85,
+        "aratdar": 100,
+        "wholesaler": 120,
+        "retailer": 150
+      },
+      "reported": false
     },
     {
       "crop": "ada",
@@ -531,11 +566,12 @@
       "date": "2026-12-05",
       "reports": 26,
       "prices": {
-        "farmer": 102,
-        "aratdar": 121,
-        "wholesaler": 137,
-        "retailer": 180
-      }
+        "farmer": 70,
+        "aratdar": 85,
+        "wholesaler": 100,
+        "retailer": 125
+      },
+      "reported": false
     },
     {
       "crop": "chal",
@@ -543,11 +579,12 @@
       "date": "2026-12-05",
       "reports": 43,
       "prices": {
-        "farmer": 44,
-        "aratdar": 47,
-        "wholesaler": 50,
-        "retailer": 56
-      }
+        "farmer": 46,
+        "aratdar": 51,
+        "wholesaler": 54,
+        "retailer": 58
+      },
+      "reported": true
     },
     {
       "crop": "chal",
@@ -555,11 +592,12 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 45,
-        "aratdar": 48,
-        "wholesaler": 52,
-        "retailer": 59
-      }
+        "farmer": 48,
+        "aratdar": 53,
+        "wholesaler": 56,
+        "retailer": 60
+      },
+      "reported": false
     },
     {
       "crop": "chal",
@@ -567,11 +605,12 @@
       "date": "2026-12-05",
       "reports": 10,
       "prices": {
-        "farmer": 41,
-        "aratdar": 44,
+        "farmer": 39,
+        "aratdar": 43,
         "wholesaler": 46,
-        "retailer": 50
-      }
+        "retailer": 49
+      },
+      "reported": false
     },
     {
       "crop": "dal",
@@ -579,11 +618,12 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 85,
-        "aratdar": 92,
-        "wholesaler": 100,
-        "retailer": 115
-      }
+        "farmer": 110,
+        "aratdar": 120,
+        "wholesaler": 130,
+        "retailer": 145
+      },
+      "reported": true
     },
     {
       "crop": "dal",
@@ -591,11 +631,12 @@
       "date": "2026-12-05",
       "reports": 31,
       "prices": {
-        "farmer": 87,
-        "aratdar": 94,
-        "wholesaler": 104,
-        "retailer": 121
-      }
+        "farmer": 115,
+        "aratdar": 125,
+        "wholesaler": 135,
+        "retailer": 150
+      },
+      "reported": false
     },
     {
       "crop": "dal",
@@ -603,11 +644,12 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 79,
-        "aratdar": 86,
-        "wholesaler": 92,
-        "retailer": 104
-      }
+        "farmer": 95,
+        "aratdar": 105,
+        "wholesaler": 115,
+        "retailer": 125
+      },
+      "reported": false
     },
     {
       "crop": "rui",
@@ -615,11 +657,12 @@
       "date": "2026-12-05",
       "reports": 48,
       "prices": {
-        "farmer": 240,
-        "aratdar": 265,
-        "wholesaler": 290,
-        "retailer": 360
-      }
+        "farmer": 260,
+        "aratdar": 295,
+        "wholesaler": 330,
+        "retailer": 400
+      },
+      "reported": true
     },
     {
       "crop": "rui",
@@ -627,11 +670,12 @@
       "date": "2026-12-05",
       "reports": 14,
       "prices": {
-        "farmer": 245,
-        "aratdar": 270,
-        "wholesaler": 300,
-        "retailer": 378
-      }
+        "farmer": 265,
+        "aratdar": 300,
+        "wholesaler": 340,
+        "retailer": 410
+      },
+      "reported": false
     },
     {
       "crop": "rui",
@@ -639,11 +683,12 @@
       "date": "2026-12-05",
       "reports": 33,
       "prices": {
-        "farmer": 223,
-        "aratdar": 246,
-        "wholesaler": 265,
-        "retailer": 324
-      }
+        "farmer": 220,
+        "aratdar": 250,
+        "wholesaler": 280,
+        "retailer": 340
+      },
+      "reported": false
     },
     {
       "crop": "dim",
@@ -651,11 +696,12 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 36,
-        "aratdar": 39,
-        "wholesaler": 42,
-        "retailer": 50
-      }
+        "farmer": 32,
+        "aratdar": 35,
+        "wholesaler": 38,
+        "retailer": 42
+      },
+      "reported": true
     },
     {
       "crop": "dim",
@@ -663,11 +709,12 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 37,
-        "aratdar": 40,
-        "wholesaler": 43,
-        "retailer": 53
-      }
+        "farmer": 34,
+        "aratdar": 37,
+        "wholesaler": 40,
+        "retailer": 45
+      },
+      "reported": true
     },
     {
       "crop": "dim",
@@ -675,11 +722,12 @@
       "date": "2026-12-05",
       "reports": 40,
       "prices": {
-        "farmer": 33,
-        "aratdar": 36,
-        "wholesaler": 38,
-        "retailer": 45
-      }
+        "farmer": 27,
+        "aratdar": 30,
+        "wholesaler": 32,
+        "retailer": 36
+      },
+      "reported": false
     },
     {
       "crop": "murgi",
@@ -687,11 +735,12 @@
       "date": "2026-12-05",
       "reports": 36,
       "prices": {
-        "farmer": 150,
-        "aratdar": 160,
-        "wholesaler": 170,
-        "retailer": 195
-      }
+        "farmer": 140,
+        "aratdar": 150,
+        "wholesaler": 160,
+        "retailer": 175
+      },
+      "reported": true
     },
     {
       "crop": "murgi",
@@ -699,11 +748,12 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 153,
-        "aratdar": 163,
-        "wholesaler": 176,
-        "retailer": 205
-      }
+        "farmer": 150,
+        "aratdar": 160,
+        "wholesaler": 170,
+        "retailer": 185
+      },
+      "reported": true
     },
     {
       "crop": "murgi",
@@ -711,11 +761,12 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 140,
-        "aratdar": 149,
-        "wholesaler": 156,
-        "retailer": 176
-      }
+        "farmer": 120,
+        "aratdar": 130,
+        "wholesaler": 140,
+        "retailer": 150
+      },
+      "reported": false
     },
     {
       "crop": "begun",
@@ -723,11 +774,12 @@
       "date": "2026-12-05",
       "reports": 26,
       "prices": {
-        "farmer": 20,
-        "aratdar": 26,
-        "wholesaler": 33,
-        "retailer": 54
-      }
+        "farmer": 48,
+        "aratdar": 60,
+        "wholesaler": 80,
+        "retailer": 115
+      },
+      "reported": false
     },
     {
       "crop": "begun",
@@ -735,11 +787,12 @@
       "date": "2026-12-05",
       "reports": 24,
       "prices": {
-        "farmer": 22,
-        "aratdar": 28,
-        "wholesaler": 39,
-        "retailer": 70
-      }
+        "farmer": 57,
+        "aratdar": 75,
+        "wholesaler": 90,
+        "retailer": 135
+      },
+      "reported": false
     },
     {
       "crop": "begun",
@@ -747,11 +800,12 @@
       "date": "2026-12-05",
       "reports": 49,
       "prices": {
-        "farmer": 18,
-        "aratdar": 22,
-        "wholesaler": 27,
-        "retailer": 42
-      }
+        "farmer": 42,
+        "aratdar": 54,
+        "wholesaler": 70,
+        "retailer": 100
+      },
+      "reported": false
     },
     {
       "crop": "peyaj",
@@ -759,11 +813,12 @@
       "date": "2026-12-05",
       "reports": 24,
       "prices": {
-        "farmer": 45,
-        "aratdar": 52,
-        "wholesaler": 57,
-        "retailer": 72
-      }
+        "farmer": 28,
+        "aratdar": 34,
+        "wholesaler": 38,
+        "retailer": 47
+      },
+      "reported": false
     },
     {
       "crop": "peyaj",
@@ -771,11 +826,12 @@
       "date": "2026-12-05",
       "reports": 15,
       "prices": {
-        "farmer": 46,
-        "aratdar": 54,
-        "wholesaler": 64,
-        "retailer": 91
-      }
+        "farmer": 32,
+        "aratdar": 39,
+        "wholesaler": 44,
+        "retailer": 54
+      },
+      "reported": false
     },
     {
       "crop": "peyaj",
@@ -783,11 +839,12 @@
       "date": "2026-12-05",
       "reports": 22,
       "prices": {
-        "farmer": 44,
-        "aratdar": 50,
-        "wholesaler": 54,
-        "retailer": 66
-      }
+        "farmer": 25,
+        "aratdar": 30,
+        "wholesaler": 34,
+        "retailer": 41
+      },
+      "reported": false
     },
     {
       "crop": "kachamorich",
@@ -795,11 +852,12 @@
       "date": "2026-12-05",
       "reports": 29,
       "prices": {
-        "farmer": 40,
-        "aratdar": 55,
-        "wholesaler": 67,
-        "retailer": 108
-      }
+        "farmer": 43,
+        "aratdar": 51,
+        "wholesaler": 70,
+        "retailer": 95
+      },
+      "reported": false
     },
     {
       "crop": "kachamorich",
@@ -807,11 +865,12 @@
       "date": "2026-12-05",
       "reports": 22,
       "prices": {
-        "farmer": 45,
-        "aratdar": 58,
-        "wholesaler": 78,
-        "retailer": 139
-      }
+        "farmer": 50,
+        "aratdar": 59,
+        "wholesaler": 80,
+        "retailer": 110
+      },
+      "reported": false
     },
     {
       "crop": "kachamorich",
@@ -819,11 +878,12 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 35,
-        "aratdar": 45,
-        "wholesaler": 53,
-        "retailer": 85
-      }
+        "farmer": 36,
+        "aratdar": 43,
+        "wholesaler": 58,
+        "retailer": 80
+      },
+      "reported": false
     },
     {
       "crop": "alu",
@@ -834,8 +894,9 @@
         "farmer": 14,
         "aratdar": 18,
         "wholesaler": 21,
-        "retailer": 32
-      }
+        "retailer": 26
+      },
+      "reported": false
     },
     {
       "crop": "alu",
@@ -843,11 +904,12 @@
       "date": "2026-12-05",
       "reports": 44,
       "prices": {
-        "farmer": 15,
-        "aratdar": 19,
+        "farmer": 17,
+        "aratdar": 22,
         "wholesaler": 25,
-        "retailer": 41
-      }
+        "retailer": 30
+      },
+      "reported": false
     },
     {
       "crop": "alu",
@@ -856,10 +918,11 @@
       "reports": 51,
       "prices": {
         "farmer": 13,
-        "aratdar": 16,
-        "wholesaler": 18,
-        "retailer": 26
-      }
+        "aratdar": 17,
+        "wholesaler": 19,
+        "retailer": 23
+      },
+      "reported": false
     },
     {
       "crop": "tomato",
@@ -867,11 +930,12 @@
       "date": "2026-12-05",
       "reports": 10,
       "prices": {
-        "farmer": 25,
-        "aratdar": 32,
-        "wholesaler": 43,
-        "retailer": 72
-      }
+        "farmer": 48,
+        "aratdar": 60,
+        "wholesaler": 75,
+        "retailer": 120
+      },
+      "reported": false
     },
     {
       "crop": "tomato",
@@ -879,11 +943,12 @@
       "date": "2026-12-05",
       "reports": 21,
       "prices": {
-        "farmer": 28,
-        "aratdar": 35,
-        "wholesaler": 50,
-        "retailer": 91
-      }
+        "farmer": 56,
+        "aratdar": 75,
+        "wholesaler": 90,
+        "retailer": 140
+      },
+      "reported": false
     },
     {
       "crop": "tomato",
@@ -891,11 +956,12 @@
       "date": "2026-12-05",
       "reports": 36,
       "prices": {
-        "farmer": 22,
-        "aratdar": 28,
-        "wholesaler": 35,
-        "retailer": 56
-      }
+        "farmer": 42,
+        "aratdar": 55,
+        "wholesaler": 65,
+        "retailer": 105
+      },
+      "reported": false
     },
     {
       "crop": "fulkopi",
@@ -903,11 +969,12 @@
       "date": "2026-12-05",
       "reports": 33,
       "prices": {
-        "farmer": 14,
-        "aratdar": 18,
-        "wholesaler": 23,
-        "retailer": 36
-      }
+        "farmer": 23,
+        "aratdar": 29,
+        "wholesaler": 36,
+        "retailer": 60
+      },
+      "reported": false
     },
     {
       "crop": "fulkopi",
@@ -915,11 +982,12 @@
       "date": "2026-12-05",
       "reports": 29,
       "prices": {
-        "farmer": 14,
-        "aratdar": 18,
-        "wholesaler": 26,
-        "retailer": 45
-      }
+        "farmer": 27,
+        "aratdar": 33,
+        "wholesaler": 42,
+        "retailer": 70
+      },
+      "reported": false
     },
     {
       "crop": "fulkopi",
@@ -927,11 +995,12 @@
       "date": "2026-12-05",
       "reports": 17,
       "prices": {
-        "farmer": 13,
-        "aratdar": 17,
-        "wholesaler": 21,
-        "retailer": 34
-      }
+        "farmer": 20,
+        "aratdar": 25,
+        "wholesaler": 32,
+        "retailer": 53
+      },
+      "reported": false
     },
     {
       "crop": "lau",
@@ -939,11 +1008,12 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 22,
-        "aratdar": 28,
-        "wholesaler": 32,
-        "retailer": 50
-      }
+        "farmer": 38,
+        "aratdar": 49,
+        "wholesaler": 65,
+        "retailer": 95
+      },
+      "reported": false
     },
     {
       "crop": "lau",
@@ -951,11 +1021,12 @@
       "date": "2026-12-05",
       "reports": 10,
       "prices": {
-        "farmer": 22,
-        "aratdar": 29,
-        "wholesaler": 36,
-        "retailer": 62
-      }
+        "farmer": 44,
+        "aratdar": 57,
+        "wholesaler": 75,
+        "retailer": 110
+      },
+      "reported": false
     },
     {
       "crop": "lau",
@@ -963,11 +1034,12 @@
       "date": "2026-12-05",
       "reports": 26,
       "prices": {
-        "farmer": 20,
-        "aratdar": 26,
-        "wholesaler": 30,
-        "retailer": 47
-      }
+        "farmer": 32,
+        "aratdar": 42,
+        "wholesaler": 56,
+        "retailer": 80
+      },
+      "reported": false
     },
     {
       "crop": "potol",
@@ -975,11 +1047,12 @@
       "date": "2026-12-05",
       "reports": 25,
       "prices": {
-        "farmer": 28,
-        "aratdar": 34,
-        "wholesaler": 40,
-        "retailer": 59
-      }
+        "farmer": 46,
+        "aratdar": 60,
+        "wholesaler": 75,
+        "retailer": 110
+      },
+      "reported": false
     },
     {
       "crop": "potol",
@@ -987,11 +1060,12 @@
       "date": "2026-12-05",
       "reports": 41,
       "prices": {
-        "farmer": 29,
-        "aratdar": 35,
-        "wholesaler": 45,
-        "retailer": 73
-      }
+        "farmer": 55,
+        "aratdar": 75,
+        "wholesaler": 90,
+        "retailer": 130
+      },
+      "reported": false
     },
     {
       "crop": "potol",
@@ -999,11 +1073,12 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 26,
-        "aratdar": 32,
-        "wholesaler": 37,
-        "retailer": 55
-      }
+        "farmer": 40,
+        "aratdar": 54,
+        "wholesaler": 65,
+        "retailer": 95
+      },
+      "reported": false
     },
     {
       "crop": "rosun",
@@ -1011,11 +1086,12 @@
       "date": "2026-12-05",
       "reports": 33,
       "prices": {
-        "farmer": 120,
-        "aratdar": 140,
-        "wholesaler": 157,
-        "retailer": 198
-      }
+        "farmer": 65,
+        "aratdar": 75,
+        "wholesaler": 90,
+        "retailer": 105
+      },
+      "reported": false
     },
     {
       "crop": "rosun",
@@ -1023,11 +1099,12 @@
       "date": "2026-12-05",
       "reports": 16,
       "prices": {
-        "farmer": 122,
-        "aratdar": 143,
-        "wholesaler": 177,
-        "retailer": 247
-      }
+        "farmer": 75,
+        "aratdar": 90,
+        "wholesaler": 105,
+        "retailer": 125
+      },
+      "reported": false
     },
     {
       "crop": "rosun",
@@ -1035,11 +1112,12 @@
       "date": "2026-12-05",
       "reports": 28,
       "prices": {
-        "farmer": 112,
-        "aratdar": 130,
-        "wholesaler": 146,
-        "retailer": 186
-      }
+        "farmer": 57,
+        "aratdar": 70,
+        "wholesaler": 80,
+        "retailer": 95
+      },
+      "reported": false
     },
     {
       "crop": "ada",
@@ -1047,11 +1125,12 @@
       "date": "2026-12-05",
       "reports": 22,
       "prices": {
-        "farmer": 110,
-        "aratdar": 130,
-        "wholesaler": 143,
-        "retailer": 180
-      }
+        "farmer": 75,
+        "aratdar": 90,
+        "wholesaler": 110,
+        "retailer": 135
+      },
+      "reported": false
     },
     {
       "crop": "ada",
@@ -1059,11 +1138,12 @@
       "date": "2026-12-05",
       "reports": 26,
       "prices": {
-        "farmer": 112,
-        "aratdar": 133,
-        "wholesaler": 160,
-        "retailer": 225
-      }
+        "farmer": 85,
+        "aratdar": 105,
+        "wholesaler": 125,
+        "retailer": 155
+      },
+      "reported": false
     },
     {
       "crop": "ada",
@@ -1071,11 +1151,12 @@
       "date": "2026-12-05",
       "reports": 29,
       "prices": {
-        "farmer": 102,
-        "aratdar": 121,
-        "wholesaler": 133,
-        "retailer": 169
-      }
+        "farmer": 65,
+        "aratdar": 80,
+        "wholesaler": 95,
+        "retailer": 115
+      },
+      "reported": false
     },
     {
       "crop": "chal",
@@ -1083,11 +1164,12 @@
       "date": "2026-12-05",
       "reports": 24,
       "prices": {
-        "farmer": 44,
-        "aratdar": 47,
-        "wholesaler": 48,
-        "retailer": 50
-      }
+        "farmer": 45,
+        "aratdar": 49,
+        "wholesaler": 53,
+        "retailer": 56
+      },
+      "reported": true
     },
     {
       "crop": "chal",
@@ -1095,11 +1177,12 @@
       "date": "2026-12-05",
       "reports": 34,
       "prices": {
-        "farmer": 45,
-        "aratdar": 48,
-        "wholesaler": 54,
-        "retailer": 63
-      }
+        "farmer": 52,
+        "aratdar": 57,
+        "wholesaler": 60,
+        "retailer": 65
+      },
+      "reported": false
     },
     {
       "crop": "chal",
@@ -1107,11 +1190,12 @@
       "date": "2026-12-05",
       "reports": 38,
       "prices": {
-        "farmer": 41,
-        "aratdar": 44,
-        "wholesaler": 45,
+        "farmer": 38,
+        "aratdar": 42,
+        "wholesaler": 44,
         "retailer": 47
-      }
+      },
+      "reported": false
     },
     {
       "crop": "dal",
@@ -1119,11 +1203,12 @@
       "date": "2026-12-05",
       "reports": 19,
       "prices": {
-        "farmer": 85,
-        "aratdar": 92,
-        "wholesaler": 95,
-        "retailer": 104
-      }
+        "farmer": 100,
+        "aratdar": 110,
+        "wholesaler": 120,
+        "retailer": 135
+      },
+      "reported": false
     },
     {
       "crop": "dal",
@@ -1131,11 +1216,12 @@
       "date": "2026-12-05",
       "reports": 53,
       "prices": {
-        "farmer": 87,
-        "aratdar": 94,
-        "wholesaler": 108,
-        "retailer": 129
-      }
+        "farmer": 115,
+        "aratdar": 125,
+        "wholesaler": 140,
+        "retailer": 155
+      },
+      "reported": false
     },
     {
       "crop": "dal",
@@ -1143,11 +1229,12 @@
       "date": "2026-12-05",
       "reports": 30,
       "prices": {
-        "farmer": 79,
-        "aratdar": 86,
-        "wholesaler": 89,
-        "retailer": 98
-      }
+        "farmer": 85,
+        "aratdar": 95,
+        "wholesaler": 105,
+        "retailer": 115
+      },
+      "reported": false
     },
     {
       "crop": "rui",
@@ -1156,10 +1243,11 @@
       "reports": 51,
       "prices": {
         "farmer": 240,
-        "aratdar": 265,
-        "wholesaler": 276,
-        "retailer": 324
-      }
+        "aratdar": 275,
+        "wholesaler": 305,
+        "retailer": 370
+      },
+      "reported": false
     },
     {
       "crop": "rui",
@@ -1167,11 +1255,12 @@
       "date": "2026-12-05",
       "reports": 39,
       "prices": {
-        "farmer": 245,
-        "aratdar": 270,
-        "wholesaler": 311,
-        "retailer": 404
-      }
+        "farmer": 280,
+        "aratdar": 320,
+        "wholesaler": 355,
+        "retailer": 430
+      },
+      "reported": false
     },
     {
       "crop": "rui",
@@ -1179,11 +1268,12 @@
       "date": "2026-12-05",
       "reports": 39,
       "prices": {
-        "farmer": 223,
-        "aratdar": 246,
-        "wholesaler": 257,
-        "retailer": 305
-      }
+        "farmer": 210,
+        "aratdar": 240,
+        "wholesaler": 270,
+        "retailer": 325
+      },
+      "reported": false
     },
     {
       "crop": "dim",
@@ -1191,11 +1281,12 @@
       "date": "2026-12-05",
       "reports": 33,
       "prices": {
-        "farmer": 36,
-        "aratdar": 39,
-        "wholesaler": 40,
-        "retailer": 45
-      }
+        "farmer": 29,
+        "aratdar": 32,
+        "wholesaler": 35,
+        "retailer": 39
+      },
+      "reported": false
     },
     {
       "crop": "dim",
@@ -1203,11 +1294,12 @@
       "date": "2026-12-05",
       "reports": 33,
       "prices": {
-        "farmer": 37,
-        "aratdar": 40,
-        "wholesaler": 45,
-        "retailer": 57
-      }
+        "farmer": 34,
+        "aratdar": 37,
+        "wholesaler": 40,
+        "retailer": 45
+      },
+      "reported": false
     },
     {
       "crop": "dim",
@@ -1215,11 +1307,12 @@
       "date": "2026-12-05",
       "reports": 42,
       "prices": {
-        "farmer": 33,
-        "aratdar": 36,
-        "wholesaler": 37,
-        "retailer": 42
-      }
+        "farmer": 26,
+        "aratdar": 28,
+        "wholesaler": 30,
+        "retailer": 34
+      },
+      "reported": false
     },
     {
       "crop": "murgi",
@@ -1227,11 +1320,12 @@
       "date": "2026-12-05",
       "reports": 54,
       "prices": {
-        "farmer": 150,
-        "aratdar": 160,
-        "wholesaler": 162,
-        "retailer": 176
-      }
+        "farmer": 130,
+        "aratdar": 140,
+        "wholesaler": 150,
+        "retailer": 165
+      },
+      "reported": false
     },
     {
       "crop": "murgi",
@@ -1239,11 +1333,12 @@
       "date": "2026-12-05",
       "reports": 27,
       "prices": {
-        "farmer": 153,
-        "aratdar": 163,
-        "wholesaler": 182,
-        "retailer": 219
-      }
+        "farmer": 150,
+        "aratdar": 165,
+        "wholesaler": 175,
+        "retailer": 190
+      },
+      "reported": false
     },
     {
       "crop": "murgi",
@@ -1251,11 +1346,12 @@
       "date": "2026-12-05",
       "reports": 43,
       "prices": {
-        "farmer": 140,
-        "aratdar": 149,
-        "wholesaler": 151,
-        "retailer": 165
-      }
+        "farmer": 110,
+        "aratdar": 120,
+        "wholesaler": 130,
+        "retailer": 140
+      },
+      "reported": false
     }
   ],
   "forecasts": {
@@ -1265,163 +1361,163 @@
       "series": [
         {
           "date": "2026-11-05",
-          "actual": 21
+          "actual": 40
         },
         {
           "date": "2026-11-06",
-          "actual": 22
+          "actual": 42
         },
         {
           "date": "2026-11-07",
-          "actual": 22
+          "actual": 42
         },
         {
           "date": "2026-11-08",
-          "actual": 21
+          "actual": 40
         },
         {
           "date": "2026-11-09",
-          "actual": 21
+          "actual": 40
         },
         {
           "date": "2026-11-10",
-          "actual": 22
+          "actual": 42
         },
         {
           "date": "2026-11-11",
-          "actual": 23
+          "actual": 44
         },
         {
           "date": "2026-11-12",
-          "actual": 23
+          "actual": 44
         },
         {
           "date": "2026-11-13",
-          "actual": 22
+          "actual": 42
         },
         {
           "date": "2026-11-14",
-          "actual": 22
+          "actual": 42
         },
         {
           "date": "2026-11-15",
-          "actual": 23
+          "actual": 44
         },
         {
           "date": "2026-11-16",
-          "actual": 24
+          "actual": 45
         },
         {
           "date": "2026-11-17",
-          "actual": 24
+          "actual": 45
         },
         {
           "date": "2026-11-18",
-          "actual": 23
+          "actual": 44
         },
         {
           "date": "2026-11-19",
-          "actual": 23
+          "actual": 44
         },
         {
           "date": "2026-11-20",
-          "actual": 25
+          "actual": 47
         },
         {
           "date": "2026-11-21",
-          "actual": 25
+          "actual": 47
         },
         {
           "date": "2026-11-22",
-          "actual": 24
+          "actual": 45
         },
         {
           "date": "2026-11-23",
-          "actual": 23
+          "actual": 44
         },
         {
           "date": "2026-11-24",
-          "actual": 24
+          "actual": 45
         },
         {
           "date": "2026-11-25",
-          "actual": 26
+          "actual": 49
         },
         {
           "date": "2026-11-26",
-          "actual": 26
+          "actual": 49
         },
         {
           "date": "2026-11-27",
-          "actual": 25
+          "actual": 47
         },
         {
           "date": "2026-11-28",
-          "actual": 25
+          "actual": 47
         },
         {
           "date": "2026-11-29",
-          "actual": 26
+          "actual": 49
         },
         {
           "date": "2026-11-30",
-          "actual": 27
+          "actual": 51
         },
         {
           "date": "2026-12-01",
-          "actual": 27
+          "actual": 51
         },
         {
           "date": "2026-12-02",
-          "actual": 26
+          "actual": 49
         },
         {
           "date": "2026-12-03",
-          "actual": 26
+          "actual": 49
         },
         {
           "date": "2026-12-04",
-          "actual": 27
+          "actual": 51
         },
         {
           "date": "2026-12-05",
-          "actual": 28,
-          "forecast": 28
+          "actual": 53,
+          "forecast": 53
         },
         {
           "date": "2026-12-06",
-          "forecast": 28
+          "forecast": 53
         },
         {
           "date": "2026-12-07",
-          "forecast": 29
+          "forecast": 55
         },
         {
           "date": "2026-12-08",
-          "forecast": 30
+          "forecast": 57
         },
         {
           "date": "2026-12-09",
-          "forecast": 31
+          "forecast": 59
         },
         {
           "date": "2026-12-10",
-          "forecast": 32
+          "forecast": 61
         },
         {
           "date": "2026-12-11",
-          "forecast": 30
+          "forecast": 57
         },
         {
           "date": "2026-12-12",
-          "forecast": 29
+          "forecast": 55
         }
       ],
       "best": {
         "date": "2026-12-10",
         "dayBn": "বৃহস্পতিবার",
         "dayEn": "Thursday",
-        "price": 32
+        "price": 61
       },
       "whyBn": [
         "গত ৩ বছরে ডিসেম্বরের ২য় সপ্তাহে ঢাকায় সরবরাহ কমেছে",
@@ -1440,163 +1536,163 @@
       "series": [
         {
           "date": "2026-11-05",
-          "actual": 48
+          "actual": 27
         },
         {
           "date": "2026-11-06",
-          "actual": 49
+          "actual": 28
         },
         {
           "date": "2026-11-07",
-          "actual": 49
+          "actual": 28
         },
         {
           "date": "2026-11-08",
-          "actual": 48
+          "actual": 27
         },
         {
           "date": "2026-11-09",
-          "actual": 48
+          "actual": 27
         },
         {
           "date": "2026-11-10",
-          "actual": 49
+          "actual": 28
         },
         {
           "date": "2026-11-11",
-          "actual": 50
+          "actual": 28
         },
         {
           "date": "2026-11-12",
-          "actual": 49
+          "actual": 28
         },
         {
           "date": "2026-11-13",
-          "actual": 49
+          "actual": 28
         },
         {
           "date": "2026-11-14",
-          "actual": 48
+          "actual": 27
         },
         {
           "date": "2026-11-15",
-          "actual": 50
+          "actual": 28
         },
         {
           "date": "2026-11-16",
-          "actual": 50
+          "actual": 28
         },
         {
           "date": "2026-11-17",
-          "actual": 50
+          "actual": 28
         },
         {
           "date": "2026-11-18",
-          "actual": 49
+          "actual": 28
         },
         {
           "date": "2026-11-19",
-          "actual": 50
+          "actual": 28
         },
         {
           "date": "2026-11-20",
-          "actual": 51
+          "actual": 29
         },
         {
           "date": "2026-11-21",
-          "actual": 51
+          "actual": 29
         },
         {
           "date": "2026-11-22",
-          "actual": 50
+          "actual": 28
         },
         {
           "date": "2026-11-23",
-          "actual": 49
+          "actual": 28
         },
         {
           "date": "2026-11-24",
-          "actual": 50
+          "actual": 28
         },
         {
           "date": "2026-11-25",
-          "actual": 51
+          "actual": 29
         },
         {
           "date": "2026-11-26",
-          "actual": 52
+          "actual": 29
         },
         {
           "date": "2026-11-27",
-          "actual": 51
+          "actual": 29
         },
         {
           "date": "2026-11-28",
-          "actual": 50
+          "actual": 28
         },
         {
           "date": "2026-11-29",
-          "actual": 51
+          "actual": 29
         },
         {
           "date": "2026-11-30",
-          "actual": 52
+          "actual": 29
         },
         {
           "date": "2026-12-01",
-          "actual": 52
+          "actual": 29
         },
         {
           "date": "2026-12-02",
-          "actual": 51
+          "actual": 29
         },
         {
           "date": "2026-12-03",
-          "actual": 51
+          "actual": 29
         },
         {
           "date": "2026-12-04",
-          "actual": 52
+          "actual": 29
         },
         {
           "date": "2026-12-05",
-          "actual": 53,
-          "forecast": 53
+          "actual": 30,
+          "forecast": 30
         },
         {
           "date": "2026-12-06",
-          "forecast": 53
+          "forecast": 30
         },
         {
           "date": "2026-12-07",
-          "forecast": 54
+          "forecast": 31
         },
         {
           "date": "2026-12-08",
-          "forecast": 56
+          "forecast": 32
         },
         {
           "date": "2026-12-09",
-          "forecast": 55
+          "forecast": 31
         },
         {
           "date": "2026-12-10",
-          "forecast": 54
+          "forecast": 31
         },
         {
           "date": "2026-12-11",
-          "forecast": 53
+          "forecast": 30
         },
         {
           "date": "2026-12-12",
-          "forecast": 53
+          "forecast": 30
         }
       ],
       "best": {
         "date": "2026-12-08",
         "dayBn": "মঙ্গলবার",
         "dayEn": "Tuesday",
-        "price": 56
+        "price": 32
       },
       "whyBn": [
         "আমদানি এলসি খোলা কম",
@@ -1613,163 +1709,163 @@
       "series": [
         {
           "date": "2026-11-05",
-          "actual": 52
+          "actual": 48
         },
         {
           "date": "2026-11-06",
-          "actual": 55
+          "actual": 51
         },
         {
           "date": "2026-11-07",
-          "actual": 54
-        },
-        {
-          "date": "2026-11-08",
           "actual": 50
         },
         {
+          "date": "2026-11-08",
+          "actual": 46
+        },
+        {
           "date": "2026-11-09",
-          "actual": 51
+          "actual": 47
         },
         {
           "date": "2026-11-10",
-          "actual": 54
+          "actual": 50
         },
         {
           "date": "2026-11-11",
-          "actual": 58
+          "actual": 53
         },
         {
           "date": "2026-11-12",
-          "actual": 55
-        },
-        {
-          "date": "2026-11-13",
-          "actual": 52
-        },
-        {
-          "date": "2026-11-14",
           "actual": 51
         },
         {
+          "date": "2026-11-13",
+          "actual": 48
+        },
+        {
+          "date": "2026-11-14",
+          "actual": 47
+        },
+        {
           "date": "2026-11-15",
-          "actual": 56
+          "actual": 52
         },
         {
           "date": "2026-11-16",
-          "actual": 57
+          "actual": 53
         },
         {
           "date": "2026-11-17",
-          "actual": 56
+          "actual": 52
         },
         {
           "date": "2026-11-18",
-          "actual": 53
+          "actual": 49
         },
         {
           "date": "2026-11-19",
-          "actual": 54
+          "actual": 50
         },
         {
           "date": "2026-11-20",
-          "actual": 58
-        },
-        {
-          "date": "2026-11-21",
-          "actual": 58
-        },
-        {
-          "date": "2026-11-22",
-          "actual": 56
-        },
-        {
-          "date": "2026-11-23",
           "actual": 53
         },
         {
+          "date": "2026-11-21",
+          "actual": 53
+        },
+        {
+          "date": "2026-11-22",
+          "actual": 52
+        },
+        {
+          "date": "2026-11-23",
+          "actual": 49
+        },
+        {
           "date": "2026-11-24",
-          "actual": 56
+          "actual": 52
         },
         {
           "date": "2026-11-25",
-          "actual": 59
+          "actual": 54
         },
         {
           "date": "2026-11-26",
-          "actual": 61
-        },
-        {
-          "date": "2026-11-27",
-          "actual": 57
-        },
-        {
-          "date": "2026-11-28",
           "actual": 56
         },
         {
+          "date": "2026-11-27",
+          "actual": 53
+        },
+        {
+          "date": "2026-11-28",
+          "actual": 52
+        },
+        {
           "date": "2026-11-29",
-          "actual": 58
+          "actual": 53
         },
         {
           "date": "2026-11-30",
-          "actual": 61
+          "actual": 56
         },
         {
           "date": "2026-12-01",
-          "actual": 61
+          "actual": 56
         },
         {
           "date": "2026-12-02",
-          "actual": 57
+          "actual": 53
         },
         {
           "date": "2026-12-03",
-          "actual": 57
+          "actual": 53
         },
         {
           "date": "2026-12-04",
-          "actual": 60
+          "actual": 55
         },
         {
           "date": "2026-12-05",
-          "actual": 64,
-          "forecast": 64
+          "actual": 59,
+          "forecast": 59
         },
         {
           "date": "2026-12-06",
-          "forecast": 61
+          "forecast": 56
         },
         {
           "date": "2026-12-07",
-          "forecast": 63
-        },
-        {
-          "date": "2026-12-08",
-          "forecast": 64
-        },
-        {
-          "date": "2026-12-09",
-          "forecast": 66
-        },
-        {
-          "date": "2026-12-10",
-          "forecast": 62
-        },
-        {
-          "date": "2026-12-11",
           "forecast": 58
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-08",
+          "forecast": 59
+        },
+        {
+          "date": "2026-12-09",
+          "forecast": 61
+        },
+        {
+          "date": "2026-12-10",
           "forecast": 57
+        },
+        {
+          "date": "2026-12-11",
+          "forecast": 53
+        },
+        {
+          "date": "2026-12-12",
+          "forecast": 53
         }
       ],
       "best": {
         "date": "2026-12-09",
         "dayBn": "বুধবার",
         "dayEn": "Wednesday",
-        "price": 66
+        "price": 61
       },
       "whyBn": [
         "বৃষ্টির পর ফলন কম",
@@ -1786,163 +1882,163 @@
       "series": [
         {
           "date": "2026-11-05",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-06",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-07",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-08",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-09",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-10",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-11",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-11-12",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-13",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-14",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-15",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-16",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-11-17",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-18",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-19",
-          "actual": 15
+          "actual": 14
         },
         {
           "date": "2026-11-20",
-          "actual": 16
-        },
-        {
-          "date": "2026-11-21",
-          "actual": 16
-        },
-        {
-          "date": "2026-11-22",
-          "actual": 16
-        },
-        {
-          "date": "2026-11-23",
           "actual": 15
         },
         {
+          "date": "2026-11-21",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-22",
+          "actual": 15
+        },
+        {
+          "date": "2026-11-23",
+          "actual": 14
+        },
+        {
           "date": "2026-11-24",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-11-25",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-11-26",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-11-27",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-11-28",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-11-29",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-11-30",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-12-01",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-12-02",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-12-03",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-12-04",
-          "actual": 16
+          "actual": 15
         },
         {
           "date": "2026-12-05",
-          "actual": 16,
-          "forecast": 16
+          "actual": 15,
+          "forecast": 15
         },
         {
           "date": "2026-12-06",
-          "forecast": 16
+          "forecast": 15
         },
         {
           "date": "2026-12-07",
-          "forecast": 16
+          "forecast": 15
         },
         {
           "date": "2026-12-08",
-          "forecast": 17
+          "forecast": 16
         },
         {
           "date": "2026-12-09",
-          "forecast": 17
+          "forecast": 16
         },
         {
           "date": "2026-12-10",
-          "forecast": 17
+          "forecast": 16
         },
         {
           "date": "2026-12-11",
-          "forecast": 18
+          "forecast": 17
         },
         {
           "date": "2026-12-12",
-          "forecast": 18
+          "forecast": 17
         }
       ],
       "best": {
         "date": "2026-12-11",
         "dayBn": "শুক্রবার",
         "dayEn": "Friday",
-        "price": 18
+        "price": 17
       },
       "whyBn": [
         "হিমাগারের পুরনো আলু ধীরে বের হচ্ছে",
@@ -1959,163 +2055,163 @@
       "series": [
         {
           "date": "2026-11-05",
-          "actual": 34
+          "actual": 52
         },
         {
           "date": "2026-11-06",
-          "actual": 35
+          "actual": 53
         },
         {
           "date": "2026-11-07",
-          "actual": 34
+          "actual": 52
         },
         {
           "date": "2026-11-08",
-          "actual": 32
+          "actual": 49
         },
         {
           "date": "2026-11-09",
-          "actual": 32
+          "actual": 49
         },
         {
           "date": "2026-11-10",
-          "actual": 33
+          "actual": 50
         },
         {
           "date": "2026-11-11",
-          "actual": 34
+          "actual": 52
         },
         {
           "date": "2026-11-12",
-          "actual": 33
+          "actual": 50
         },
         {
           "date": "2026-11-13",
-          "actual": 32
+          "actual": 49
         },
         {
           "date": "2026-11-14",
-          "actual": 31
+          "actual": 47
         },
         {
           "date": "2026-11-15",
-          "actual": 32
+          "actual": 49
         },
         {
           "date": "2026-11-16",
-          "actual": 33
+          "actual": 50
         },
         {
           "date": "2026-11-17",
-          "actual": 32
+          "actual": 49
         },
         {
           "date": "2026-11-18",
-          "actual": 31
+          "actual": 47
         },
         {
           "date": "2026-11-19",
-          "actual": 31
+          "actual": 47
         },
         {
           "date": "2026-11-20",
-          "actual": 32
+          "actual": 49
         },
         {
           "date": "2026-11-21",
-          "actual": 32
+          "actual": 49
         },
         {
           "date": "2026-11-22",
-          "actual": 31
+          "actual": 47
         },
         {
           "date": "2026-11-23",
-          "actual": 29
+          "actual": 44
         },
         {
           "date": "2026-11-24",
-          "actual": 30
+          "actual": 46
         },
         {
           "date": "2026-11-25",
-          "actual": 31
+          "actual": 47
         },
         {
           "date": "2026-11-26",
-          "actual": 31
+          "actual": 47
         },
         {
           "date": "2026-11-27",
-          "actual": 29
+          "actual": 44
         },
         {
           "date": "2026-11-28",
-          "actual": 29
+          "actual": 44
         },
         {
           "date": "2026-11-29",
-          "actual": 29
+          "actual": 44
         },
         {
           "date": "2026-11-30",
-          "actual": 30
+          "actual": 46
         },
         {
           "date": "2026-12-01",
-          "actual": 29
+          "actual": 44
         },
         {
           "date": "2026-12-02",
-          "actual": 28
+          "actual": 42
         },
         {
           "date": "2026-12-03",
-          "actual": 28
+          "actual": 42
         },
         {
           "date": "2026-12-04",
-          "actual": 28
+          "actual": 42
         },
         {
           "date": "2026-12-05",
-          "actual": 29,
-          "forecast": 29
+          "actual": 44,
+          "forecast": 44
         },
         {
           "date": "2026-12-06",
-          "forecast": 28
+          "forecast": 42
         },
         {
           "date": "2026-12-07",
-          "forecast": 27
+          "forecast": 41
         },
         {
           "date": "2026-12-08",
-          "forecast": 26
+          "forecast": 39
         },
         {
           "date": "2026-12-09",
-          "forecast": 25
+          "forecast": 38
         },
         {
           "date": "2026-12-10",
-          "forecast": 24
+          "forecast": 36
         },
         {
           "date": "2026-12-11",
-          "forecast": 23
+          "forecast": 35
         },
         {
           "date": "2026-12-12",
-          "forecast": 22
+          "forecast": 33
         }
       ],
       "best": {
         "date": "2026-12-06",
         "dayBn": "রবিবার",
         "dayEn": "Sunday",
-        "price": 28
+        "price": 42
       },
       "whyBn": [
         "শীতের টমেটোর সরবরাহ দ্রুত বাড়ছে",
@@ -2184,8 +2280,8 @@
       "markupVsAvg": 58,
       "flag": {
         "crop": "begun",
-        "reported": 95,
-        "marketAvg": 60,
+        "reported": 195,
+        "marketAvg": 125,
         "zScore": 3.4
       }
     },
@@ -2221,59 +2317,59 @@
   "fairPrices": {
     "begun": {
       "dhaka": {
-        "low": 38,
-        "high": 44,
+        "low": 90,
+        "high": 105,
         "confidence": 75
       },
       "ctg": {
-        "low": 43,
-        "high": 50,
+        "low": 100,
+        "high": 115,
         "confidence": 81
       },
       "rajshahi": {
-        "low": 31,
-        "high": 36,
+        "low": 75,
+        "high": 85,
         "confidence": 77
       }
     },
     "peyaj": {
       "dhaka": {
-        "low": 66,
-        "high": 76,
+        "low": 44,
+        "high": 51,
         "confidence": 76
       },
       "ctg": {
-        "low": 71,
-        "high": 82,
+        "low": 49,
+        "high": 57,
         "confidence": 77
       },
       "rajshahi": {
-        "low": 62,
-        "high": 72,
+        "low": 39,
+        "high": 45,
         "confidence": 85
       }
     },
     "kachamorich": {
       "dhaka": {
-        "low": 77,
-        "high": 89,
+        "low": 80,
+        "high": 95,
         "confidence": 87
       },
       "ctg": {
-        "low": 86,
-        "high": 99,
+        "low": 100,
+        "high": 115,
         "confidence": 72
       },
       "rajshahi": {
-        "low": 60,
-        "high": 70,
+        "low": 65,
+        "high": 75,
         "confidence": 86
       }
     },
     "alu": {
       "dhaka": {
-        "low": 24,
-        "high": 28,
+        "low": 25,
+        "high": 29,
         "confidence": 71
       },
       "ctg": {
@@ -2282,197 +2378,201 @@
         "confidence": 78
       },
       "rajshahi": {
-        "low": 21,
-        "high": 24,
+        "low": 22,
+        "high": 25,
         "confidence": 73
       }
     },
     "tomato": {
       "dhaka": {
-        "low": 49,
-        "high": 57,
+        "low": 90,
+        "high": 105,
         "confidence": 71
       },
       "ctg": {
-        "low": 55,
-        "high": 64,
+        "low": 100,
+        "high": 115,
         "confidence": 89
       },
       "rajshahi": {
-        "low": 40,
-        "high": 46,
+        "low": 75,
+        "high": 90,
         "confidence": 74
       }
     },
     "fulkopi": {
       "dhaka": {
-        "low": 26,
-        "high": 31,
+        "low": 42,
+        "high": 49,
         "confidence": 82
       },
       "ctg": {
-        "low": 29,
-        "high": 33,
+        "low": 45,
+        "high": 53,
         "confidence": 72
       },
       "rajshahi": {
-        "low": 24,
-        "high": 28,
+        "low": 36,
+        "high": 42,
         "confidence": 79
       }
     },
     "lau": {
       "dhaka": {
-        "low": 37,
-        "high": 43,
+        "low": 75,
+        "high": 90,
         "confidence": 81
       },
       "ctg": {
-        "low": 40,
-        "high": 46,
+        "low": 85,
+        "high": 100,
         "confidence": 72
       },
       "rajshahi": {
-        "low": 34,
-        "high": 40,
+        "low": 65,
+        "high": 75,
         "confidence": 88
       }
     },
     "potol": {
       "dhaka": {
-        "low": 46,
-        "high": 53,
+        "low": 85,
+        "high": 100,
         "confidence": 87
       },
       "ctg": {
-        "low": 49,
-        "high": 57,
+        "low": 100,
+        "high": 115,
         "confidence": 87
       },
       "rajshahi": {
-        "low": 42,
-        "high": 49,
+        "low": 75,
+        "high": 90,
         "confidence": 87
       }
     },
     "rosun": {
       "dhaka": {
-        "low": 180,
-        "high": 209,
+        "low": 105,
+        "high": 120,
         "confidence": 88
       },
       "ctg": {
-        "low": 195,
-        "high": 226,
+        "low": 115,
+        "high": 135,
         "confidence": 85
       },
       "rajshahi": {
-        "low": 166,
-        "high": 193,
+        "low": 90,
+        "high": 105,
         "confidence": 75
       }
     },
     "ada": {
       "dhaka": {
-        "low": 164,
-        "high": 190,
+        "low": 125,
+        "high": 145,
         "confidence": 70
       },
       "ctg": {
-        "low": 176,
-        "high": 205,
+        "low": 135,
+        "high": 160,
         "confidence": 74
       },
       "rajshahi": {
-        "low": 151,
-        "high": 176,
+        "low": 110,
+        "high": 125,
         "confidence": 71
       }
     },
     "chal": {
       "dhaka": {
-        "low": 55,
-        "high": 64,
+        "low": 60,
+        "high": 70,
         "confidence": 70
       },
       "ctg": {
-        "low": 59,
-        "high": 69,
+        "low": 65,
+        "high": 75,
         "confidence": 82
       },
       "rajshahi": {
-        "low": 51,
+        "low": 50,
         "high": 59,
         "confidence": 74
       }
     },
     "dal": {
       "dhaka": {
-        "low": 109,
-        "high": 127,
+        "low": 140,
+        "high": 165,
         "confidence": 84
       },
       "ctg": {
-        "low": 119,
-        "high": 138,
+        "low": 155,
+        "high": 180,
         "confidence": 79
       },
       "rajshahi": {
-        "low": 101,
-        "high": 118,
+        "low": 125,
+        "high": 145,
         "confidence": 83
       }
     },
     "rui": {
       "dhaka": {
-        "low": 317,
-        "high": 368,
+        "low": 355,
+        "high": 415,
         "confidence": 74
       },
       "ctg": {
-        "low": 342,
-        "high": 397,
+        "low": 390,
+        "high": 450,
         "confidence": 87
       },
       "rajshahi": {
-        "low": 292,
-        "high": 339,
+        "low": 310,
+        "high": 360,
         "confidence": 74
       }
     },
     "dim": {
       "dhaka": {
-        "low": 46,
-        "high": 53,
+        "low": 41,
+        "high": 47,
         "confidence": 77
       },
       "ctg": {
-        "low": 49,
-        "high": 57,
+        "low": 45,
+        "high": 52,
         "confidence": 87
       },
       "rajshahi": {
-        "low": 42,
-        "high": 49,
+        "low": 35,
+        "high": 40,
         "confidence": 72
       }
     },
     "murgi": {
       "dhaka": {
-        "low": 186,
-        "high": 216,
+        "low": 175,
+        "high": 200,
         "confidence": 79
       },
       "ctg": {
-        "low": 200,
-        "high": 233,
+        "low": 195,
+        "high": 225,
         "confidence": 70
       },
       "rajshahi": {
-        "low": 172,
-        "high": 200,
+        "low": 150,
+        "high": 175,
         "confidence": 88
       }
     }
+  },
+  "sources": {
+    "reportDate": "2026-12-04",
+    "estimateNote": true
   }
 }

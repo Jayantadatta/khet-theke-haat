@@ -2,6 +2,13 @@ import { UserRound } from "lucide-react";
 import { useLang, num } from "../i18n";
 import { PageTitle } from "../components/ui";
 
+const TEAM = [
+  ["Jayanta", "Technical Stuffs"],
+  ["Apurba", "Idea"],
+  ["Fahim", "Research"],
+  ["Srabon", "Market Analysis"],
+];
+
 const STEP_COLORS = ["var(--color-farmer)", "var(--color-aratdar)", "var(--color-wholesaler)", "var(--color-retailer)", "var(--color-tarp-600)"];
 
 function SdgBadge({ code, text }) {
@@ -65,23 +72,18 @@ export default function About() {
       <section className={sheet}>
         <h2 className="font-display mb-4 text-2xl font-extrabold">{a.teamT}</h2>
         <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {[1, 2, 3, 4].map((n) => (
-            <li key={n} className="flex flex-col items-center rounded-lg border border-dashed border-hair p-3 text-center">
-              <span className="grid size-12 place-items-center rounded-full bg-ground text-muted">
+          {TEAM.map(([name, role]) => (
+            <li key={name} className="flex flex-col items-center rounded-lg bg-ground p-3 text-center">
+              <span className="grid size-12 place-items-center rounded-full bg-tarp-600 text-white">
                 <UserRound size={26} aria-hidden="true" />
               </span>
-              <p className="mt-2 font-semibold">
-                {a.member} {num(n, lang)}
-              </p>
-              <p className="text-xs text-muted">{a.roleTbd}</p>
+              <p className="font-display mt-2 text-lg font-extrabold">{name}</p>
+              <p className="text-sm text-muted">{role}</p>
             </li>
           ))}
         </ul>
       </section>
 
-      <p className="rounded-lg bg-bamboo-100 px-4 py-3 text-[15px] text-[#6b5320]">
-        <b>{a.statusT}:</b> {a.status}
-      </p>
     </div>
   );
 }

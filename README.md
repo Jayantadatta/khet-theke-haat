@@ -36,7 +36,14 @@ In this mockup these features are **only shown as UI with fixed demo results**, 
 
 ## What this mockup is (and is not)
 - Static frontend only: no backend, no database, no API calls, no AI/ML code, no login.
-- All data comes from one local file: [`src/data/mock.json`](src/data/mock.json). The crops, markets and prices are realistic Bangladeshi examples but **are demo values, not real market data**. Trader names are fictional.
+- All data comes from one local file: [](src/data/mock.json). Trader names are fictional.
+- **Where the prices come from:** Karwan Bazar (Dhaka) retail prices are the midpoints of ranges in newspaper market reports from 3–4 Dec 2026; a few other markets have single reported items (coarse rice at Mohammadpur Krishi Market; green chili, broiler and eggs in Chattogram; brinjal in Rajshahi). All other retail prices are estimates scaled from Dhaka. Farmer, aratdar and wholesaler prices, fair-price ranges and forecasts are estimates, and the app labels them as such.
+
+## Data sources (retail prices)
+- [Shodesh Bidesh, Karwan Bazar report, 4 Dec 2026](https://shodeshbidesh.com/2026/12/144619/)
+- [Daily Amar Desh, Dhaka market report, 4 Dec 2026](https://dailyamardesh.com/business/market-analysis/amdcwpum0cykc)
+- [bdnews24, rice prices, 13 Nov 2026](https://bangla.bdnews24.com/business/bhd5dtwsp0)
+- [Jugantor, Chattogram market report, Dec 2026](https://www.jugantor.com/tp-city/1128303)
 - No AI-generated images. Icons are from lucide-react; the logo and illustrations are hand-made SVG/CSS.
 - The Bangla font (Hind Siliguri) is bundled with the app, so the page makes no requests to other servers.
 

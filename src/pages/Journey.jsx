@@ -1,7 +1,7 @@
 import { useSearchParams } from "react-router";
 import { MapPin, Users, CalendarDays, Sprout } from "lucide-react";
 import { useLang, num, label, shortDate } from "../i18n";
-import { crops, markets, cities, marketsInCity, findJourney, cropById } from "../data";
+import { crops, markets, cities, marketsInCity, findJourney, cropById, marketById } from "../data";
 import { CrateYard, CropPicker, ROLE_COLOR, ROLE_ICON } from "../components/ui";
 
 export default function Journey() {
@@ -110,6 +110,9 @@ export default function Journey() {
               <CalendarDays size={16} aria-hidden="true" /> {shortDate(j.date, lang)}
             </span>
           </div>
+          <p className="mt-2 px-1 text-xs text-muted">
+            {t.priceSrc[j.reported ? "report" : marketById(marketId).priceSource === "report" ? "report" : "estimate"]} · {t.priceSrc.chain}
+          </p>
         </section>
       </div>
     </div>
