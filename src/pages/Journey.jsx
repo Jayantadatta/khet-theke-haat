@@ -1,7 +1,7 @@
 import { useSearchParams } from "react-router";
 import { MapPin, Users, CalendarDays, Sprout } from "lucide-react";
 import { useLang, num, label, shortDate } from "../i18n";
-import { crops, markets, findJourney, cropById } from "../data";
+import { crops, markets, cities, marketsInCity, findJourney, cropById } from "../data";
 import { CrateYard, CropPicker, ROLE_COLOR, ROLE_ICON } from "../components/ui";
 
 export default function Journey() {
@@ -37,10 +37,14 @@ export default function Journey() {
             onChange={(e) => set("market", e.target.value)}
             className="min-h-12 w-full rounded-lg bg-sheet px-3 text-base font-semibold text-ink outline-none focus:ring-2 focus:ring-crate"
           >
-            {markets.map((m) => (
-              <option key={m.id} value={m.id}>
-                {label(m, lang)}
-              </option>
+{cities.map((c) => (
+              <optgroup key={c.id} label={label(c, lang)}>
+                {marketsInCity(c.id).map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {label(m, lang)}
+                  </option>
+                ))}
+              </optgroup>
             ))}
           </select>
         </div>
@@ -64,6 +68,9 @@ export default function Journey() {
         </section>
 
         <section aria-label={t.journey.title}>
+          <p className="mb-2 px-1 text-sm font-semibold text-muted">
+            ৳ / {t.units[crop.unit]}
+          </p>
           <ol className="divide-y divide-hair rounded-xl bg-sheet px-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)]">
             {j.steps.map((s, i) => {
               const Icon = ROLE_ICON[s.role];

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Mic, MapPin, CalendarDays, Banknote, Send } from "lucide-react";
 import { useLang, label } from "../i18n";
-import { markets, today } from "../data";
+import { cities, marketsInCity, cropById, today } from "../data";
 import { CropPicker, PageTitle, ROLE_COLOR, ROLE_ICON, Toast } from "../components/ui";
 
 const ROLES = ["farmer", "aratdar", "wholesaler", "retailer", "consumer"];
@@ -108,10 +108,14 @@ export default function EnterPrice() {
               <MapPin size={16} aria-hidden="true" /> {t.enter.market}
             </label>
             <select id="e-market" value={form.market} onChange={(e) => set("market", e.target.value)} className={field}>
-              {markets.map((m) => (
-                <option key={m.id} value={m.id}>
-                  {label(m, lang)}
-                </option>
+{cities.map((c) => (
+                <optgroup key={c.id} label={label(c, lang)}>
+                  {marketsInCity(c.id).map((m) => (
+                    <option key={m.id} value={m.id}>
+                      {label(m, lang)}
+                    </option>
+                  ))}
+                </optgroup>
               ))}
             </select>
           </div>
@@ -119,7 +123,7 @@ export default function EnterPrice() {
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
               <label htmlFor="e-price" className="mb-2 flex items-center gap-1.5 text-sm font-semibold text-muted">
-                <Banknote size={16} aria-hidden="true" /> {t.enter.price}
+                <Banknote size={16} aria-hidden="true" /> {t.enter.price(t.units[cropById(form.crop).unit])}
               </label>
               <div className="relative">
                 <span className="font-display absolute left-3 top-1/2 -translate-y-1/2 text-2xl font-extrabold text-muted">৳</span>

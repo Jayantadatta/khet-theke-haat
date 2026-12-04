@@ -6,58 +6,174 @@
       "id": "begun",
       "bn": "বেগুন",
       "en": "Brinjal",
-      "emoji": "🍆",
       "sourceBn": "বগুড়া",
-      "sourceEn": "Bogura"
+      "sourceEn": "Bogura",
+      "cat": "veg",
+      "unit": "kg"
     },
     {
       "id": "peyaj",
       "bn": "পেঁয়াজ",
       "en": "Onion",
-      "emoji": "🧅",
       "sourceBn": "পাবনা",
-      "sourceEn": "Pabna"
+      "sourceEn": "Pabna",
+      "cat": "spice",
+      "unit": "kg"
     },
     {
       "id": "kachamorich",
       "bn": "কাঁচামরিচ",
       "en": "Green chili",
-      "emoji": "🌶️",
       "sourceBn": "বগুড়া",
-      "sourceEn": "Bogura"
+      "sourceEn": "Bogura",
+      "cat": "spice",
+      "unit": "kg"
     },
     {
       "id": "alu",
       "bn": "আলু",
       "en": "Potato",
-      "emoji": "🥔",
       "sourceBn": "মুন্সীগঞ্জ",
-      "sourceEn": "Munshiganj"
+      "sourceEn": "Munshiganj",
+      "cat": "veg",
+      "unit": "kg"
     },
     {
       "id": "tomato",
       "bn": "টমেটো",
       "en": "Tomato",
-      "emoji": "🍅",
+      "sourceBn": "যশোর",
+      "sourceEn": "Jashore",
+      "cat": "veg",
+      "unit": "kg"
+    },
+    {
+      "id": "fulkopi",
+      "bn": "ফুলকপি",
+      "en": "Cauliflower",
+      "cat": "veg",
+      "unit": "kg",
       "sourceBn": "যশোর",
       "sourceEn": "Jashore"
+    },
+    {
+      "id": "lau",
+      "bn": "লাউ",
+      "en": "Bottle gourd",
+      "cat": "veg",
+      "unit": "piece",
+      "sourceBn": "নরসিংদী",
+      "sourceEn": "Narsingdi"
+    },
+    {
+      "id": "potol",
+      "bn": "পটল",
+      "en": "Pointed gourd",
+      "cat": "veg",
+      "unit": "kg",
+      "sourceBn": "কুষ্টিয়া",
+      "sourceEn": "Kushtia"
+    },
+    {
+      "id": "rosun",
+      "bn": "রসুন",
+      "en": "Garlic",
+      "cat": "spice",
+      "unit": "kg",
+      "sourceBn": "নাটোর",
+      "sourceEn": "Natore"
+    },
+    {
+      "id": "ada",
+      "bn": "আদা",
+      "en": "Ginger",
+      "cat": "spice",
+      "unit": "kg",
+      "sourceBn": "বান্দরবান",
+      "sourceEn": "Bandarban"
+    },
+    {
+      "id": "chal",
+      "bn": "মোটা চাল",
+      "en": "Coarse rice",
+      "cat": "grain",
+      "unit": "kg",
+      "sourceBn": "দিনাজপুর",
+      "sourceEn": "Dinajpur"
+    },
+    {
+      "id": "dal",
+      "bn": "মসুর ডাল",
+      "en": "Red lentil",
+      "cat": "grain",
+      "unit": "kg",
+      "sourceBn": "ফরিদপুর",
+      "sourceEn": "Faridpur"
+    },
+    {
+      "id": "rui",
+      "bn": "রুই মাছ",
+      "en": "Rui fish",
+      "cat": "protein",
+      "unit": "kg",
+      "sourceBn": "ময়মনসিংহ",
+      "sourceEn": "Mymensingh"
+    },
+    {
+      "id": "dim",
+      "bn": "ডিম",
+      "en": "Eggs",
+      "cat": "protein",
+      "unit": "hali",
+      "sourceBn": "গাজীপুর",
+      "sourceEn": "Gazipur"
+    },
+    {
+      "id": "murgi",
+      "bn": "ব্রয়লার মুরগি",
+      "en": "Broiler chicken",
+      "cat": "protein",
+      "unit": "kg",
+      "sourceBn": "গাজীপুর",
+      "sourceEn": "Gazipur"
     }
   ],
   "markets": [
     {
       "id": "kawran",
       "bn": "কারওয়ান বাজার, ঢাকা",
-      "en": "Kawran Bazar, Dhaka"
+      "en": "Kawran Bazar, Dhaka",
+      "city": "dhaka"
     },
     {
       "id": "reazuddin",
       "bn": "রিয়াজউদ্দিন বাজার, চট্টগ্রাম",
-      "en": "Reazuddin Bazar, Chattogram"
+      "en": "Reazuddin Bazar, Chattogram",
+      "city": "ctg"
     },
     {
       "id": "shaheb",
       "bn": "সাহেব বাজার, রাজশাহী",
-      "en": "Shaheb Bazar, Rajshahi"
+      "en": "Shaheb Bazar, Rajshahi",
+      "city": "rajshahi"
+    },
+    {
+      "id": "mohammadpur",
+      "bn": "মোহাম্মদপুর কৃষি মার্কেট, ঢাকা",
+      "en": "Mohammadpur Krishi Market, Dhaka",
+      "city": "dhaka"
+    },
+    {
+      "id": "chawkbazar",
+      "bn": "চকবাজার, চট্টগ্রাম",
+      "en": "Chawkbazar, Chattogram",
+      "city": "ctg"
+    },
+    {
+      "id": "laxmipur",
+      "bn": "লক্ষ্মীপুর বাজার, রাজশাহী",
+      "en": "Laxmipur Bazar, Rajshahi",
+      "city": "rajshahi"
     }
   ],
   "journeys": [
@@ -239,6 +355,906 @@
         "aratdar": 28,
         "wholesaler": 36,
         "retailer": 60
+      }
+    },
+    {
+      "crop": "fulkopi",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 8,
+      "prices": {
+        "farmer": 14,
+        "aratdar": 18,
+        "wholesaler": 24,
+        "retailer": 40
+      }
+    },
+    {
+      "crop": "fulkopi",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 54,
+      "prices": {
+        "farmer": 14,
+        "aratdar": 18,
+        "wholesaler": 25,
+        "retailer": 42
+      }
+    },
+    {
+      "crop": "fulkopi",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 22,
+      "prices": {
+        "farmer": 13,
+        "aratdar": 17,
+        "wholesaler": 22,
+        "retailer": 36
+      }
+    },
+    {
+      "crop": "lau",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 18,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 28,
+        "wholesaler": 34,
+        "retailer": 55
+      }
+    },
+    {
+      "crop": "lau",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 44,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 29,
+        "wholesaler": 35,
+        "retailer": 58
+      }
+    },
+    {
+      "crop": "lau",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 34,
+      "prices": {
+        "farmer": 20,
+        "aratdar": 26,
+        "wholesaler": 31,
+        "retailer": 50
+      }
+    },
+    {
+      "crop": "potol",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 24,
+      "prices": {
+        "farmer": 28,
+        "aratdar": 34,
+        "wholesaler": 42,
+        "retailer": 65
+      }
+    },
+    {
+      "crop": "potol",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 45,
+      "prices": {
+        "farmer": 29,
+        "aratdar": 35,
+        "wholesaler": 43,
+        "retailer": 68
+      }
+    },
+    {
+      "crop": "potol",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 45,
+      "prices": {
+        "farmer": 26,
+        "aratdar": 32,
+        "wholesaler": 38,
+        "retailer": 59
+      }
+    },
+    {
+      "crop": "rosun",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 35,
+      "prices": {
+        "farmer": 120,
+        "aratdar": 140,
+        "wholesaler": 165,
+        "retailer": 220
+      }
+    },
+    {
+      "crop": "rosun",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 42,
+      "prices": {
+        "farmer": 122,
+        "aratdar": 143,
+        "wholesaler": 171,
+        "retailer": 231
+      }
+    },
+    {
+      "crop": "rosun",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 39,
+      "prices": {
+        "farmer": 112,
+        "aratdar": 130,
+        "wholesaler": 151,
+        "retailer": 198
+      }
+    },
+    {
+      "crop": "ada",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 48,
+      "prices": {
+        "farmer": 110,
+        "aratdar": 130,
+        "wholesaler": 150,
+        "retailer": 200
+      }
+    },
+    {
+      "crop": "ada",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 20,
+      "prices": {
+        "farmer": 112,
+        "aratdar": 133,
+        "wholesaler": 155,
+        "retailer": 210
+      }
+    },
+    {
+      "crop": "ada",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 102,
+        "aratdar": 121,
+        "wholesaler": 137,
+        "retailer": 180
+      }
+    },
+    {
+      "crop": "chal",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 43,
+      "prices": {
+        "farmer": 44,
+        "aratdar": 47,
+        "wholesaler": 50,
+        "retailer": 56
+      }
+    },
+    {
+      "crop": "chal",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 42,
+      "prices": {
+        "farmer": 45,
+        "aratdar": 48,
+        "wholesaler": 52,
+        "retailer": 59
+      }
+    },
+    {
+      "crop": "chal",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 10,
+      "prices": {
+        "farmer": 41,
+        "aratdar": 44,
+        "wholesaler": 46,
+        "retailer": 50
+      }
+    },
+    {
+      "crop": "dal",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 42,
+      "prices": {
+        "farmer": 85,
+        "aratdar": 92,
+        "wholesaler": 100,
+        "retailer": 115
+      }
+    },
+    {
+      "crop": "dal",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 31,
+      "prices": {
+        "farmer": 87,
+        "aratdar": 94,
+        "wholesaler": 104,
+        "retailer": 121
+      }
+    },
+    {
+      "crop": "dal",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 54,
+      "prices": {
+        "farmer": 79,
+        "aratdar": 86,
+        "wholesaler": 92,
+        "retailer": 104
+      }
+    },
+    {
+      "crop": "rui",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 48,
+      "prices": {
+        "farmer": 240,
+        "aratdar": 265,
+        "wholesaler": 290,
+        "retailer": 360
+      }
+    },
+    {
+      "crop": "rui",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 14,
+      "prices": {
+        "farmer": 245,
+        "aratdar": 270,
+        "wholesaler": 300,
+        "retailer": 378
+      }
+    },
+    {
+      "crop": "rui",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 33,
+      "prices": {
+        "farmer": 223,
+        "aratdar": 246,
+        "wholesaler": 265,
+        "retailer": 324
+      }
+    },
+    {
+      "crop": "dim",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 54,
+      "prices": {
+        "farmer": 36,
+        "aratdar": 39,
+        "wholesaler": 42,
+        "retailer": 50
+      }
+    },
+    {
+      "crop": "dim",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 42,
+      "prices": {
+        "farmer": 37,
+        "aratdar": 40,
+        "wholesaler": 43,
+        "retailer": 53
+      }
+    },
+    {
+      "crop": "dim",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 40,
+      "prices": {
+        "farmer": 33,
+        "aratdar": 36,
+        "wholesaler": 38,
+        "retailer": 45
+      }
+    },
+    {
+      "crop": "murgi",
+      "market": "kawran",
+      "date": "2026-12-05",
+      "reports": 36,
+      "prices": {
+        "farmer": 150,
+        "aratdar": 160,
+        "wholesaler": 170,
+        "retailer": 195
+      }
+    },
+    {
+      "crop": "murgi",
+      "market": "reazuddin",
+      "date": "2026-12-05",
+      "reports": 53,
+      "prices": {
+        "farmer": 153,
+        "aratdar": 163,
+        "wholesaler": 176,
+        "retailer": 205
+      }
+    },
+    {
+      "crop": "murgi",
+      "market": "shaheb",
+      "date": "2026-12-05",
+      "reports": 53,
+      "prices": {
+        "farmer": 140,
+        "aratdar": 149,
+        "wholesaler": 156,
+        "retailer": 176
+      }
+    },
+    {
+      "crop": "begun",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 20,
+        "aratdar": 26,
+        "wholesaler": 33,
+        "retailer": 54
+      }
+    },
+    {
+      "crop": "begun",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 24,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 28,
+        "wholesaler": 39,
+        "retailer": 70
+      }
+    },
+    {
+      "crop": "begun",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 49,
+      "prices": {
+        "farmer": 18,
+        "aratdar": 22,
+        "wholesaler": 27,
+        "retailer": 42
+      }
+    },
+    {
+      "crop": "peyaj",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 24,
+      "prices": {
+        "farmer": 45,
+        "aratdar": 52,
+        "wholesaler": 57,
+        "retailer": 72
+      }
+    },
+    {
+      "crop": "peyaj",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 15,
+      "prices": {
+        "farmer": 46,
+        "aratdar": 54,
+        "wholesaler": 64,
+        "retailer": 91
+      }
+    },
+    {
+      "crop": "peyaj",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 22,
+      "prices": {
+        "farmer": 44,
+        "aratdar": 50,
+        "wholesaler": 54,
+        "retailer": 66
+      }
+    },
+    {
+      "crop": "kachamorich",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 29,
+      "prices": {
+        "farmer": 40,
+        "aratdar": 55,
+        "wholesaler": 67,
+        "retailer": 108
+      }
+    },
+    {
+      "crop": "kachamorich",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 22,
+      "prices": {
+        "farmer": 45,
+        "aratdar": 58,
+        "wholesaler": 78,
+        "retailer": 139
+      }
+    },
+    {
+      "crop": "kachamorich",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 54,
+      "prices": {
+        "farmer": 35,
+        "aratdar": 45,
+        "wholesaler": 53,
+        "retailer": 85
+      }
+    },
+    {
+      "crop": "alu",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 35,
+      "prices": {
+        "farmer": 14,
+        "aratdar": 18,
+        "wholesaler": 21,
+        "retailer": 32
+      }
+    },
+    {
+      "crop": "alu",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 44,
+      "prices": {
+        "farmer": 15,
+        "aratdar": 19,
+        "wholesaler": 25,
+        "retailer": 41
+      }
+    },
+    {
+      "crop": "alu",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 51,
+      "prices": {
+        "farmer": 13,
+        "aratdar": 16,
+        "wholesaler": 18,
+        "retailer": 26
+      }
+    },
+    {
+      "crop": "tomato",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 10,
+      "prices": {
+        "farmer": 25,
+        "aratdar": 32,
+        "wholesaler": 43,
+        "retailer": 72
+      }
+    },
+    {
+      "crop": "tomato",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 21,
+      "prices": {
+        "farmer": 28,
+        "aratdar": 35,
+        "wholesaler": 50,
+        "retailer": 91
+      }
+    },
+    {
+      "crop": "tomato",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 36,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 28,
+        "wholesaler": 35,
+        "retailer": 56
+      }
+    },
+    {
+      "crop": "fulkopi",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 33,
+      "prices": {
+        "farmer": 14,
+        "aratdar": 18,
+        "wholesaler": 23,
+        "retailer": 36
+      }
+    },
+    {
+      "crop": "fulkopi",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 29,
+      "prices": {
+        "farmer": 14,
+        "aratdar": 18,
+        "wholesaler": 26,
+        "retailer": 45
+      }
+    },
+    {
+      "crop": "fulkopi",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 17,
+      "prices": {
+        "farmer": 13,
+        "aratdar": 17,
+        "wholesaler": 21,
+        "retailer": 34
+      }
+    },
+    {
+      "crop": "lau",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 53,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 28,
+        "wholesaler": 32,
+        "retailer": 50
+      }
+    },
+    {
+      "crop": "lau",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 10,
+      "prices": {
+        "farmer": 22,
+        "aratdar": 29,
+        "wholesaler": 36,
+        "retailer": 62
+      }
+    },
+    {
+      "crop": "lau",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 20,
+        "aratdar": 26,
+        "wholesaler": 30,
+        "retailer": 47
+      }
+    },
+    {
+      "crop": "potol",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 25,
+      "prices": {
+        "farmer": 28,
+        "aratdar": 34,
+        "wholesaler": 40,
+        "retailer": 59
+      }
+    },
+    {
+      "crop": "potol",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 41,
+      "prices": {
+        "farmer": 29,
+        "aratdar": 35,
+        "wholesaler": 45,
+        "retailer": 73
+      }
+    },
+    {
+      "crop": "potol",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 54,
+      "prices": {
+        "farmer": 26,
+        "aratdar": 32,
+        "wholesaler": 37,
+        "retailer": 55
+      }
+    },
+    {
+      "crop": "rosun",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 33,
+      "prices": {
+        "farmer": 120,
+        "aratdar": 140,
+        "wholesaler": 157,
+        "retailer": 198
+      }
+    },
+    {
+      "crop": "rosun",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 16,
+      "prices": {
+        "farmer": 122,
+        "aratdar": 143,
+        "wholesaler": 177,
+        "retailer": 247
+      }
+    },
+    {
+      "crop": "rosun",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 28,
+      "prices": {
+        "farmer": 112,
+        "aratdar": 130,
+        "wholesaler": 146,
+        "retailer": 186
+      }
+    },
+    {
+      "crop": "ada",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 22,
+      "prices": {
+        "farmer": 110,
+        "aratdar": 130,
+        "wholesaler": 143,
+        "retailer": 180
+      }
+    },
+    {
+      "crop": "ada",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 26,
+      "prices": {
+        "farmer": 112,
+        "aratdar": 133,
+        "wholesaler": 160,
+        "retailer": 225
+      }
+    },
+    {
+      "crop": "ada",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 29,
+      "prices": {
+        "farmer": 102,
+        "aratdar": 121,
+        "wholesaler": 133,
+        "retailer": 169
+      }
+    },
+    {
+      "crop": "chal",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 24,
+      "prices": {
+        "farmer": 44,
+        "aratdar": 47,
+        "wholesaler": 48,
+        "retailer": 50
+      }
+    },
+    {
+      "crop": "chal",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 34,
+      "prices": {
+        "farmer": 45,
+        "aratdar": 48,
+        "wholesaler": 54,
+        "retailer": 63
+      }
+    },
+    {
+      "crop": "chal",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 38,
+      "prices": {
+        "farmer": 41,
+        "aratdar": 44,
+        "wholesaler": 45,
+        "retailer": 47
+      }
+    },
+    {
+      "crop": "dal",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 19,
+      "prices": {
+        "farmer": 85,
+        "aratdar": 92,
+        "wholesaler": 95,
+        "retailer": 104
+      }
+    },
+    {
+      "crop": "dal",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 53,
+      "prices": {
+        "farmer": 87,
+        "aratdar": 94,
+        "wholesaler": 108,
+        "retailer": 129
+      }
+    },
+    {
+      "crop": "dal",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 30,
+      "prices": {
+        "farmer": 79,
+        "aratdar": 86,
+        "wholesaler": 89,
+        "retailer": 98
+      }
+    },
+    {
+      "crop": "rui",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 51,
+      "prices": {
+        "farmer": 240,
+        "aratdar": 265,
+        "wholesaler": 276,
+        "retailer": 324
+      }
+    },
+    {
+      "crop": "rui",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 39,
+      "prices": {
+        "farmer": 245,
+        "aratdar": 270,
+        "wholesaler": 311,
+        "retailer": 404
+      }
+    },
+    {
+      "crop": "rui",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 39,
+      "prices": {
+        "farmer": 223,
+        "aratdar": 246,
+        "wholesaler": 257,
+        "retailer": 305
+      }
+    },
+    {
+      "crop": "dim",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 33,
+      "prices": {
+        "farmer": 36,
+        "aratdar": 39,
+        "wholesaler": 40,
+        "retailer": 45
+      }
+    },
+    {
+      "crop": "dim",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 33,
+      "prices": {
+        "farmer": 37,
+        "aratdar": 40,
+        "wholesaler": 45,
+        "retailer": 57
+      }
+    },
+    {
+      "crop": "dim",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 42,
+      "prices": {
+        "farmer": 33,
+        "aratdar": 36,
+        "wholesaler": 37,
+        "retailer": 42
+      }
+    },
+    {
+      "crop": "murgi",
+      "market": "mohammadpur",
+      "date": "2026-12-05",
+      "reports": 54,
+      "prices": {
+        "farmer": 150,
+        "aratdar": 160,
+        "wholesaler": 162,
+        "retailer": 176
+      }
+    },
+    {
+      "crop": "murgi",
+      "market": "chawkbazar",
+      "date": "2026-12-05",
+      "reports": 27,
+      "prices": {
+        "farmer": 153,
+        "aratdar": 163,
+        "wholesaler": 182,
+        "retailer": 219
+      }
+    },
+    {
+      "crop": "murgi",
+      "market": "laxmipur",
+      "date": "2026-12-05",
+      "reports": 43,
+      "prices": {
+        "farmer": 140,
+        "aratdar": 149,
+        "wholesaler": 151,
+        "retailer": 165
       }
     }
   ],
@@ -1184,5 +2200,279 @@
       "reports": 41,
       "markupVsAvg": 9
     }
-  ]
+  ],
+  "cities": [
+    {
+      "id": "dhaka",
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    {
+      "id": "ctg",
+      "bn": "চট্টগ্রাম",
+      "en": "Chattogram"
+    },
+    {
+      "id": "rajshahi",
+      "bn": "রাজশাহী",
+      "en": "Rajshahi"
+    }
+  ],
+  "fairPrices": {
+    "begun": {
+      "dhaka": {
+        "low": 38,
+        "high": 44,
+        "confidence": 75
+      },
+      "ctg": {
+        "low": 43,
+        "high": 50,
+        "confidence": 81
+      },
+      "rajshahi": {
+        "low": 31,
+        "high": 36,
+        "confidence": 77
+      }
+    },
+    "peyaj": {
+      "dhaka": {
+        "low": 66,
+        "high": 76,
+        "confidence": 76
+      },
+      "ctg": {
+        "low": 71,
+        "high": 82,
+        "confidence": 77
+      },
+      "rajshahi": {
+        "low": 62,
+        "high": 72,
+        "confidence": 85
+      }
+    },
+    "kachamorich": {
+      "dhaka": {
+        "low": 77,
+        "high": 89,
+        "confidence": 87
+      },
+      "ctg": {
+        "low": 86,
+        "high": 99,
+        "confidence": 72
+      },
+      "rajshahi": {
+        "low": 60,
+        "high": 70,
+        "confidence": 86
+      }
+    },
+    "alu": {
+      "dhaka": {
+        "low": 24,
+        "high": 28,
+        "confidence": 71
+      },
+      "ctg": {
+        "low": 27,
+        "high": 32,
+        "confidence": 78
+      },
+      "rajshahi": {
+        "low": 21,
+        "high": 24,
+        "confidence": 73
+      }
+    },
+    "tomato": {
+      "dhaka": {
+        "low": 49,
+        "high": 57,
+        "confidence": 71
+      },
+      "ctg": {
+        "low": 55,
+        "high": 64,
+        "confidence": 89
+      },
+      "rajshahi": {
+        "low": 40,
+        "high": 46,
+        "confidence": 74
+      }
+    },
+    "fulkopi": {
+      "dhaka": {
+        "low": 26,
+        "high": 31,
+        "confidence": 82
+      },
+      "ctg": {
+        "low": 29,
+        "high": 33,
+        "confidence": 72
+      },
+      "rajshahi": {
+        "low": 24,
+        "high": 28,
+        "confidence": 79
+      }
+    },
+    "lau": {
+      "dhaka": {
+        "low": 37,
+        "high": 43,
+        "confidence": 81
+      },
+      "ctg": {
+        "low": 40,
+        "high": 46,
+        "confidence": 72
+      },
+      "rajshahi": {
+        "low": 34,
+        "high": 40,
+        "confidence": 88
+      }
+    },
+    "potol": {
+      "dhaka": {
+        "low": 46,
+        "high": 53,
+        "confidence": 87
+      },
+      "ctg": {
+        "low": 49,
+        "high": 57,
+        "confidence": 87
+      },
+      "rajshahi": {
+        "low": 42,
+        "high": 49,
+        "confidence": 87
+      }
+    },
+    "rosun": {
+      "dhaka": {
+        "low": 180,
+        "high": 209,
+        "confidence": 88
+      },
+      "ctg": {
+        "low": 195,
+        "high": 226,
+        "confidence": 85
+      },
+      "rajshahi": {
+        "low": 166,
+        "high": 193,
+        "confidence": 75
+      }
+    },
+    "ada": {
+      "dhaka": {
+        "low": 164,
+        "high": 190,
+        "confidence": 70
+      },
+      "ctg": {
+        "low": 176,
+        "high": 205,
+        "confidence": 74
+      },
+      "rajshahi": {
+        "low": 151,
+        "high": 176,
+        "confidence": 71
+      }
+    },
+    "chal": {
+      "dhaka": {
+        "low": 55,
+        "high": 64,
+        "confidence": 70
+      },
+      "ctg": {
+        "low": 59,
+        "high": 69,
+        "confidence": 82
+      },
+      "rajshahi": {
+        "low": 51,
+        "high": 59,
+        "confidence": 74
+      }
+    },
+    "dal": {
+      "dhaka": {
+        "low": 109,
+        "high": 127,
+        "confidence": 84
+      },
+      "ctg": {
+        "low": 119,
+        "high": 138,
+        "confidence": 79
+      },
+      "rajshahi": {
+        "low": 101,
+        "high": 118,
+        "confidence": 83
+      }
+    },
+    "rui": {
+      "dhaka": {
+        "low": 317,
+        "high": 368,
+        "confidence": 74
+      },
+      "ctg": {
+        "low": 342,
+        "high": 397,
+        "confidence": 87
+      },
+      "rajshahi": {
+        "low": 292,
+        "high": 339,
+        "confidence": 74
+      }
+    },
+    "dim": {
+      "dhaka": {
+        "low": 46,
+        "high": 53,
+        "confidence": 77
+      },
+      "ctg": {
+        "low": 49,
+        "high": 57,
+        "confidence": 87
+      },
+      "rajshahi": {
+        "low": 42,
+        "high": 49,
+        "confidence": 72
+      }
+    },
+    "murgi": {
+      "dhaka": {
+        "low": 186,
+        "high": 216,
+        "confidence": 79
+      },
+      "ctg": {
+        "low": 200,
+        "high": 233,
+        "confidence": 70
+      },
+      "rajshahi": {
+        "low": 172,
+        "high": 200,
+        "confidence": 88
+      }
+    }
+  }
 }

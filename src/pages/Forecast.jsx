@@ -2,7 +2,9 @@ import { useState } from "react";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ReferenceLine, ReferenceDot, ResponsiveContainer } from "recharts";
 import { CalendarCheck, MapPin, Lightbulb, Gauge } from "lucide-react";
 import { useLang, num, label, shortDate } from "../i18n";
-import { forecasts, marketById, cropById, today } from "../data";
+import { crops, forecasts, marketById, cropById, today } from "../data";
+
+const FORECAST_ITEMS = crops.filter((c) => forecasts[c.id]);
 import { AiBadge, CropIcon, CropPicker, PageTitle } from "../components/ui";
 
 const INK = "#1f5fa8";
@@ -26,7 +28,7 @@ export default function Forecast() {
         </div>
       </PageTitle>
 
-      <CropPicker value={cropId} onChange={setCropId} legend={t.journey.crop} />
+      <CropPicker value={cropId} onChange={setCropId} legend={t.journey.crop} items={FORECAST_ITEMS} />
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-start">
         {/* the screen's dominant shape: the chart */}

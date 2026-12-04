@@ -204,7 +204,7 @@ White sheet on concrete, 12px radius, 16–24px padding, hairline lists inside (
 Phone: tarp bottom bar, 13px bold labels, active tab = tarp-deep tile, white text and an orange top strip. Desktop: list in the tarp rail, active = white pill with tarp-deep text.
 
 ### Crate Yard (signature)
-The price as a pile of crates: four columns (farmer → retailer) on a 3px bamboo ground line. Each column stacks what the hand bought plus its own addition in its role colour; the biggest addition is red. One crate = ৳5 (retail ≤ ৳70) or ৳10. Crate height is 12px on phones, 18px from 640px up (13px compact). Crates drop in from 28px above, ground first, 420ms `cubic-bezier(0.16,1,0.3,1)`, staggered 150ms per column; off under reduced motion.
+The price as a pile of crates: four columns (farmer → retailer) on a 3px bamboo ground line. Each column stacks what the hand bought plus its own addition in its role colour; the biggest addition is red. One crate = the smallest of ৳5, 10, 20, 25 or 50 that keeps the pile at 12 crates or fewer, so fish and rice piles stay readable. Crate height is 12px on phones, 18px from 640px up (13px compact). Crates drop in from 28px above, ground first, 420ms `cubic-bezier(0.16,1,0.3,1)`, staggered 150ms per column; off under reduced motion.
 
 ## Do's and Don'ts
 

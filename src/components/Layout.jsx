@@ -1,14 +1,18 @@
 import { NavLink, Outlet, Link } from "react-router";
-import { Home, Route as RouteIcon, PlusCircle, TrendingUp, BadgeCheck, Info, Languages } from "lucide-react";
+import { Home, Route as RouteIcon, PlusCircle, TrendingUp, BadgeCheck, Info, Languages, Scale, Landmark, Ellipsis } from "lucide-react";
 import { useLang } from "../i18n";
 
+// phone: six tabs in the bottom bar; desktop: every page in the tarp rail
 const NAV = [
-  { to: "/", key: "home", icon: Home, end: true },
-  { to: "/journey", key: "journey", icon: RouteIcon },
-  { to: "/enter", key: "enter", icon: PlusCircle },
-  { to: "/forecast", key: "forecast", icon: TrendingUp },
-  { to: "/traders", key: "traders", icon: BadgeCheck },
-  { to: "/about", key: "about", icon: Info },
+  { to: "/", key: "home", icon: Home, end: true, phone: true, desk: true },
+  { to: "/journey", key: "journey", icon: RouteIcon, phone: true, desk: true },
+  { to: "/compare", key: "compare", icon: Scale, phone: true, desk: true },
+  { to: "/fair", key: "fair", icon: Landmark, phone: true, desk: true },
+  { to: "/enter", key: "enter", icon: PlusCircle, phone: true, desk: true },
+  { to: "/forecast", key: "forecast", icon: TrendingUp, desk: true },
+  { to: "/traders", key: "traders", icon: BadgeCheck, desk: true },
+  { to: "/about", key: "about", icon: Info, desk: true },
+  { to: "/more", key: "more", icon: Ellipsis, phone: true },
 ];
 
 /* Mark: a crate under a tarp canopy. */
@@ -82,8 +86,8 @@ export default function Layout() {
         className="fixed inset-x-0 bottom-0 z-40 bg-tarp-600 pb-[env(safe-area-inset-bottom)] lg:inset-x-auto lg:bottom-auto lg:left-4 lg:top-[164px] lg:w-[216px] lg:bg-transparent lg:pb-0"
       >
         <ul className="mx-auto grid max-w-3xl grid-cols-6 lg:max-w-none lg:grid-cols-1 lg:gap-1">
-          {NAV.map(({ to, key, icon: Icon, end }) => (
-            <li key={to}>
+          {NAV.map(({ to, key, icon: Icon, end, phone, desk }) => (
+            <li key={to} className={`${phone ? "" : "hidden"} ${desk ? "lg:block" : "lg:hidden"}`}>
               <NavLink
                 to={to}
                 end={end}

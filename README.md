@@ -10,21 +10,26 @@ Live demo: https://khet-theke-haat.vercel.app
 In Bangladesh, vegetable prices can rise steeply between the farm and the city market as produce passes through several middlemen: farmer → aratdar (commission agent) → wholesaler (paikar) → retailer/street vendor → consumer. Farmers often sell at a low farm-gate price while consumers pay several times more, and nobody along the chain can see where along the way the money is added. _(Markup figures quoted in our pitch will be cited from verified sources, e.g. the Department of Agricultural Marketing (DAM) and TCB.)_
 
 ## Solution
-Khet Theke Haat shows the price of a vegetable at every step of the chain. Each person in the chain enters the price they bought or sold at. The app turns these reports into a **price journey** with the % increase on each step and the biggest jump highlighted, so farmers and consumers see exactly where the markup happens. Farmers also get a short-term price forecast and the best time and market to sell; traders who report honest prices earn a "fair trader" badge.
+Khet Theke Haat shows the price of a vegetable at every step of the chain. Each person in the chain enters the price they bought or sold at. The app turns these reports into a **price journey** with the % increase on each step and the biggest jump highlighted, so farmers and consumers see exactly where the markup happens. Shoppers can **compare two markets in the same city** and see where to buy each item. A **fair-price board** shows the predicted fair retail range for every item and flags markets that charge above it, so government and market monitors can act. Farmers also get a short-term price forecast and the best time and market to sell; traders who report honest prices earn a "fair trader" badge.
+
+Items covered in the mockup (15): vegetables (brinjal, potato, tomato, cauliflower, bottle gourd, pointed gourd), spices (onion, green chili, garlic, ginger), rice and lentils (coarse rice, red lentil) and fish, eggs and meat (rui fish, eggs, broiler chicken), across 6 markets in Dhaka, Chattogram and Rajshahi.
 
 ## Screens (this mockup)
-1. **Home:** tagline, crop search, today's top 3 biggest markups.
-2. **Price Journey:** pick a crop and market; step chain Farmer → Aratdar → Wholesaler → Retailer with % on each arrow, biggest jump in red, total farm-to-retail markup and the farmer's share of every ৳100.
+1. **Home:** tagline, item search, today's top 3 biggest markups, links for buyers, sellers and the fair-price board.
+2. **Price Journey:** pick an item (by category) and market; step chain Farmer → Aratdar → Wholesaler → Retailer with % on each arrow, biggest jump in red, total farm-to-retail markup and the farmer's share of every ৳100.
 3. **Enter Price:** role, crop, market, price per kg, date; a big microphone button that shows a *demo* filled form (no speech code); submit shows a toast, nothing is sent.
 4. **Farmer Forecast (AI preview):** last 30 days + next 7 days chart and a "best time to sell" card (demo data).
 5. **Fair Trader:** traders with a verified badge and trust score; one entry flagged as a suspicious price (demo).
 6. **About:** problem, how it works in 5 steps, SDG badges, team placeholders.
+7. **Compare (new):** pick a city and an item; the city's two markets side by side with retail price, farmer price and fair-price status, a "Buy here" pick with the saving, and an item-by-item list of which market is cheaper.
+8. **Fair-price board (AI preview):** for government and market monitors; each item's predicted fair retail range per city, every market's price marked above / within / below it, and a count of prices above the fair range.
 
 Bangla is the default language, with an English toggle. Mobile-first layout with bottom navigation.
 
 ## Planned AI features (build phase, Dec 11–20)
 - **Price anomaly detection:** flag fake or wrong price reports by comparing each report with others from the same market, crop and day.
 - **Price forecasting:** short-term farm-level price forecast per crop and market, with a "best time and place to sell" suggestion.
+- **Fair-price prediction:** a fair retail price range per item and city, estimated from wholesale prices and recent trends, used to flag overpricing.
 - **Bangla voice input:** say "বেগুন, ৩০ টাকা কেজি" to fill the price form.
 
 In this mockup these features are **only shown as UI with fixed demo results**, labelled "AI preview (demo data)".

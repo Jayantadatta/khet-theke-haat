@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
-import { Search, ArrowRight, ShoppingBasket, Tractor, MapPin } from "lucide-react";
+import { Search, ArrowRight, ShoppingBasket, Tractor, MapPin, Landmark } from "lucide-react";
 import { useLang, num, label } from "../i18n";
 import { crops, topMarkups, cropById, marketById, findJourney } from "../data";
 import { CrateYard, CropIcon } from "../components/ui";
@@ -56,7 +56,7 @@ export default function Home() {
             {t.home.heroFact(label(heroCrop, lang), marketShort, num(hero.prices.farmer, lang), num(hero.prices.retailer, lang))}
           </p>
           <div className="mt-4 grid gap-3 text-ink sm:grid-cols-2 lg:hidden">
-            <Door to="/journey" icon={ShoppingBasket} title={t.home.buyDoor} sub={t.home.buyDoorSub} color="var(--color-retailer)" />
+            <Door to="/compare" icon={ShoppingBasket} title={t.home.buyDoor} sub={t.home.buyDoorSub} color="var(--color-retailer)" />
           <Door to="/enter" icon={Tractor} title={t.home.sellDoor} sub={t.home.sellDoorSub} color="var(--color-farmer)" />
           </div>
         </div>
@@ -84,7 +84,7 @@ export default function Home() {
       </section>
 
       <div className="hidden gap-3 sm:grid-cols-2 lg:grid">
-        <Door to="/journey" icon={ShoppingBasket} title={t.home.buyDoor} sub={t.home.buyDoorSub} color="var(--color-retailer)" />
+        <Door to="/compare" icon={ShoppingBasket} title={t.home.buyDoor} sub={t.home.buyDoorSub} color="var(--color-retailer)" />
         <Door to="/enter" icon={Tractor} title={t.home.sellDoor} sub={t.home.sellDoorSub} color="var(--color-farmer)" />
       </div>
 
@@ -150,6 +150,20 @@ export default function Home() {
           })}
         </ol>
       </section>
+
+      <Link
+        to="/fair"
+        className="press group flex min-h-[88px] items-center gap-3 rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500"
+      >
+        <span className="grid size-12 shrink-0 place-items-center rounded-lg bg-tarp-700 text-white">
+          <Landmark size={26} aria-hidden="true" />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="font-display block text-[22px] font-extrabold leading-tight">{t.home.govTitle}</span>
+          <span className="block text-sm text-muted">{t.home.govSub}</span>
+        </span>
+        <ArrowRight className="shrink-0 text-tarp-600 transition-transform group-hover:translate-x-0.5" size={22} aria-hidden="true" />
+      </Link>
     </div>
   );
 }
