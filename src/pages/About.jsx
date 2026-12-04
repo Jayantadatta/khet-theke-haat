@@ -1,12 +1,11 @@
-import { UserRound } from "lucide-react";
 import { useLang, num } from "../i18n";
 import { PageTitle } from "../components/ui";
 
 const TEAM = [
-  ["Jayanta", "Technical Stuffs"],
-  ["Apurba", "Idea"],
-  ["Fahim", "Research"],
-  ["Srabon", "Market Analysis"],
+  ["Jayanta", "Technical Stuffs", "/team/jayanta.jpg"],
+  ["Apurba", "Idea", "/team/apurba.jpg"],
+  ["Fahim", "Research", "/team/fahim.jpg"],
+  ["Srabon", "Market Analysis", "/team/srabon.jpg"],
 ];
 
 const STEP_COLORS = ["var(--color-farmer)", "var(--color-aratdar)", "var(--color-wholesaler)", "var(--color-retailer)", "var(--color-tarp-600)"];
@@ -72,11 +71,16 @@ export default function About() {
       <section className={sheet}>
         <h2 className="font-display mb-4 text-2xl font-extrabold">{a.teamT}</h2>
         <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {TEAM.map(([name, role]) => (
+          {TEAM.map(([name, role, photo]) => (
             <li key={name} className="flex flex-col items-center rounded-lg bg-ground p-3 text-center">
-              <span className="grid size-12 place-items-center rounded-full bg-tarp-600 text-white">
-                <UserRound size={26} aria-hidden="true" />
-              </span>
+              <img
+                src={photo}
+                alt={name}
+                width="96"
+                height="96"
+                loading="lazy"
+                className="size-24 rounded-full object-cover ring-4 ring-tarp-600"
+              />
               <p className="font-display mt-2 text-lg font-extrabold">{name}</p>
               <p className="text-sm text-muted">{role}</p>
             </li>
