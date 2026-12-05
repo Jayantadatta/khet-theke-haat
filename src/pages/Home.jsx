@@ -9,7 +9,7 @@ function Door({ to, icon: Icon, title, sub, color }) {
   return (
     <Link
       to={to}
-      className="press group flex min-h-[88px] items-center gap-3 rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500"
+      className="press lift group flex min-h-[88px] items-center gap-4 rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500"
     >
       <span className="grid size-12 shrink-0 place-items-center rounded-lg text-white" style={{ background: color }}>
         <Icon size={26} aria-hidden="true" />
@@ -63,14 +63,14 @@ export default function Home() {
         <Link
           to="/journey?crop=begun&market=kawran"
           aria-label={`${t.home.previewTitle}: ${label(heroCrop, lang)}, ${marketShort}`}
-          className="press block rounded-xl bg-sheet p-4 text-ink shadow-[0_10px_30px_-12px_rgba(0,0,0,0.45)] sm:p-5"
+          className="press lift block rounded-xl bg-sheet p-4 text-ink shadow-[0_10px_30px_-12px_rgba(0,0,0,0.45)] sm:p-5"
         >
           <div className="mb-3 flex items-center justify-between gap-2">
             <span className="flex items-center gap-2 font-semibold">
               <CropIcon id="begun" size={24} />
               {label(heroCrop, lang)}
             </span>
-            <span className="flex items-center gap-1 text-sm text-muted">
+            <span className="flex items-center gap-1.5 text-sm text-muted">
               <MapPin size={14} aria-hidden="true" />
               {marketShort}
             </span>
@@ -96,7 +96,7 @@ export default function Home() {
           <Link
             key={to}
             to={to}
-            className="press group flex min-h-[88px] flex-col gap-2 rounded-xl bg-sheet p-3 shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500 sm:flex-row sm:items-center sm:p-4"
+            className="press lift group flex min-h-[88px] flex-col gap-2.5 rounded-xl bg-sheet p-3 shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500 sm:flex-row sm:items-center sm:p-4"
           >
             <span className={`grid size-11 shrink-0 place-items-center rounded-lg text-white ${bg}`}>
               <Icon size={24} aria-hidden="true" />
@@ -125,15 +125,15 @@ export default function Home() {
           />
         </div>
         {matches.length ? (
-          <div className="mt-3 flex flex-wrap gap-2">
+          <div className="mt-4 grid grid-cols-2 gap-2.5 min-[420px]:grid-cols-3 sm:grid-cols-4">
             {matches.map((c) => (
               <Link
                 key={c.id}
                 to={`/journey?crop=${c.id}`}
-                className="press flex min-h-12 items-center gap-2 rounded-lg bg-sheet px-3 text-base font-semibold ring-1 ring-hair hover:ring-tarp-500"
+                className="press lift flex min-h-14 min-w-0 items-center gap-2.5 rounded-xl bg-sheet px-3.5 text-base font-semibold ring-1 ring-hair hover:ring-tarp-500"
               >
-                <CropIcon id={c.id} size={24} />
-                {label(c, lang)}
+                <CropIcon id={c.id} size={26} className="shrink-0" />
+                <span className="truncate">{label(c, lang)}</span>
               </Link>
             ))}
           </div>
@@ -174,7 +174,7 @@ export default function Home() {
 
       <Link
         to="/fair"
-        className="press group flex min-h-[88px] items-center gap-3 rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500"
+        className="press lift group flex min-h-[88px] items-center gap-4 rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500"
       >
         <span className="grid size-12 shrink-0 place-items-center rounded-lg bg-tarp-700 text-white">
           <Landmark size={26} aria-hidden="true" />

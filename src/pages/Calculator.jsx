@@ -101,7 +101,7 @@ function Buyer({ x, lang, t }) {
           {rows.map((r, i) => (
             <li key={r.market.id} className={`rounded-lg p-3 ${i === 0 ? "bg-fair-50 ring-2 ring-fair" : "bg-ground"}`}>
               <div className="flex items-center justify-between gap-2">
-                <p className="flex min-w-0 items-center gap-1.5 font-semibold">
+                <p className="flex min-w-0 items-center gap-2 font-semibold">
                   {i === 0 && <Trophy size={17} className="shrink-0 text-fair" aria-hidden="true" />}
                   <span className="truncate">{label(r.market, lang).split(",")[0]}</span>
                 </p>
@@ -162,7 +162,7 @@ function Seller({ x, lang, t }) {
         <NumberField id="s-tr" label={x.transport} icon={Truck} value={transport} onChange={setTransport} step={50} prefix="৳" />
         <NumberField id="s-lab" label={x.labour} icon={Users} value={labour} onChange={setLabour} step={50} prefix="৳" />
         <div>
-          <label htmlFor="s-target" className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-muted">
+          <label htmlFor="s-target" className="mb-1.5 flex items-center gap-2 text-sm font-semibold text-muted">
             <Store size={16} aria-hidden="true" /> {x.target}
           </label>
           <select id="s-target" value={target} onChange={(e) => setTarget(e.target.value)} className={field}>
@@ -207,7 +207,7 @@ function Seller({ x, lang, t }) {
               return (
                 <li key={r.m.id} className={`rounded-lg p-3 ${isBest ? "bg-fair-50 ring-2 ring-fair" : r.m.id === target ? "bg-tarp-50" : "bg-ground"}`}>
                   <div className="flex items-center justify-between gap-2">
-                    <p className="flex min-w-0 items-center gap-1.5 font-semibold">
+                    <p className="flex min-w-0 items-center gap-2 font-semibold">
                       {isBest && <Trophy size={17} className="shrink-0 text-fair" aria-hidden="true" />}
                       <span className="truncate">{label(r.m, lang).split(",")[0]}</span>
                     </p>

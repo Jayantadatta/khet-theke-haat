@@ -100,7 +100,7 @@ export default function Compare() {
         <p className="mt-1 text-sm text-muted">{t.compare.rankSub(num(mkts.length, lang))}</p>
         <div className="mt-3 grid grid-cols-[minmax(0,1fr)_120px] gap-2">
           <label className="min-w-0">
-            <span className="mb-1 flex items-center gap-1 text-xs font-semibold text-muted">
+            <span className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-muted">
               <MapPin size={13} aria-hidden="true" /> {x.area}
             </span>
             <select value={areaId} onChange={(e) => set({ area: e.target.value })} className="min-h-11 w-full rounded-lg bg-sheet px-3 font-semibold ring-1 ring-hair outline-none focus:ring-2 focus:ring-tarp-600">
@@ -157,19 +157,19 @@ export default function Compare() {
                     style={{ width: `${Math.round((s.price / max) * 100)}%` }}
                   />
                 </div>
-                <p className="mt-2 flex items-center gap-1.5 text-xs text-muted">
+                <p className="mt-2 flex items-center gap-2 text-xs text-muted">
                   <Truck size={13} className="shrink-0" aria-hidden="true" />
                   {x.line(num(eff[s.m.id].km, lang), num(eff[s.m.id].travel, lang), num(qty, lang), unit, num(eff[s.m.id].total, lang))}
                 </p>
                 {bestEff.market.id === s.m.id && (
-                  <p className="mt-1 inline-flex items-center gap-1 rounded-md bg-tarp-600 px-2 py-0.5 text-xs font-bold text-white">
+                  <p className="mt-1 inline-flex items-center gap-1.5 rounded-md bg-tarp-600 px-2 py-0.5 text-xs font-bold text-white">
                     <Truck size={12} aria-hidden="true" /> {x.bestTotal}
                   </p>
                 )}
                 <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
                   <StatusChip status={s.status} compact />
                   {win && (
-                    <span className="flex items-center gap-1 text-sm font-bold text-fair">
+                    <span className="flex items-center gap-1.5 text-sm font-bold text-fair">
                       <CheckCircle2 size={17} aria-hidden="true" /> {t.compare.buyHere}
                     </span>
                   )}
@@ -210,7 +210,7 @@ export default function Compare() {
       {/* head to head, item by item */}
       <section className="mt-6" aria-labelledby="all-title">
         <h2 id="all-title" className="font-display text-2xl font-extrabold">{t.compare.allTitle}</h2>
-        <div className="mt-3 grid grid-cols-2 gap-2">
+        <div className="mt-3 grid grid-cols-2 gap-2.5">
           {[
             ["a", a, t.compare.marketA],
             ["b", b, t.compare.marketB],
@@ -266,7 +266,7 @@ export default function Compare() {
         </div>
         <Link
           to={`/journey?crop=${cropId}&market=${cheapest.m.id}`}
-          className="mt-3 inline-flex min-h-11 items-center gap-1 font-semibold text-tarp-700 hover:underline"
+          className="mt-3 inline-flex min-h-11 items-center gap-1.5 font-semibold text-tarp-700 hover:underline"
         >
           {t.home.see} <ArrowRight size={18} aria-hidden="true" />
         </Link>

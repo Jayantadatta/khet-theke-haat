@@ -63,7 +63,7 @@ export default function Journey() {
         <div className="grid gap-3 md:grid-cols-[1fr_260px] md:items-end">
         <CropPicker value={cropId} onChange={(v) => set("crop", v)} legend={t.journey.crop} tone="tarp" />
         <div>
-          <label htmlFor="market" className="mb-2 flex items-center gap-1.5 text-sm font-semibold text-tarp-100">
+          <label htmlFor="market" className="mb-2 flex items-center gap-2 text-sm font-semibold text-tarp-100">
             <MapPin size={16} aria-hidden="true" /> {t.journey.market}
           </label>
           <select
@@ -135,13 +135,13 @@ export default function Journey() {
           </ol>
 
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 px-1 text-sm text-muted">
-            <span className="flex items-center gap-1.5">
+            <span className="flex items-center gap-2">
               <Sprout size={16} aria-hidden="true" /> {t.journey.from}: {label(j.source, lang)}
             </span>
-            <span className="flex items-center gap-1.5">
+            <span className="flex items-center gap-2">
               <Users size={16} aria-hidden="true" /> {num(j.reports, lang)} {t.journey.reports}
             </span>
-            <span className="flex items-center gap-1.5">
+            <span className="flex items-center gap-2">
               <CalendarDays size={16} aria-hidden="true" /> {shortDate(j.date, lang)}
             </span>
           </div>
@@ -156,7 +156,7 @@ export default function Journey() {
           <Sprout size={24} className="text-farmer" aria-hidden="true" /> {x.srcTitle}
         </h2>
         <p className="text-sm text-muted">{x.srcSub}</p>
-        <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-4">
+        <div className="mt-3 grid grid-cols-2 gap-2.5 md:grid-cols-4">
           {srcList.map((s, i) => {
             const sj = sourceJourney(cropId, marketId, i);
             const on = i === srcIdx;
@@ -168,13 +168,13 @@ export default function Journey() {
                 onClick={() => set("src", String(i))}
                 className={`press flex flex-col rounded-xl p-3 text-left ${on ? "bg-farmer text-white" : "bg-sheet shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500"}`}
               >
-                <span className="flex items-center gap-1.5 font-display text-xl font-extrabold">
+                <span className="flex items-center gap-2 font-display text-xl font-extrabold">
                   {on && <CheckCircle2 size={18} aria-hidden="true" />}
                   {label(s, lang)}
                 </span>
                 <span className={`mt-1 text-xs ${on ? "text-white/85" : "text-muted"}`}>{x.farmer}</span>
                 <span className="font-display text-2xl font-extrabold leading-none">৳{num(s.farmer, lang)}</span>
-                <span className={`mt-1.5 flex items-center gap-1 text-xs ${on ? "text-white/85" : "text-muted"}`}>
+                <span className={`mt-1.5 flex items-center gap-1.5 text-xs ${on ? "text-white/85" : "text-muted"}`}>
                   <Truck size={13} aria-hidden="true" /> {num(s.km[city], lang)} {x.kmUnit} · {x.retail} ৳{num(sj.prices.retailer, lang)}
                 </span>
               </button>

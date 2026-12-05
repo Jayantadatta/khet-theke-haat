@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { NavLink, Outlet, Link, useLocation } from "react-router";
 import {
   Home, Route as RouteIcon, PlusCircle, TrendingUp, BadgeCheck, Info, Languages, Scale, Landmark, Ellipsis, Bot, Calculator, Map as MapIcon, FileText, Crown, LayoutDashboard, Bell, LogIn, X,
@@ -48,7 +48,7 @@ function LangButton({ className = "" }) {
       type="button"
       onClick={toggle}
       aria-label={t.langSwitch}
-      className={`flex min-h-11 items-center gap-1.5 rounded-lg bg-white px-2.5 font-semibold text-tarp-700 hover:bg-tarp-50 ${className}`}
+      className={`flex min-h-11 items-center gap-2 rounded-lg bg-white px-2.5 font-semibold text-tarp-700 hover:bg-tarp-50 ${className}`}
     >
       <Languages size={18} aria-hidden="true" />
       <span className="lg:hidden">{t.langShort}</span>
@@ -64,7 +64,9 @@ function HeaderTools({ align = "right" }) {
   const notes = useNotifications();
   const [open, setOpen] = useState(null); // "bell" | "user" | null
   const loc = useLocation();
-  useEffect(() => setOpen(null), [loc.pathname]);
+  useEffect(() => {
+    setOpen(null);
+  }, [loc.pathname]);
   useEffect(() => {
     if (!open) return;
     const onKey = (e) => e.key === "Escape" && setOpen(null);
@@ -78,7 +80,7 @@ function HeaderTools({ align = "right" }) {
   const btn = "relative grid size-11 place-items-center rounded-lg bg-tarp-700 text-white hover:brightness-110";
 
   return (
-    <div className="relative flex items-center gap-1.5">
+    <div className="relative flex items-center gap-2.5">
       {open && <button type="button" aria-label={t.header.close} className="fixed inset-0 z-40 cursor-default" onClick={() => setOpen(null)} />}
       <button type="button" aria-label={t.header.notif} aria-expanded={open === "bell"} onClick={() => setOpen(open === "bell" ? null : "bell")} className={`${btn} z-50`}>
         <Bell size={20} aria-hidden="true" />
@@ -119,7 +121,7 @@ function HeaderTools({ align = "right" }) {
         <div className={pop} role="dialog" aria-label={t.header.account}>
           <p className="text-sm text-muted">{app.loggedIn ? `${lang === "bn" ? app.user.nameBn : app.user.nameEn}` : t.header.loggedOut}</p>
           <p className="mb-2 mt-2 text-sm font-semibold text-muted">{t.header.demoRole}</p>
-          <div className="grid grid-cols-5 gap-1">
+          <div className="grid grid-cols-5 gap-1.5">
             {ROLES.map((r) => {
               const Icon = ROLE_ICON[r];
               const on = app.role === r;
@@ -129,7 +131,7 @@ function HeaderTools({ align = "right" }) {
                   type="button"
                   aria-pressed={on}
                   onClick={() => app.setRole(r)}
-                  className={`flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-lg text-[11px] font-bold leading-tight ${on ? "bg-tarp-600 text-white" : "bg-ground hover:bg-tarp-50"}`}
+                  className={`flex min-h-14 flex-col items-center justify-center gap-1 rounded-lg text-[11px] font-bold leading-tight ${on ? "bg-tarp-600 text-white" : "bg-ground hover:bg-tarp-50"}`}
                 >
                   <Icon size={18} aria-hidden="true" style={{ color: on ? undefined : ROLE_COLOR[r] }} />
                   {t.rolesShort[r]}
@@ -137,11 +139,11 @@ function HeaderTools({ align = "right" }) {
               );
             })}
           </div>
-          <div className="mt-3 grid grid-cols-2 gap-2">
-            <Link to="/dashboard" className="flex min-h-11 items-center justify-center gap-1.5 rounded-lg bg-tarp-600 text-sm font-bold text-white hover:bg-tarp-700">
+          <div className="mt-3 grid grid-cols-2 gap-2.5">
+            <Link to="/dashboard" className="flex min-h-11 items-center justify-center gap-2 rounded-lg bg-tarp-600 text-sm font-bold text-white hover:bg-tarp-700">
               <LayoutDashboard size={16} aria-hidden="true" /> {t.nav.dashboard}
             </Link>
-            <Link to="/login" className="flex min-h-11 items-center justify-center gap-1.5 rounded-lg bg-ground text-sm font-bold hover:bg-tarp-50">
+            <Link to="/login" className="flex min-h-11 items-center justify-center gap-2 rounded-lg bg-ground text-sm font-bold hover:bg-tarp-50">
               <LogIn size={16} aria-hidden="true" /> {t.nav.login}
             </Link>
           </div>
@@ -157,9 +159,9 @@ function Fabs() {
   const { pathname } = useLocation();
   if (pathname === "/bot") return null; // the bot page has its own composer and calculator link
   return (
-    <div className="fixed bottom-[88px] right-3 z-30 flex flex-col items-end gap-2 lg:bottom-6 lg:right-6">
+    <div className="fixed bottom-[92px] right-4 z-30 flex flex-col items-end gap-3 lg:bottom-6 lg:right-6">
       {pathname !== "/calculator" && (
-        <Link to="/calculator" aria-label={t.header.calc} title={t.header.calc} className="press grid size-12 place-items-center rounded-full bg-sheet text-tarp-700 shadow-[0_6px_18px_rgba(0,0,0,0.25)] ring-1 ring-hair hover:bg-tarp-50">
+        <Link to="/calculator" aria-label={t.header.calc} title={t.header.calc} className="press hidden size-12 place-items-center rounded-full bg-sheet lg:grid text-tarp-700 shadow-[0_6px_18px_rgba(0,0,0,0.25)] ring-1 ring-hair hover:bg-tarp-50">
           <Calculator size={22} aria-hidden="true" />
         </Link>
       )}
@@ -167,7 +169,7 @@ function Fabs() {
         <Link
           to="/bot"
           aria-label={t.header.askBot}
-          className="press flex min-h-14 items-center gap-2 rounded-full bg-crate pl-4 pr-5 font-bold text-white shadow-[0_6px_18px_rgba(0,0,0,0.3)] hover:bg-[#e06d12]"
+          className="press fab-bob flex size-14 items-center justify-center gap-2 rounded-full bg-crate sm:size-auto sm:min-h-14 sm:pl-4 sm:pr-5 font-bold text-white shadow-[0_6px_18px_rgba(0,0,0,0.3)] hover:bg-[#e06d12]"
         >
           <Bot size={26} aria-hidden="true" />
           <span className="hidden sm:inline">{t.nav.bot}</span>
@@ -180,7 +182,11 @@ function Fabs() {
 export default function Layout() {
   const { t } = useLang();
   const { pathname } = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [pathname]);
+  // Braces matter: newer Chrome returns a Promise from scrollTo, and an effect must return nothing or a cleanup function.
+  // Layout effect: jump to the top before the new page paints, so it never flashes at the old scroll position.
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
   return (
     <div className="min-h-dvh lg:pl-[248px]">
       <a
@@ -200,7 +206,7 @@ export default function Layout() {
               <span className="block truncate text-[11px] font-medium text-tarp-100">{t.appSub} · FTM</span>
             </span>
           </Link>
-          <div className="flex shrink-0 items-center gap-1.5">
+          <div className="flex shrink-0 items-center gap-2.5">
             <HeaderTools />
             <LangButton />
           </div>
@@ -216,7 +222,7 @@ export default function Layout() {
             <span className="block text-xs font-medium text-tarp-100">{t.appSub} · FTM</span>
           </span>
         </Link>
-        <div className="mx-2 mt-5 flex items-center gap-1.5">
+        <div className="mx-2 mt-5 flex items-center gap-2">
           <HeaderTools align="left" />
           <LangButton className="flex-1 justify-center" />
         </div>
@@ -234,15 +240,15 @@ export default function Layout() {
                 to={to}
                 end={end}
                 className={({ isActive }) =>
-                  `relative flex min-h-16 flex-col items-center justify-center gap-0.5 px-0.5 text-center text-[13px] font-bold leading-tight lg:min-h-10 lg:flex-row lg:justify-start lg:gap-3 lg:rounded-lg lg:px-3 lg:text-left lg:text-[15px] ${
+                  `relative flex min-h-16 flex-col transition-colors duration-200 items-center justify-center gap-0.5 px-0.5 text-center text-[13px] font-bold leading-tight lg:min-h-10 lg:flex-row lg:justify-start lg:gap-3 lg:rounded-lg lg:px-3 lg:text-left lg:text-[15px] ${
                     isActive ? "bg-tarp-700 text-white lg:bg-white lg:text-tarp-700" : "text-tarp-100 hover:text-white lg:hover:bg-tarp-700"
                   }`
                 }
               >
                 {({ isActive }) => (
                   <>
-                    <span className={`absolute inset-x-3 top-0 h-1 rounded-b bg-crate lg:hidden ${isActive ? "" : "hidden"}`} aria-hidden="true" />
-                    <Icon size={22} className="lg:size-5" aria-hidden="true" />
+                    <span className={`nav-mark absolute inset-x-3 top-0 h-1 rounded-b bg-crate lg:hidden ${isActive ? "is-on" : ""}`} aria-hidden="true" />
+                    <Icon size={22} className={`nav-icon lg:size-5 ${isActive ? "is-on" : ""}`} aria-hidden="true" />
                     {t.nav[key]}
                   </>
                 )}
@@ -255,7 +261,9 @@ export default function Layout() {
       <p className="bg-bamboo-100 px-4 pb-1 pt-3 text-center text-xs font-medium text-[#6b5320] lg:hidden">{t.demoBanner}</p>
 
       <main id="main" tabIndex={-1} className="mx-auto min-w-0 max-w-5xl px-4 pb-44 pt-5 outline-none lg:px-10 lg:pb-24 lg:pt-10">
-        <Outlet />
+        <div key={pathname} className="page-enter">
+          <Outlet />
+        </div>
       </main>
       <Fabs />
     </div>

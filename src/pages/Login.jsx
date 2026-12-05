@@ -107,12 +107,12 @@ export default function Login() {
       <div className="mb-4">
         <h1 className="font-display text-[32px] font-extrabold leading-tight">{x.title}</h1>
         <p className="text-muted">{x.sub}</p>
-        <p className="mt-2 inline-flex items-center gap-1.5 rounded-md bg-bamboo-100 px-2.5 py-1 text-sm font-semibold text-[#6b5320]">
+        <p className="mt-2 inline-flex items-center gap-2 rounded-md bg-bamboo-100 px-2.5 py-1 text-sm font-semibold text-[#6b5320]">
           <Lock size={14} aria-hidden="true" /> {x.demo}
         </p>
       </div>
 
-      <ol className="mb-3 grid grid-cols-3 gap-1.5" aria-label={x.step(step)}>
+      <ol className="mb-3 grid grid-cols-3 gap-2.5" aria-label={x.step(step)}>
         {[1, 2, 3].map((n) => (
           <li key={n} className={`h-2 rounded-full ${n <= step ? "bg-tarp-600" : "bg-hair"}`} aria-current={n === step ? "step" : undefined} />
         ))}
@@ -122,7 +122,7 @@ export default function Login() {
         <form onSubmit={sendOtp} className={`${sheet} space-y-5 p-4 sm:p-6`} noValidate>
           <fieldset>
             <legend className="mb-2 text-sm font-semibold text-muted">{x.role}</legend>
-            <div className="grid grid-cols-3 gap-2 sm:grid-cols-5">
+            <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-5">
               {ROLES.map((r) => {
                 const Icon = ROLE_ICON[r];
                 const on = role === r;
@@ -132,7 +132,7 @@ export default function Login() {
                     type="button"
                     aria-pressed={on}
                     onClick={() => setRole(r)}
-                    className={`flex min-h-20 flex-col items-center justify-center gap-1 rounded-lg px-1 text-sm font-semibold leading-tight ${on ? "bg-tarp-600 text-white" : "bg-ground hover:bg-tarp-50"}`}
+                    className={`flex min-h-20 flex-col items-center justify-center gap-1.5 rounded-lg px-1 text-sm font-semibold leading-tight ${on ? "bg-tarp-600 text-white" : "bg-ground hover:bg-tarp-50"}`}
                   >
                     <span className="grid size-9 place-items-center rounded-md text-white" style={{ background: ROLE_COLOR[r] }}>
                       <Icon size={20} aria-hidden="true" />
@@ -144,7 +144,7 @@ export default function Login() {
             </div>
           </fieldset>
           <div>
-            <label htmlFor="phone" className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-muted">
+            <label htmlFor="phone" className="mb-1.5 flex items-center gap-2 text-sm font-semibold text-muted">
               <Smartphone size={16} aria-hidden="true" /> {x.phone}
             </label>
             <input
@@ -173,7 +173,7 @@ export default function Login() {
       {step === 2 && (
         <form onSubmit={login} className={`${sheet} space-y-4 p-4 sm:p-6`}>
           <div>
-            <label htmlFor="otp" className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-muted">
+            <label htmlFor="otp" className="mb-1.5 flex items-center gap-2 text-sm font-semibold text-muted">
               <KeyRound size={16} aria-hidden="true" /> {x.otp}
             </label>
             <input
@@ -218,7 +218,7 @@ export default function Login() {
               <p className="text-sm text-muted">{app.phone || app.user.phone}</p>
             </div>
             {app.verified && (
-              <span className="inline-flex items-center gap-1 rounded-md bg-fair-50 px-2 py-1 text-sm font-bold text-fair">
+              <span className="inline-flex items-center gap-1.5 rounded-md bg-fair-50 px-2 py-1 text-sm font-bold text-fair">
                 <BadgeCheck size={16} aria-hidden="true" /> {x.verified}
               </span>
             )}

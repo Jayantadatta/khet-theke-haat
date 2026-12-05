@@ -83,16 +83,16 @@ function Report({ cropId, x, lang, t }) {
   const short = (m) => label(m, lang).split(",")[0];
   return (
     <div className="space-y-3">
-      <div className="grid grid-cols-2 gap-2">
+      <div className="grid grid-cols-2 gap-2.5">
         <div className={`${box} bg-fair-50`}>
-          <p className="flex items-center gap-1 text-xs font-semibold text-muted">
+          <p className="flex items-center gap-1.5 text-xs font-semibold text-muted">
             <Store size={14} aria-hidden="true" /> {x.cheapest}
           </p>
           <p className="font-display text-2xl font-extrabold text-fair">৳{num(lo.p, lang)}</p>
           <p className="text-sm font-semibold">{short(lo.m)}</p>
         </div>
         <div className={box}>
-          <p className="flex items-center gap-1 text-xs font-semibold text-muted">
+          <p className="flex items-center gap-1.5 text-xs font-semibold text-muted">
             <Store size={14} aria-hidden="true" /> {x.dearest}
           </p>
           <p className="font-display text-2xl font-extrabold">৳{num(hi.p, lang)}</p>
@@ -100,7 +100,7 @@ function Report({ cropId, x, lang, t }) {
         </div>
       </div>
       <div className={box}>
-        <p className="flex items-center gap-1 text-xs font-semibold text-muted">
+        <p className="flex items-center gap-1.5 text-xs font-semibold text-muted">
           <DirIcon size={14} aria-hidden="true" /> {x.outlook}
         </p>
         <p className={`font-display text-2xl font-extrabold ${o.dir === "up" ? "text-jump" : o.dir === "down" ? "text-fair" : ""}`}>
@@ -111,20 +111,20 @@ function Report({ cropId, x, lang, t }) {
         </p>
       </div>
       <div className={box}>
-        <p className="flex items-center gap-1 text-xs font-semibold text-muted">
+        <p className="flex items-center gap-1.5 text-xs font-semibold text-muted">
           <Sprout size={14} aria-hidden="true" /> {x.source}
         </p>
         <p className="font-semibold">{x.sourceLine(label(src, lang), num(src.farmer, lang), unit)}</p>
       </div>
       <div className="grid gap-2 sm:grid-cols-2">
         <div className={box}>
-          <p className="flex items-center gap-1 text-xs font-semibold text-muted">
+          <p className="flex items-center gap-1.5 text-xs font-semibold text-muted">
             <CalendarCheck size={14} aria-hidden="true" /> {x.buyDay}
           </p>
           <p className="font-display text-xl font-extrabold">{lang === "bn" ? o.buyDayBn : o.buyDayEn}</p>
         </div>
         <div className={box}>
-          <p className="flex items-center gap-1 text-xs font-semibold text-muted">
+          <p className="flex items-center gap-1.5 text-xs font-semibold text-muted">
             <Scale size={14} aria-hidden="true" /> {x.sellDay}
           </p>
           <p className="font-display text-xl font-extrabold">
@@ -133,7 +133,7 @@ function Report({ cropId, x, lang, t }) {
         </div>
       </div>
       <div className={box}>
-        <p className="flex items-center gap-1 text-xs font-semibold text-muted">
+        <p className="flex items-center gap-1.5 text-xs font-semibold text-muted">
           <ShoppingCart size={14} aria-hidden="true" /> {x.demand}
         </p>
         <p className="font-semibold">{status}</p>
@@ -180,7 +180,7 @@ export default function Reports() {
           {CATEGORIES.map((k) => (
             <section key={k}>
               <h2 className="mb-1.5 text-sm font-bold text-muted">{t.cats[k]}</h2>
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+              <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
                 {crops
                   .filter((c) => c.cat === k)
                   .map((c) => {
@@ -220,7 +220,7 @@ export default function Reports() {
                 <button
                   type="button"
                   onClick={() => setToast(app.premium ? { message: x.pdfOk, note: x.pdfOkNote } : { message: x.pdfLocked, note: x.pdfLockedNote })}
-                  className="flex min-h-11 items-center gap-1.5 rounded-lg bg-ground px-3 text-sm font-bold hover:bg-tarp-50"
+                  className="flex min-h-11 items-center gap-2 rounded-lg bg-ground px-3 text-sm font-bold hover:bg-tarp-50"
                 >
                   <FileDown size={18} aria-hidden="true" /> {x.pdf} {!app.premium && <PremiumTag />}
                 </button>

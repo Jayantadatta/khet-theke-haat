@@ -150,7 +150,7 @@ export function CropIcon({ id, size = 24, className = "" }) {
 export function AiBadge() {
   const { t } = useLang();
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-md bg-ai-50 px-2.5 py-1 text-sm font-semibold text-ai">
+    <span className="inline-flex items-center gap-2 rounded-md bg-ai-50 px-2.5 py-1 text-sm font-semibold text-ai">
       <Sparkles size={15} aria-hidden="true" />
       {t.aiPreview}
     </span>
@@ -177,7 +177,9 @@ export function CropPicker({ value, onChange, legend, tone = "light", items = cr
   const cats = CATEGORIES.filter((k) => items.some((c) => c.cat === k));
   const current = items.find((c) => c.id === value)?.cat ?? cats[0];
   const [cat, setCat] = useState(current);
-  useEffect(() => setCat(current), [current]);
+  useEffect(() => {
+    setCat(current);
+  }, [current]);
   const shown = items.filter((c) => c.cat === cat);
   return (
     <fieldset className="min-w-0">
@@ -185,7 +187,7 @@ export function CropPicker({ value, onChange, legend, tone = "light", items = cr
         <legend className={`mb-2 text-sm font-semibold ${onTarp ? "text-tarp-100" : "text-muted"}`}>{legend}</legend>
       )}
       {cats.length > 1 && (
-        <div className="-mx-1 mb-2 flex gap-1.5 overflow-x-auto px-1 pb-1" role="group" aria-label={legend}>
+        <div className="-mx-1 mb-2 flex gap-2 overflow-x-auto px-1 pb-1" role="group" aria-label={legend}>
           {cats.map((k) => {
             const on = k === cat;
             return (
@@ -210,7 +212,7 @@ export function CropPicker({ value, onChange, legend, tone = "light", items = cr
           })}
         </div>
       )}
-      <div className="grid grid-cols-[repeat(auto-fill,minmax(68px,1fr))] gap-1.5">
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(76px,1fr))] gap-2.5">
         {shown.map((c) => {
           const active = c.id === value;
           return (
@@ -219,7 +221,7 @@ export function CropPicker({ value, onChange, legend, tone = "light", items = cr
               type="button"
               aria-pressed={active}
               onClick={() => onChange(c.id)}
-              className={`flex min-h-[64px] flex-col items-center justify-center gap-0.5 rounded-lg px-0.5 text-[13px] font-semibold leading-tight ${
+              className={`flex min-h-[74px] flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-1.5 text-[13px] font-semibold leading-tight ${
                 active
                   ? onTarp
                     ? "bg-sheet text-tarp-700 shadow-[0_2px_6px_rgba(0,0,0,0.25)]"
@@ -294,7 +296,7 @@ export function CrateYard({ journey: j, compact = false, animKey }) {
         {j.steps.map((s) => {
           const Icon = ROLE_ICON[s.role];
           return (
-            <span key={s.role} className="flex flex-col items-center gap-0.5 text-[13px] font-semibold leading-tight">
+            <span key={s.role} className="flex flex-col items-center gap-1 text-[13px] font-semibold leading-tight">
               <Icon size={18} style={{ color: ROLE_COLOR[s.role] }} aria-hidden="true" />
               {t.rolesShort[s.role]}
             </span>
@@ -303,11 +305,11 @@ export function CrateYard({ journey: j, compact = false, animKey }) {
       </div>
       {!compact && (
         <figcaption className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
-          <span className="flex items-center gap-1.5">
+          <span className="flex items-center gap-2">
             <span className="crate-seams inline-block h-3 w-4 rounded-[2px] bg-[#8a8f88]" style={{ "--crate-h": "12px" }} aria-hidden="true" />
             {t.yard.unit(num(unit, lang))}
           </span>
-          <span className="flex items-center gap-1.5">
+          <span className="flex items-center gap-2">
             <span className="inline-block h-3 w-4 rounded-[2px] bg-jump" aria-hidden="true" />
             {t.journey.biggest}
           </span>
@@ -360,7 +362,7 @@ export function CityPicker({ value, onChange, legend, tone = "light", cities }) 
   return (
     <fieldset className="min-w-0">
       <legend className={`mb-2 text-sm font-semibold ${onTarp ? "text-tarp-100" : "text-muted"}`}>{legend}</legend>
-      <div className="grid grid-cols-3 gap-1.5">
+      <div className="grid grid-cols-3 gap-2.5">
         {cities.map((c) => {
           const on = c.id === value;
           return (

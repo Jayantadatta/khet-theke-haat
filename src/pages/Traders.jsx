@@ -96,7 +96,7 @@ export default function Traders() {
                   <p className="font-semibold leading-snug">{lang === "bn" ? tr.nameBn : tr.nameEn}</p>
                   <p className="flex flex-wrap items-center gap-x-2 text-sm text-muted">
                     {t.roles[tr.role]}
-                    <span className="inline-flex items-center gap-0.5">
+                    <span className="inline-flex items-center gap-1">
                       <MapPin size={12} aria-hidden="true" />
                       {label(marketById(tr.market), lang).split(",")[0]}
                     </span>
@@ -116,10 +116,10 @@ export default function Traders() {
                 <p className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-muted">
                   <span>{x.history(label(cropById(tr.historyCrop), lang))}</span>
                   <span className="flex gap-3">
-                    <span className="flex items-center gap-1">
+                    <span className="flex items-center gap-1.5">
                       <span className="h-[3px] w-4 rounded bg-tarp-600" aria-hidden="true" /> {x.mine}
                     </span>
-                    <span className="flex items-center gap-1">
+                    <span className="flex items-center gap-1.5">
                       <span className="w-4 border-t-2 border-dashed border-muted" aria-hidden="true" /> {x.avg}
                     </span>
                   </span>
@@ -128,11 +128,11 @@ export default function Traders() {
               </div>
               <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-sm">
                 {tr.verified ? (
-                  <span className="inline-flex items-center gap-1 rounded-md bg-fair-50 px-2 py-1 font-semibold text-fair">
+                  <span className="inline-flex items-center gap-1.5 rounded-md bg-fair-50 px-2 py-1 font-semibold text-fair">
                     <BadgeCheck size={16} aria-hidden="true" /> {t.traders.verified}
                   </span>
                 ) : (
-                  <span className="inline-flex items-center gap-1 rounded-md border border-dashed border-muted px-2 py-1 font-semibold text-muted">
+                  <span className="inline-flex items-center gap-1.5 rounded-md border border-dashed border-muted px-2 py-1 font-semibold text-muted">
                     <Clock size={16} aria-hidden="true" /> {t.traders.notVerified}
                   </span>
                 )}
@@ -146,7 +146,7 @@ export default function Traders() {
                 <button
                   type="button"
                   onClick={() => setToast({ message: x.reported, note: x.reportedNote })}
-                  className="flex min-h-10 items-center gap-1.5 rounded-lg bg-sheet px-3 font-semibold text-jump ring-1 ring-hair hover:ring-jump"
+                  className="flex min-h-10 items-center gap-2 rounded-lg bg-sheet px-3 font-semibold text-jump ring-1 ring-hair hover:ring-jump"
                 >
                   <Flag size={15} aria-hidden="true" /> {x.report}
                 </button>
@@ -171,12 +171,12 @@ export default function Traders() {
                 <div className="min-w-0 flex-1">
                   <p className="flex flex-wrap items-center gap-x-1.5 font-semibold leading-tight">
                     {r.mine ? `${x.you} (${t.roles[r.role]})` : t.roles[r.role]}
-                    <span className={`inline-flex items-center gap-1 text-sm ${r.action === "bought" ? "text-tarp-700" : "text-farmer"}`}>
+                    <span className={`inline-flex items-center gap-1.5 text-sm ${r.action === "bought" ? "text-tarp-700" : "text-farmer"}`}>
                       {r.action === "bought" ? <ShoppingBag size={14} aria-hidden="true" /> : <HandCoins size={14} aria-hidden="true" />}
                       {r.action === "bought" ? x.bought : x.sold}
                     </span>
                   </p>
-                  <p className="flex items-center gap-1 truncate text-sm text-muted">
+                  <p className="flex items-center gap-1.5 truncate text-sm text-muted">
                     <CropIcon id={r.crop} size={16} /> {label(crop, lang)} · {label(marketById(r.market), lang).split(",")[0]} ·{" "}
                     {r.date === today ? "" : `${shortDate(r.date, lang)} `}
                     {num(r.time, lang)}

@@ -90,7 +90,7 @@ const MONTHS = { bn: ["জুলাই", "আগস্ট", "সেপ্টে"
 function Stat({ icon: Icon, k, v, tone = "" }) {
   return (
     <div className={`${sheet} p-4`}>
-      <p className="flex items-center gap-1.5 text-sm font-semibold text-muted">
+      <p className="flex items-center gap-2 text-sm font-semibold text-muted">
         <Icon size={16} aria-hidden="true" /> {k}
       </p>
       <p className={`font-display mt-1 text-[30px] font-extrabold leading-none ${tone}`}>{v}</p>
@@ -105,7 +105,7 @@ function Outlook({ cropId, x, lang }) {
     <li className="flex items-center gap-3 py-2.5">
       <CropIcon id={cropId} size={30} />
       <span className="min-w-0 flex-1 font-semibold">{label(cropById(cropId), lang)}</span>
-      <span className={`flex items-center gap-1 text-sm font-bold ${o.dir === "up" ? "text-fair" : o.dir === "down" ? "text-jump" : "text-muted"}`}>
+      <span className={`flex items-center gap-1.5 text-sm font-bold ${o.dir === "up" ? "text-fair" : o.dir === "down" ? "text-jump" : "text-muted"}`}>
         <Icon size={17} aria-hidden="true" />
         {o.dir === "flat" ? x.flat : `${o.dir === "up" ? "+" : "−"}${num(o.pct, lang)}% ${x[o.dir]}`}
       </span>
@@ -149,10 +149,10 @@ export default function Dashboard() {
             </ResponsiveContainer>
           </div>
           <p className="mt-1 flex gap-4 text-xs text-muted">
-            <span className="flex items-center gap-1">
+            <span className="flex items-center gap-1.5">
               <span className="size-3 rounded-sm bg-tarp-600" aria-hidden="true" /> {x.spending}
             </span>
-            <span className="flex items-center gap-1">
+            <span className="flex items-center gap-1.5">
               <span className="size-3 rounded-sm bg-fair" aria-hidden="true" /> {x.saved}
             </span>
           </p>
@@ -221,7 +221,7 @@ export default function Dashboard() {
           <p className="font-display text-2xl font-extrabold">
             {x.bestSellLine(label(marketById(o.sellMarket), lang).split(",")[0], lang === "bn" ? o.sellDayBn : o.sellDayEn)}
           </p>
-          <Link to="/forecast" className="mt-1 inline-flex min-h-10 items-center gap-1 font-semibold text-tarp-100 hover:text-white">
+          <Link to="/forecast" className="mt-1 inline-flex min-h-10 items-center gap-1.5 font-semibold text-tarp-100 hover:text-white">
             {t.nav.forecast} <ArrowRight size={16} aria-hidden="true" />
           </Link>
         </section>
@@ -269,7 +269,7 @@ export default function Dashboard() {
           })}
         </ul>
       </section>
-      <Link to="/calculator" className={`${sheet} press flex min-h-16 items-center gap-3 p-4 font-semibold hover:ring-1 hover:ring-tarp-500`}>
+      <Link to="/calculator" className={`${sheet} press lift flex min-h-16 items-center gap-4 p-4 font-semibold hover:ring-1 hover:ring-tarp-500`}>
         <span className="grid size-11 place-items-center rounded-lg bg-tarp-600 text-white">
           <Calculator size={22} aria-hidden="true" />
         </span>
@@ -290,7 +290,7 @@ export default function Dashboard() {
           <p className="flex flex-wrap items-center gap-x-2 text-muted">
             {lang === "bn" ? u.nameBn : u.nameEn} · {t.roles[app.role]}
             {app.verified && (
-              <span className="inline-flex items-center gap-1 text-sm font-bold text-fair">
+              <span className="inline-flex items-center gap-1.5 text-sm font-bold text-fair">
                 <BadgeCheck size={15} aria-hidden="true" /> NID
               </span>
             )}
@@ -301,7 +301,7 @@ export default function Dashboard() {
       {/* demo role switch */}
       <fieldset className="mb-4">
         <legend className="mb-1.5 text-sm font-semibold text-muted">{x.demoRole}</legend>
-        <div className="grid grid-cols-5 gap-1.5">
+        <div className="grid grid-cols-5 gap-2">
           {ROLES.map((r) => {
             const Icon = ROLE_ICON[r];
             const on = app.role === r;
@@ -311,7 +311,7 @@ export default function Dashboard() {
                 type="button"
                 aria-pressed={on}
                 onClick={() => app.setRole(r)}
-                className={`flex min-h-16 flex-col items-center justify-center gap-0.5 rounded-lg px-0.5 text-xs font-bold leading-tight ${on ? "bg-tarp-600 text-white" : "bg-sheet ring-1 ring-hair hover:ring-tarp-500"}`}
+                className={`flex min-h-16 flex-col items-center justify-center gap-1 rounded-lg px-0.5 text-xs font-bold leading-tight ${on ? "bg-tarp-600 text-white" : "bg-sheet ring-1 ring-hair hover:ring-tarp-500"}`}
               >
                 <Icon size={20} aria-hidden="true" style={{ color: on ? undefined : ROLE_COLOR[r] }} />
                 {t.rolesShort[r]}
@@ -332,7 +332,7 @@ export default function Dashboard() {
 
         <aside className="space-y-4">
           <section className={`${sheet} space-y-2 p-4`}>
-            <p className="flex items-center gap-1.5 text-sm font-semibold text-muted">
+            <p className="flex items-center gap-2 text-sm font-semibold text-muted">
               <Crown size={16} aria-hidden="true" /> {x.plan}
             </p>
             <p className="font-display text-2xl font-extrabold">{app.premium ? (lang === "bn" ? planById(app.plan).nameBn : planById(app.plan).nameEn) : x.basic}</p>

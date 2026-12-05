@@ -54,7 +54,7 @@ function Signal({ c, pct, conf, dir, x, lang }) {
     <li className="flex items-center gap-2 py-2">
       <CropIcon id={c.id} size={24} />
       <span className="min-w-0 flex-1 truncate text-[15px] font-semibold">{label(c, lang)}</span>
-      <span className={`flex items-center gap-1 text-sm font-bold ${dir === "up" ? "text-jump" : dir === "down" ? "text-fair" : "text-muted"}`}>
+      <span className={`flex items-center gap-1.5 text-sm font-bold ${dir === "up" ? "text-jump" : dir === "down" ? "text-fair" : "text-muted"}`}>
         <Icon size={16} aria-hidden="true" />
         {dir === "flat" ? x.flat : `${dir === "up" ? "+" : "−"}${num(pct, lang)}% ${x[dir]}`}
       </span>
@@ -105,10 +105,10 @@ export default function Forecast() {
             <CropIcon id={cropId} size={24} /> {label(crop, lang)} · {t.forecast.chartTitle}
           </h2>
           <div className="mb-2 mt-1 flex flex-wrap gap-x-4 text-xs text-muted">
-            <span className="flex items-center gap-1.5">
+            <span className="flex items-center gap-2">
               <span className="h-[3px] w-5 rounded" style={{ background: INK }} aria-hidden="true" /> {t.forecast.actual}
             </span>
-            <span className="flex items-center gap-1.5">
+            <span className="flex items-center gap-2">
               <span className="h-0 w-5 border-t-[3px] border-dashed" style={{ borderColor: PREDICT }} aria-hidden="true" /> {t.forecast.predicted}
             </span>
           </div>
@@ -160,10 +160,10 @@ export default function Forecast() {
               </b>
             </p>
             <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 border-t border-white/25 pt-3 text-sm text-tarp-100">
-              <span className="flex items-center gap-1">
+              <span className="flex items-center gap-1.5">
                 <MapPin size={14} aria-hidden="true" /> {label(market, lang)}
               </span>
-              <span className="flex items-center gap-1">
+              <span className="flex items-center gap-1.5">
                 <Gauge size={14} aria-hidden="true" /> {t.forecast.confidence}: {num(f.confidence, lang)}%
               </span>
               <span>{shortDate(f.best.date, lang)}</span>
@@ -200,7 +200,7 @@ export default function Forecast() {
                 <div className="min-w-0 flex-1">
                   <p className="text-xs font-bold text-muted">{x.kinds[fc.kind]}</p>
                   <p className="font-semibold leading-snug">{lang === "bn" ? fc.bn : fc.en}</p>
-                  <p className={`mt-1 flex items-center gap-1 text-sm font-bold ${up ? "text-jump" : "text-fair"}`}>
+                  <p className={`mt-1 flex items-center gap-1.5 text-sm font-bold ${up ? "text-jump" : "text-fair"}`}>
                     {up ? <ArrowUp size={16} aria-hidden="true" /> : <ArrowDown size={16} aria-hidden="true" />}
                     {up ? x.dirUp : x.dirDown} · <span className="text-muted">{x.impact[fc.impact]}</span>
                   </p>

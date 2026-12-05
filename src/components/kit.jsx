@@ -45,7 +45,7 @@ export function QuotaPill({ className = "" }) {
   const { left, premium } = useApp();
   return (
     <span
-      className={`inline-flex min-h-8 items-center gap-1.5 rounded-md px-2.5 py-1 text-sm font-semibold ${
+      className={`inline-flex min-h-8 items-center gap-2 rounded-md px-2.5 py-1 text-sm font-semibold ${
         premium ? "bg-fair-50 text-fair" : left ? "bg-tarp-50 text-tarp-700" : "bg-jump-50 text-jump"
       } ${className}`}
     >
@@ -58,7 +58,7 @@ export function QuotaPill({ className = "" }) {
 export function PremiumTag({ b2b = false }) {
   const x = useTx(TX);
   return (
-    <span className="inline-flex items-center gap-1 rounded-md bg-ink px-2 py-0.5 text-xs font-bold text-white">
+    <span className="inline-flex items-center gap-1.5 rounded-md bg-ink px-2 py-0.5 text-xs font-bold text-white">
       <Crown size={13} aria-hidden="true" />
       {b2b ? x.premiumB2B : x.premium}
     </span>
@@ -129,10 +129,10 @@ export function NumberField({ id, label, icon: Icon, value, onChange, step = 1, 
   const btn = "grid size-12 shrink-0 place-items-center rounded-lg bg-ground text-ink hover:bg-tarp-50";
   return (
     <div>
-      <label htmlFor={id} className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-muted">
+      <label htmlFor={id} className="mb-1.5 flex items-center gap-2 text-sm font-semibold text-muted">
         {Icon && <Icon size={16} aria-hidden="true" />} {label}
       </label>
-      <div className="flex items-center gap-1.5">
+      <div className="flex items-center gap-2">
         <button type="button" className={btn} onClick={() => bump(-step)} aria-label={`− ${step}`}>
           <Minus size={20} aria-hidden="true" />
         </button>
@@ -162,7 +162,7 @@ export function AreaSelect({ id, value, onChange, label, areas, cities, lang, ic
   const groups = cities.filter((c) => areas.some((a) => a.city === c.id));
   return (
     <div>
-      <label htmlFor={id} className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-muted">
+      <label htmlFor={id} className="mb-1.5 flex items-center gap-2 text-sm font-semibold text-muted">
         {Icon && <Icon size={16} aria-hidden="true" />} {label}
       </label>
       <select id={id} value={value} onChange={(e) => onChange(e.target.value)} className={field}>

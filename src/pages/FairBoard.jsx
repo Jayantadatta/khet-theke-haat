@@ -62,7 +62,7 @@ export default function FairBoard() {
       <CityPicker value={cityId} onChange={setCityId} legend={t.fair.city} cities={cities} />
 
       {/* the screen's one reversed plate: how many prices break the fair range */}
-      <section className="mt-4 grid grid-cols-3 gap-2 rounded-xl bg-tarp-600 p-4 text-white sm:p-5" aria-live="polite">
+      <section className="mt-4 grid grid-cols-3 gap-2.5 rounded-xl bg-tarp-600 p-4 text-white sm:p-5" aria-live="polite">
         {[
           ["above", t.fair.above, "text-[#ffb4a8]"],
           ["fair", t.fair.within, "text-[#9fe0b4]"],

@@ -222,7 +222,7 @@ export default function Heatmap() {
               <Locked locked={!app.premium} kind="premium" className="mt-2 min-h-64">
                 <div className="mt-2 space-y-3">
                   <p className="font-display text-2xl font-extrabold">{label(s, lang)}</p>
-                  <div className="grid grid-cols-3 gap-2 text-center">
+                  <div className="grid grid-cols-3 gap-2.5 text-center">
                     {[
                       [Factory, x.production, `${num(sd.supply, lang)}${x.of100}`],
                       [ShoppingCart, x.demandLvl, `${num(sd.demand, lang)}${x.of100}`],

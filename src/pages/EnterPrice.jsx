@@ -196,7 +196,7 @@ export default function EnterPrice() {
             </section>
           ) : (
             <form onSubmit={submit} className={`${sheet} space-y-5 p-4 sm:p-6`} noValidate>
-              <ol className="grid grid-cols-3 gap-1.5" aria-label={x.step(step)}>
+              <ol className="grid grid-cols-3 gap-2.5" aria-label={x.step(step)}>
                 {[1, 2, 3].map((n) => (
                   <li key={n} className={`h-2 rounded-full ${n <= step ? "bg-tarp-600" : "bg-hair"}`} />
                 ))}
@@ -222,7 +222,7 @@ export default function EnterPrice() {
                   <h2 className="font-display text-2xl font-extrabold">{x.s2}</h2>
                   <CropPicker value={form.crop} onChange={(v) => set("crop", v)} legend={x.item} />
                   <div>
-                    <label htmlFor="e-market" className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-muted">
+                    <label htmlFor="e-market" className="mb-1.5 flex items-center gap-2 text-sm font-semibold text-muted">
                       <MapPin size={16} aria-hidden="true" /> {x.market}
                     </label>
                     <select id="e-market" value={form.market} onChange={(e) => set("market", e.target.value)} className={field}>
@@ -245,7 +245,7 @@ export default function EnterPrice() {
                 <div className="space-y-4">
                   <h2 className="font-display text-2xl font-extrabold">{x.s3}</h2>
                   <div>
-                    <label htmlFor="e-price" className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-muted">
+                    <label htmlFor="e-price" className="mb-1.5 flex items-center gap-2 text-sm font-semibold text-muted">
                       <Banknote size={16} aria-hidden="true" /> {x.price(unit)}
                     </label>
                     <div className="relative">
@@ -271,7 +271,7 @@ export default function EnterPrice() {
                     )}
                   </div>
                   <div>
-                    <label htmlFor="e-date" className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-muted">
+                    <label htmlFor="e-date" className="mb-1.5 flex items-center gap-2 text-sm font-semibold text-muted">
                       <CalendarDays size={16} aria-hidden="true" /> {x.date}
                     </label>
                     <input id="e-date" type="date" value={form.date} max={today} onChange={(e) => set("date", e.target.value)} className={field} />
@@ -281,7 +281,7 @@ export default function EnterPrice() {
 
               <div className="flex gap-2">
                 {step > 1 && (
-                  <button type="button" onClick={() => setStep(step - 1)} className="flex min-h-14 items-center gap-1.5 rounded-lg bg-ground px-4 font-semibold hover:bg-tarp-50">
+                  <button type="button" onClick={() => setStep(step - 1)} className="flex min-h-14 items-center gap-2 rounded-lg bg-ground px-4 font-semibold hover:bg-tarp-50">
                     <ArrowLeft size={20} aria-hidden="true" /> {x.back}
                   </button>
                 )}
