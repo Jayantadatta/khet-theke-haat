@@ -89,7 +89,7 @@ function Buyer({ x, lang, t }) {
   const best = rows[0];
   const worst = rows[rows.length - 1];
   return (
-    <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
       <div className={`${sheet} space-y-4 p-4 sm:p-5`}>
         <CropPicker value={crop} onChange={setCrop} legend={x.item} />
         <NumberField id="b-qty" label={`${x.qty} (${unit})`} icon={Scale} value={qty} onChange={setQty} step={1} suffix={unit} />
@@ -154,7 +154,7 @@ function Seller({ x, lang, t }) {
   };
 
   return (
-    <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
       <div className={`${sheet} space-y-4 p-4 sm:p-5`}>
         <CropPicker value={crop} onChange={changeCrop} legend={x.item} />
         <NumberField id="s-qty" label={`${x.qty} (${unit})`} icon={Scale} value={qty} onChange={setQty} step={10} suffix={unit} />

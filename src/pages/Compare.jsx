@@ -1,3 +1,4 @@
+import AdBanner from "../components/AdBanner";
 import { Link, useSearchParams } from "react-router";
 import { ArrowRight, CheckCircle2, Trophy, MapPin, Truck } from "lucide-react";
 import { useLang, num, label } from "../i18n";
@@ -271,6 +272,8 @@ export default function Compare() {
           {t.home.see} <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </section>
+
+      <AdBanner layout="row" className="mt-8" />
     </div>
   );
 }

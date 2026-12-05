@@ -25,6 +25,7 @@ const TX = {
       "ক্রেতা: মাসে ৳৪৯ — সস্তা বাজার বেছে মাসে কয়েকশো টাকা সাশ্রয়",
       "পাইকার ও আড়তদার: হিসাব যন্ত্র প্রো ও চাহিদা-সরবরাহ ম্যাপ",
       "সুপারশপ, সরকারি বাজার মনিটর, এনজিও ও গবেষক: পুরো ডেটা ও এক্সপোর্ট",
+      "বিজ্ঞাপনদাতা: ফ্রি ব্যবহারকারীরা হোম ও তুলনা পাতায় লেবেল করা বিজ্ঞাপন দেখেন (যেমন ডেমোতে R&R Perfumes); প্রিমিয়ামে বিজ্ঞাপন নেই",
     ],
     note: "ডেমো: পেমেন্ট করলে শুধু এই সেশনে প্রিমিয়াম চালু হয়; পাতা রিলোড করলে আবার বেসিক।",
     back: "বেসিকে ফিরে যান",
@@ -45,6 +46,7 @@ const TX = {
       "Shoppers: ৳49 a month — save a few hundred taka a month by choosing cheaper markets",
       "Wholesalers and aratdars: calculator pro and the demand-supply map",
       "Supermarkets, government market monitors, NGOs and researchers: full data and export",
+      "Advertisers: free users see labelled ads on Home and Compare (like R&R Perfumes in this demo); Premium has no ads",
     ],
     note: "Demo: paying turns on Premium for this session only; reloading the page goes back to Basic.",
     back: "Back to Basic",
@@ -73,7 +75,7 @@ export default function Premium() {
         </div>
       </div>
 
-      <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <ul className="grid grid-cols-[minmax(0,1fr)] gap-4 sm:grid-cols-2 xl:grid-cols-4">
         {plans.map((p) => {
           const Icon = ICON[p.id];
           const current = app.plan === p.id;

@@ -408,7 +408,7 @@ export default function Bot() {
             <div>
               <h2 className="font-display text-2xl font-extrabold">{bl.can}</h2>
               <p className="mb-3 text-sm text-muted">{bl.canSub}</p>
-              <ul className="grid gap-3 sm:grid-cols-2">
+              <ul className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2">
                 {USE_CASES.map((c, i) => (
                   <li key={c.id}>
                     <UseCaseCard c={c} lang={botLang} onAsk={ask} x={bl} delay={80 + i * 60} />
@@ -419,7 +419,7 @@ export default function Bot() {
 
             <div>
               <h2 className="mb-3 font-display text-xl font-extrabold">{bl.who}</h2>
-              <ul className="grid gap-3 sm:grid-cols-3">
+              <ul className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-3">
                 {bl.whoList.map(([who, what], i) => {
                   const Icon = WHO_ICONS[i];
                   return (

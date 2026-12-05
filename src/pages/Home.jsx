@@ -1,3 +1,4 @@
+import AdBanner from "../components/AdBanner";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { Search, ArrowRight, ShoppingBasket, Tractor, MapPin, Landmark, Bot, Calculator } from "lucide-react";
@@ -47,7 +48,7 @@ export default function Home() {
   return (
     <div className="space-y-8">
       {/* the screen's one reversed plate: the tarp, with the product working inside it */}
-      <section className="grid gap-5 rounded-2xl bg-tarp-600 p-5 text-white sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-10 lg:p-9">
+      <section className="grid grid-cols-[minmax(0,1fr)] gap-5 rounded-2xl bg-tarp-600 p-5 text-white sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-10 lg:p-9">
         <div>
           <h1 className="font-display text-[28px] font-extrabold leading-[1.15] sm:text-[44px]">{t.tagline}</h1>
           <p className="mt-2 max-w-[42ch] text-[15px] text-tarp-100 sm:mt-3 sm:text-lg">{t.home.heroLead}</p>
@@ -55,7 +56,7 @@ export default function Home() {
             <CropIcon id="begun" size={24} className="shrink-0 rounded-full bg-white p-0.5" />
             {t.home.heroFact(label(heroCrop, lang), marketShort, num(hero.prices.farmer, lang), num(hero.prices.retailer, lang))}
           </p>
-          <div className="mt-4 grid gap-3 text-ink sm:grid-cols-2 lg:hidden">
+          <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-3 text-ink sm:grid-cols-2 lg:hidden">
             <Door to="/compare" icon={ShoppingBasket} title={t.home.buyDoor} sub={t.home.buyDoorSub} color="var(--color-retailer)" />
           <Door to="/enter" icon={Tractor} title={t.home.sellDoor} sub={t.home.sellDoorSub} color="var(--color-farmer)" />
           </div>
@@ -142,6 +143,8 @@ export default function Home() {
         )}
       </form>
 
+      {/* desktop: the top markups and the sponsored card share a row; phone: stacked */}
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-end lg:gap-6">
       <section aria-labelledby="top-title">
         <h2 id="top-title" className="font-display text-2xl font-extrabold">{t.home.topTitle}</h2>
         <p className="text-sm text-muted">{t.home.topSub}</p>
@@ -171,6 +174,9 @@ export default function Home() {
           })}
         </ol>
       </section>
+
+      <AdBanner />
+      </div>
 
       <Link
         to="/fair"

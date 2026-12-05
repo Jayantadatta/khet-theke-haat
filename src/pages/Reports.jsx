@@ -116,7 +116,7 @@ function Report({ cropId, x, lang, t }) {
         </p>
         <p className="font-semibold">{x.sourceLine(label(src, lang), num(src.farmer, lang), unit)}</p>
       </div>
-      <div className="grid gap-2 sm:grid-cols-2">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-2 sm:grid-cols-2">
         <div className={box}>
           <p className="flex items-center gap-1.5 text-xs font-semibold text-muted">
             <CalendarCheck size={14} aria-hidden="true" /> {x.buyDay}
@@ -175,7 +175,7 @@ export default function Reports() {
         </div>
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start">
         <div className="space-y-4">
           {CATEGORIES.map((k) => (
             <section key={k}>

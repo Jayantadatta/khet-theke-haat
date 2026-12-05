@@ -98,7 +98,7 @@ export default function Forecast() {
 
       <CropPicker value={cropId} onChange={setCropId} legend={t.journey.crop} items={FORECAST_ITEMS} />
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-start">
+      <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-start">
         {/* the screen's dominant shape: the chart */}
         <section className="rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)] sm:p-6">
           <h2 className="flex items-center gap-2 font-semibold">
@@ -188,7 +188,7 @@ export default function Forecast() {
         <h2 id="reasons" className="font-display flex flex-wrap items-center gap-2 text-2xl font-extrabold">
           {x.reasons} <AiBadge />
         </h2>
-        <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+        <ul className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-2 sm:grid-cols-2">
           {factors.map((fc) => {
             const Icon = KIND_ICON[fc.kind];
             const up = fc.dir === "up";
@@ -236,7 +236,7 @@ export default function Forecast() {
           {x.signals} <AiBadge />
         </h2>
         <p className="text-sm text-muted">{x.likely}</p>
-        <div className="mt-3 grid gap-4 lg:grid-cols-2">
+        <div className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
           <div className="rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)]">
             <h3 className="font-semibold">{x.free3}</h3>
             <ul className="divide-y divide-hair">

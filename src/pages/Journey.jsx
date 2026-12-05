@@ -60,7 +60,7 @@ export default function Journey() {
       {/* the canopy: crop and market are chosen under the tarp */}
       <div className="-mx-4 -mt-5 bg-tarp-600 px-4 pb-4 pt-5 text-white lg:mx-0 lg:mt-0 lg:rounded-xl lg:p-6">
         <h1 className="font-display mb-3 text-[26px] font-extrabold leading-tight sm:text-[32px]">{t.journey.title}</h1>
-        <div className="grid gap-3 md:grid-cols-[1fr_260px] md:items-end">
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-3 md:grid-cols-[1fr_260px] md:items-end">
         <CropPicker value={cropId} onChange={(v) => set("crop", v)} legend={t.journey.crop} tone="tarp" />
         <div>
           <label htmlFor="market" className="mb-2 flex items-center gap-2 text-sm font-semibold text-tarp-100">
@@ -86,7 +86,7 @@ export default function Journey() {
         </div>
       </div>
 
-      <div className="mt-4 grid gap-6 lg:mt-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-start">
+      <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-6 lg:mt-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-start">
         <section className="rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)] sm:p-6" aria-labelledby="total-label">
                     <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 rounded-lg bg-tarp-50 px-4 py-3 text-tarp-700">
             <p id="total-label" className="max-w-[16ch] text-sm font-semibold leading-snug">

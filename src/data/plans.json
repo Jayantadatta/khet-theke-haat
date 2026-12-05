@@ -11,13 +11,15 @@
         "দামের পথ",
         "বাজার তুলনা",
         "ন্যায্য দাম বোর্ডের সারাংশ",
-        "সপ্তাহে ২টি AI রিপোর্ট"
+        "সপ্তাহে ২টি AI রিপোর্ট",
+        "বিজ্ঞাপনসহ (লেবেল করা)"
       ],
       "featEn": [
         "Price journey",
         "Market comparison",
         "Fair-price board summary",
-        "2 AI reports a week"
+        "2 AI reports a week",
+        "With labelled ads"
       ]
     },
     {
@@ -27,12 +29,14 @@
       "nameBn": "প্রিমিয়াম ব্যক্তিগত",
       "nameEn": "Premium Personal",
       "featBn": [
+        "কোনো বিজ্ঞাপন নেই",
         "সীমাহীন বট বিশ্লেষণ ও রিপোর্ট",
         "পুরো ৭ দিনের পূর্বাভাস",
         "কেনাকাটার রিমাইন্ডার",
         "PDF রিপোর্ট"
       ],
       "featEn": [
+        "No ads",
         "Unlimited bot analysis and reports",
         "Full 7-day forecast",
         "Shopping reminders",

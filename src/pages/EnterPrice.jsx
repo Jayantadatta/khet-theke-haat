@@ -133,7 +133,7 @@ export default function EnterPrice() {
     <div>
       <PageTitle title={x.title} sub={x.sub} />
 
-      <div className="grid gap-6 lg:grid-cols-[300px_minmax(0,1fr)] lg:items-start">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[300px_minmax(0,1fr)] lg:items-start">
         <section className="flex flex-col items-center gap-3 rounded-xl bg-tarp-600 px-5 py-6 text-center text-white lg:sticky lg:top-10">
           <button
             type="button"

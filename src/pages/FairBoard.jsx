@@ -119,7 +119,7 @@ export default function FairBoard() {
                         /{t.units[c.unit]} · {t.fair.confidence} {num(range.confidence, lang)}%
                       </span>
                     </div>
-                    <div className="mt-2 grid gap-2 sm:grid-cols-2">
+                    <div className="mt-2 grid grid-cols-[minmax(0,1fr)] gap-2 sm:grid-cols-2">
                       {cells.map(({ m, price, status }) => (
                         <Link
                           key={m.id}

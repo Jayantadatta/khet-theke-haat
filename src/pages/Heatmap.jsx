@@ -139,7 +139,7 @@ export default function Heatmap() {
         />
       </div>
 
-      <div className="mt-4 grid gap-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-start">
+      <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-start">
         <section className={`${sheet} p-3 sm:p-5`} aria-label={x.title}>
           <p className="mb-2 text-sm font-semibold text-muted">{x.pick}</p>
           <div className="grid gap-1" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, gridTemplateRows: `repeat(${rows}, auto)` }}>
