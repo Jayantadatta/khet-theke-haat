@@ -1,0 +1,2386 @@
+{
+  "note": "Demo data. Supply and demand levels are scripted for the mockup (0-100 scale).",
+  "districts": [
+    {
+      "id": "dinajpur",
+      "bn": "দিনাজপুর",
+      "en": "Dinajpur",
+      "x": 1,
+      "y": 0,
+      "km": {
+        "dhaka": 330,
+        "ctg": 570,
+        "rajshahi": 210
+      }
+    },
+    {
+      "id": "rangpur",
+      "bn": "রংপুর",
+      "en": "Rangpur",
+      "x": 2,
+      "y": 0,
+      "km": {
+        "dhaka": 300,
+        "ctg": 540,
+        "rajshahi": 200
+      }
+    },
+    {
+      "id": "naogaon",
+      "bn": "নওগাঁ",
+      "en": "Naogaon",
+      "x": 1,
+      "y": 1,
+      "km": {
+        "dhaka": 250,
+        "ctg": 500,
+        "rajshahi": 100
+      }
+    },
+    {
+      "id": "bogura",
+      "bn": "বগুড়া",
+      "en": "Bogura",
+      "x": 2,
+      "y": 1,
+      "km": {
+        "dhaka": 200,
+        "ctg": 440,
+        "rajshahi": 110
+      }
+    },
+    {
+      "id": "mymensingh",
+      "bn": "ময়মনসিংহ",
+      "en": "Mymensingh",
+      "x": 4,
+      "y": 1,
+      "km": {
+        "dhaka": 120,
+        "ctg": 330,
+        "rajshahi": 260
+      }
+    },
+    {
+      "id": "sylhet",
+      "bn": "সিলেট",
+      "en": "Sylhet",
+      "x": 6,
+      "y": 1,
+      "km": {
+        "dhaka": 240,
+        "ctg": 360,
+        "rajshahi": 480
+      }
+    },
+    {
+      "id": "rajshahi",
+      "bn": "রাজশাহী",
+      "en": "Rajshahi",
+      "x": 0,
+      "y": 2,
+      "km": {
+        "dhaka": 250,
+        "ctg": 500,
+        "rajshahi": 0
+      }
+    },
+    {
+      "id": "natore",
+      "bn": "নাটোর",
+      "en": "Natore",
+      "x": 1,
+      "y": 2,
+      "km": {
+        "dhaka": 210,
+        "ctg": 460,
+        "rajshahi": 45
+      }
+    },
+    {
+      "id": "tangail",
+      "bn": "টাঙ্গাইল",
+      "en": "Tangail",
+      "x": 3,
+      "y": 2,
+      "km": {
+        "dhaka": 95,
+        "ctg": 340,
+        "rajshahi": 170
+      }
+    },
+    {
+      "id": "gazipur",
+      "bn": "গাজীপুর",
+      "en": "Gazipur",
+      "x": 4,
+      "y": 2,
+      "km": {
+        "dhaka": 35,
+        "ctg": 270,
+        "rajshahi": 240
+      }
+    },
+    {
+      "id": "narsingdi",
+      "bn": "নরসিংদী",
+      "en": "Narsingdi",
+      "x": 5,
+      "y": 2,
+      "km": {
+        "dhaka": 55,
+        "ctg": 210,
+        "rajshahi": 290
+      }
+    },
+    {
+      "id": "pabna",
+      "bn": "পাবনা",
+      "en": "Pabna",
+      "x": 1,
+      "y": 3,
+      "km": {
+        "dhaka": 160,
+        "ctg": 400,
+        "rajshahi": 110
+      }
+    },
+    {
+      "id": "manikganj",
+      "bn": "মানিকগঞ্জ",
+      "en": "Manikganj",
+      "x": 3,
+      "y": 3,
+      "km": {
+        "dhaka": 65,
+        "ctg": 310,
+        "rajshahi": 200
+      }
+    },
+    {
+      "id": "dhaka",
+      "bn": "ঢাকা",
+      "en": "Dhaka",
+      "x": 4,
+      "y": 3,
+      "km": {
+        "dhaka": 0,
+        "ctg": 250,
+        "rajshahi": 250
+      }
+    },
+    {
+      "id": "kushtia",
+      "bn": "কুষ্টিয়া",
+      "en": "Kushtia",
+      "x": 0,
+      "y": 4,
+      "km": {
+        "dhaka": 190,
+        "ctg": 430,
+        "rajshahi": 120
+      }
+    },
+    {
+      "id": "rajbari",
+      "bn": "রাজবাড়ী",
+      "en": "Rajbari",
+      "x": 2,
+      "y": 4,
+      "km": {
+        "dhaka": 130,
+        "ctg": 370,
+        "rajshahi": 150
+      }
+    },
+    {
+      "id": "munshiganj",
+      "bn": "মুন্সিগঞ্জ",
+      "en": "Munshiganj",
+      "x": 4,
+      "y": 4,
+      "km": {
+        "dhaka": 30,
+        "ctg": 260,
+        "rajshahi": 270
+      }
+    },
+    {
+      "id": "cumilla",
+      "bn": "কুমিল্লা",
+      "en": "Cumilla",
+      "x": 5,
+      "y": 4,
+      "km": {
+        "dhaka": 100,
+        "ctg": 150,
+        "rajshahi": 350
+      }
+    },
+    {
+      "id": "jhenaidah",
+      "bn": "ঝিনাইদহ",
+      "en": "Jhenaidah",
+      "x": 1,
+      "y": 5,
+      "km": {
+        "dhaka": 190,
+        "ctg": 430,
+        "rajshahi": 170
+      }
+    },
+    {
+      "id": "faridpur",
+      "bn": "ফরিদপুর",
+      "en": "Faridpur",
+      "x": 2,
+      "y": 5,
+      "km": {
+        "dhaka": 110,
+        "ctg": 340,
+        "rajshahi": 200
+      }
+    },
+    {
+      "id": "khagrachari",
+      "bn": "খাগড়াছড়ি",
+      "en": "Khagrachari",
+      "x": 6,
+      "y": 5,
+      "km": {
+        "dhaka": 270,
+        "ctg": 110,
+        "rajshahi": 520
+      }
+    },
+    {
+      "id": "jashore",
+      "bn": "যশোর",
+      "en": "Jashore",
+      "x": 1,
+      "y": 6,
+      "km": {
+        "dhaka": 165,
+        "ctg": 410,
+        "rajshahi": 230
+      }
+    },
+    {
+      "id": "barishal",
+      "bn": "বরিশাল",
+      "en": "Barishal",
+      "x": 3,
+      "y": 6,
+      "km": {
+        "dhaka": 180,
+        "ctg": 330,
+        "rajshahi": 350
+      }
+    },
+    {
+      "id": "chattogram",
+      "bn": "চট্টগ্রাম",
+      "en": "Chattogram",
+      "x": 5,
+      "y": 6,
+      "km": {
+        "dhaka": 250,
+        "ctg": 0,
+        "rajshahi": 500
+      }
+    },
+    {
+      "id": "rangamati",
+      "bn": "রাঙামাটি",
+      "en": "Rangamati",
+      "x": 6,
+      "y": 6,
+      "km": {
+        "dhaka": 310,
+        "ctg": 75,
+        "rajshahi": 560
+      }
+    },
+    {
+      "id": "khulna",
+      "bn": "খুলনা",
+      "en": "Khulna",
+      "x": 1,
+      "y": 7,
+      "km": {
+        "dhaka": 220,
+        "ctg": 460,
+        "rajshahi": 260
+      }
+    },
+    {
+      "id": "bandarban",
+      "bn": "বান্দরবান",
+      "en": "Bandarban",
+      "x": 6,
+      "y": 7,
+      "km": {
+        "dhaka": 320,
+        "ctg": 75,
+        "rajshahi": 570
+      }
+    }
+  ],
+  "items": {
+    "begun": {
+      "dinajpur": {
+        "supply": 29,
+        "demand": 49,
+        "farmer": 80
+      },
+      "rangpur": {
+        "supply": 41,
+        "demand": 50,
+        "farmer": 75
+      },
+      "naogaon": {
+        "supply": 36,
+        "demand": 47,
+        "farmer": 75
+      },
+      "bogura": {
+        "supply": 92,
+        "demand": 45,
+        "farmer": 65
+      },
+      "mymensingh": {
+        "supply": 62,
+        "demand": 55,
+        "farmer": 75
+      },
+      "sylhet": {
+        "supply": 16,
+        "demand": 65,
+        "farmer": 85
+      },
+      "rajshahi": {
+        "supply": 37,
+        "demand": 55,
+        "farmer": 80
+      },
+      "natore": {
+        "supply": 33,
+        "demand": 41,
+        "farmer": 75
+      },
+      "tangail": {
+        "supply": 20,
+        "demand": 37,
+        "farmer": 80
+      },
+      "gazipur": {
+        "supply": 21,
+        "demand": 70,
+        "farmer": 85
+      },
+      "narsingdi": {
+        "supply": 54,
+        "demand": 55,
+        "farmer": 75
+      },
+      "pabna": {
+        "supply": 29,
+        "demand": 48,
+        "farmer": 80
+      },
+      "manikganj": {
+        "supply": 15,
+        "demand": 47,
+        "farmer": 80
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 90
+      },
+      "kushtia": {
+        "supply": 27,
+        "demand": 37,
+        "farmer": 75
+      },
+      "rajbari": {
+        "supply": 43,
+        "demand": 30,
+        "farmer": 75
+      },
+      "munshiganj": {
+        "supply": 27,
+        "demand": 44,
+        "farmer": 80
+      },
+      "cumilla": {
+        "supply": 36,
+        "demand": 55,
+        "farmer": 80
+      },
+      "jhenaidah": {
+        "supply": 43,
+        "demand": 38,
+        "farmer": 75
+      },
+      "faridpur": {
+        "supply": 29,
+        "demand": 35,
+        "farmer": 75
+      },
+      "khagrachari": {
+        "supply": 43,
+        "demand": 49,
+        "farmer": 75
+      },
+      "jashore": {
+        "supply": 70,
+        "demand": 49,
+        "farmer": 70
+      },
+      "barishal": {
+        "supply": 21,
+        "demand": 50,
+        "farmer": 80
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 90
+      },
+      "rangamati": {
+        "supply": 32,
+        "demand": 30,
+        "farmer": 75
+      },
+      "khulna": {
+        "supply": 20,
+        "demand": 60,
+        "farmer": 85
+      },
+      "bandarban": {
+        "supply": 28,
+        "demand": 39,
+        "farmer": 75
+      }
+    },
+    "peyaj": {
+      "dinajpur": {
+        "supply": 21,
+        "demand": 43,
+        "farmer": 28
+      },
+      "rangpur": {
+        "supply": 24,
+        "demand": 50,
+        "farmer": 29
+      },
+      "naogaon": {
+        "supply": 19,
+        "demand": 41,
+        "farmer": 28
+      },
+      "bogura": {
+        "supply": 42,
+        "demand": 39,
+        "farmer": 27
+      },
+      "mymensingh": {
+        "supply": 35,
+        "demand": 55,
+        "farmer": 28
+      },
+      "sylhet": {
+        "supply": 24,
+        "demand": 65,
+        "farmer": 30
+      },
+      "rajshahi": {
+        "supply": 42,
+        "demand": 55,
+        "farmer": 28
+      },
+      "natore": {
+        "supply": 41,
+        "demand": 35,
+        "farmer": 27
+      },
+      "tangail": {
+        "supply": 33,
+        "demand": 31,
+        "farmer": 27
+      },
+      "gazipur": {
+        "supply": 34,
+        "demand": 70,
+        "farmer": 29
+      },
+      "narsingdi": {
+        "supply": 24,
+        "demand": 55,
+        "farmer": 29
+      },
+      "pabna": {
+        "supply": 92,
+        "demand": 42,
+        "farmer": 24
+      },
+      "manikganj": {
+        "supply": 38,
+        "demand": 41,
+        "farmer": 27
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 33
+      },
+      "kushtia": {
+        "supply": 40,
+        "demand": 31,
+        "farmer": 26
+      },
+      "rajbari": {
+        "supply": 62,
+        "demand": 44,
+        "farmer": 26
+      },
+      "munshiganj": {
+        "supply": 41,
+        "demand": 38,
+        "farmer": 27
+      },
+      "cumilla": {
+        "supply": 19,
+        "demand": 55,
+        "farmer": 29
+      },
+      "jhenaidah": {
+        "supply": 36,
+        "demand": 32,
+        "farmer": 27
+      },
+      "faridpur": {
+        "supply": 70,
+        "demand": 49,
+        "farmer": 26
+      },
+      "khagrachari": {
+        "supply": 43,
+        "demand": 43,
+        "farmer": 27
+      },
+      "jashore": {
+        "supply": 32,
+        "demand": 43,
+        "farmer": 28
+      },
+      "barishal": {
+        "supply": 26,
+        "demand": 50,
+        "farmer": 29
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 32
+      },
+      "rangamati": {
+        "supply": 25,
+        "demand": 44,
+        "farmer": 28
+      },
+      "khulna": {
+        "supply": 28,
+        "demand": 60,
+        "farmer": 29
+      },
+      "bandarban": {
+        "supply": 21,
+        "demand": 33,
+        "farmer": 28
+      }
+    },
+    "kachamorich": {
+      "dinajpur": {
+        "supply": 31,
+        "demand": 45,
+        "farmer": 48
+      },
+      "rangpur": {
+        "supply": 33,
+        "demand": 50,
+        "farmer": 48
+      },
+      "naogaon": {
+        "supply": 28,
+        "demand": 43,
+        "farmer": 48
+      },
+      "bogura": {
+        "supply": 92,
+        "demand": 31,
+        "farmer": 39
+      },
+      "mymensingh": {
+        "supply": 19,
+        "demand": 55,
+        "farmer": 50
+      },
+      "sylhet": {
+        "supply": 30,
+        "demand": 65,
+        "farmer": 50
+      },
+      "rajshahi": {
+        "supply": 39,
+        "demand": 55,
+        "farmer": 48
+      },
+      "natore": {
+        "supply": 17,
+        "demand": 40,
+        "farmer": 49
+      },
+      "tangail": {
+        "supply": 42,
+        "demand": 42,
+        "farmer": 46
+      },
+      "gazipur": {
+        "supply": 26,
+        "demand": 70,
+        "farmer": 51
+      },
+      "narsingdi": {
+        "supply": 24,
+        "demand": 55,
+        "farmer": 50
+      },
+      "pabna": {
+        "supply": 36,
+        "demand": 49,
+        "farmer": 47
+      },
+      "manikganj": {
+        "supply": 70,
+        "demand": 41,
+        "farmer": 43
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 56
+      },
+      "kushtia": {
+        "supply": 32,
+        "demand": 41,
+        "farmer": 47
+      },
+      "rajbari": {
+        "supply": 18,
+        "demand": 34,
+        "farmer": 48
+      },
+      "munshiganj": {
+        "supply": 38,
+        "demand": 44,
+        "farmer": 47
+      },
+      "cumilla": {
+        "supply": 28,
+        "demand": 55,
+        "farmer": 49
+      },
+      "jhenaidah": {
+        "supply": 36,
+        "demand": 47,
+        "farmer": 47
+      },
+      "faridpur": {
+        "supply": 31,
+        "demand": 36,
+        "farmer": 47
+      },
+      "khagrachari": {
+        "supply": 33,
+        "demand": 44,
+        "farmer": 47
+      },
+      "jashore": {
+        "supply": 62,
+        "demand": 35,
+        "farmer": 43
+      },
+      "barishal": {
+        "supply": 23,
+        "demand": 50,
+        "farmer": 49
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 54
+      },
+      "rangamati": {
+        "supply": 25,
+        "demand": 31,
+        "farmer": 47
+      },
+      "khulna": {
+        "supply": 34,
+        "demand": 60,
+        "farmer": 49
+      },
+      "bandarban": {
+        "supply": 21,
+        "demand": 32,
+        "farmer": 47
+      }
+    },
+    "alu": {
+      "dinajpur": {
+        "supply": 18,
+        "demand": 32,
+        "farmer": 20
+      },
+      "rangpur": {
+        "supply": 62,
+        "demand": 50,
+        "farmer": 18
+      },
+      "naogaon": {
+        "supply": 35,
+        "demand": 37,
+        "farmer": 19
+      },
+      "bogura": {
+        "supply": 70,
+        "demand": 35,
+        "farmer": 17
+      },
+      "mymensingh": {
+        "supply": 26,
+        "demand": 55,
+        "farmer": 20
+      },
+      "sylhet": {
+        "supply": 29,
+        "demand": 65,
+        "farmer": 21
+      },
+      "rajshahi": {
+        "supply": 54,
+        "demand": 55,
+        "farmer": 19
+      },
+      "natore": {
+        "supply": 29,
+        "demand": 44,
+        "farmer": 20
+      },
+      "tangail": {
+        "supply": 36,
+        "demand": 35,
+        "farmer": 19
+      },
+      "gazipur": {
+        "supply": 20,
+        "demand": 70,
+        "farmer": 21
+      },
+      "narsingdi": {
+        "supply": 17,
+        "demand": 55,
+        "farmer": 21
+      },
+      "pabna": {
+        "supply": 23,
+        "demand": 46,
+        "farmer": 20
+      },
+      "manikganj": {
+        "supply": 44,
+        "demand": 44,
+        "farmer": 19
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 23
+      },
+      "kushtia": {
+        "supply": 26,
+        "demand": 33,
+        "farmer": 19
+      },
+      "rajbari": {
+        "supply": 42,
+        "demand": 30,
+        "farmer": 18
+      },
+      "munshiganj": {
+        "supply": 92,
+        "demand": 38,
+        "farmer": 16
+      },
+      "cumilla": {
+        "supply": 35,
+        "demand": 55,
+        "farmer": 20
+      },
+      "jhenaidah": {
+        "supply": 42,
+        "demand": 49,
+        "farmer": 19
+      },
+      "faridpur": {
+        "supply": 18,
+        "demand": 47,
+        "farmer": 20
+      },
+      "khagrachari": {
+        "supply": 44,
+        "demand": 31,
+        "farmer": 18
+      },
+      "jashore": {
+        "supply": 35,
+        "demand": 32,
+        "farmer": 19
+      },
+      "barishal": {
+        "supply": 23,
+        "demand": 50,
+        "farmer": 20
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 22
+      },
+      "rangamati": {
+        "supply": 18,
+        "demand": 37,
+        "farmer": 20
+      },
+      "khulna": {
+        "supply": 16,
+        "demand": 60,
+        "farmer": 21
+      },
+      "bandarban": {
+        "supply": 27,
+        "demand": 47,
+        "farmer": 20
+      }
+    },
+    "tomato": {
+      "dinajpur": {
+        "supply": 35,
+        "demand": 30,
+        "farmer": 65
+      },
+      "rangpur": {
+        "supply": 26,
+        "demand": 50,
+        "farmer": 70
+      },
+      "naogaon": {
+        "supply": 34,
+        "demand": 45,
+        "farmer": 65
+      },
+      "bogura": {
+        "supply": 37,
+        "demand": 31,
+        "farmer": 65
+      },
+      "mymensingh": {
+        "supply": 18,
+        "demand": 55,
+        "farmer": 70
+      },
+      "sylhet": {
+        "supply": 19,
+        "demand": 65,
+        "farmer": 70
+      },
+      "rajshahi": {
+        "supply": 70,
+        "demand": 55,
+        "farmer": 65
+      },
+      "natore": {
+        "supply": 36,
+        "demand": 31,
+        "farmer": 65
+      },
+      "tangail": {
+        "supply": 18,
+        "demand": 30,
+        "farmer": 65
+      },
+      "gazipur": {
+        "supply": 19,
+        "demand": 70,
+        "farmer": 75
+      },
+      "narsingdi": {
+        "supply": 40,
+        "demand": 55,
+        "farmer": 65
+      },
+      "pabna": {
+        "supply": 16,
+        "demand": 34,
+        "farmer": 70
+      },
+      "manikganj": {
+        "supply": 24,
+        "demand": 34,
+        "farmer": 65
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 80
+      },
+      "kushtia": {
+        "supply": 25,
+        "demand": 36,
+        "farmer": 65
+      },
+      "rajbari": {
+        "supply": 41,
+        "demand": 39,
+        "farmer": 65
+      },
+      "munshiganj": {
+        "supply": 24,
+        "demand": 41,
+        "farmer": 70
+      },
+      "cumilla": {
+        "supply": 62,
+        "demand": 55,
+        "farmer": 65
+      },
+      "jhenaidah": {
+        "supply": 22,
+        "demand": 49,
+        "farmer": 70
+      },
+      "faridpur": {
+        "supply": 22,
+        "demand": 42,
+        "farmer": 70
+      },
+      "khagrachari": {
+        "supply": 26,
+        "demand": 35,
+        "farmer": 65
+      },
+      "jashore": {
+        "supply": 92,
+        "demand": 43,
+        "farmer": 57
+      },
+      "barishal": {
+        "supply": 27,
+        "demand": 50,
+        "farmer": 70
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 75
+      },
+      "rangamati": {
+        "supply": 41,
+        "demand": 35,
+        "farmer": 65
+      },
+      "khulna": {
+        "supply": 23,
+        "demand": 60,
+        "farmer": 70
+      },
+      "bandarban": {
+        "supply": 37,
+        "demand": 38,
+        "farmer": 65
+      }
+    },
+    "fulkopi": {
+      "dinajpur": {
+        "supply": 34,
+        "demand": 49,
+        "farmer": 34
+      },
+      "rangpur": {
+        "supply": 29,
+        "demand": 50,
+        "farmer": 35
+      },
+      "naogaon": {
+        "supply": 37,
+        "demand": 46,
+        "farmer": 34
+      },
+      "bogura": {
+        "supply": 62,
+        "demand": 38,
+        "farmer": 31
+      },
+      "mymensingh": {
+        "supply": 44,
+        "demand": 55,
+        "farmer": 34
+      },
+      "sylhet": {
+        "supply": 20,
+        "demand": 65,
+        "farmer": 37
+      },
+      "rajshahi": {
+        "supply": 42,
+        "demand": 55,
+        "farmer": 34
+      },
+      "natore": {
+        "supply": 37,
+        "demand": 31,
+        "farmer": 33
+      },
+      "tangail": {
+        "supply": 21,
+        "demand": 30,
+        "farmer": 34
+      },
+      "gazipur": {
+        "supply": 22,
+        "demand": 70,
+        "farmer": 37
+      },
+      "narsingdi": {
+        "supply": 70,
+        "demand": 55,
+        "farmer": 32
+      },
+      "pabna": {
+        "supply": 27,
+        "demand": 34,
+        "farmer": 34
+      },
+      "manikganj": {
+        "supply": 42,
+        "demand": 43,
+        "farmer": 33
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 40
+      },
+      "kushtia": {
+        "supply": 28,
+        "demand": 47,
+        "farmer": 35
+      },
+      "rajbari": {
+        "supply": 44,
+        "demand": 34,
+        "farmer": 32
+      },
+      "munshiganj": {
+        "supply": 20,
+        "demand": 38,
+        "farmer": 34
+      },
+      "cumilla": {
+        "supply": 37,
+        "demand": 55,
+        "farmer": 34
+      },
+      "jhenaidah": {
+        "supply": 40,
+        "demand": 34,
+        "farmer": 33
+      },
+      "faridpur": {
+        "supply": 34,
+        "demand": 44,
+        "farmer": 34
+      },
+      "khagrachari": {
+        "supply": 22,
+        "demand": 43,
+        "farmer": 35
+      },
+      "jashore": {
+        "supply": 92,
+        "demand": 42,
+        "farmer": 29
+      },
+      "barishal": {
+        "supply": 26,
+        "demand": 50,
+        "farmer": 35
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 39
+      },
+      "rangamati": {
+        "supply": 29,
+        "demand": 31,
+        "farmer": 33
+      },
+      "khulna": {
+        "supply": 24,
+        "demand": 60,
+        "farmer": 36
+      },
+      "bandarban": {
+        "supply": 25,
+        "demand": 37,
+        "farmer": 34
+      }
+    },
+    "lau": {
+      "dinajpur": {
+        "supply": 40,
+        "demand": 49,
+        "farmer": 51
+      },
+      "rangpur": {
+        "supply": 21,
+        "demand": 50,
+        "farmer": 54
+      },
+      "naogaon": {
+        "supply": 16,
+        "demand": 34,
+        "farmer": 52
+      },
+      "bogura": {
+        "supply": 29,
+        "demand": 32,
+        "farmer": 50
+      },
+      "mymensingh": {
+        "supply": 27,
+        "demand": 55,
+        "farmer": 54
+      },
+      "sylhet": {
+        "supply": 41,
+        "demand": 65,
+        "farmer": 53
+      },
+      "rajshahi": {
+        "supply": 18,
+        "demand": 55,
+        "farmer": 55
+      },
+      "natore": {
+        "supply": 28,
+        "demand": 41,
+        "farmer": 52
+      },
+      "tangail": {
+        "supply": 30,
+        "demand": 32,
+        "farmer": 50
+      },
+      "gazipur": {
+        "supply": 44,
+        "demand": 70,
+        "farmer": 53
+      },
+      "narsingdi": {
+        "supply": 92,
+        "demand": 55,
+        "farmer": 45
+      },
+      "pabna": {
+        "supply": 27,
+        "demand": 43,
+        "farmer": 52
+      },
+      "manikganj": {
+        "supply": 16,
+        "demand": 41,
+        "farmer": 53
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 60
+      },
+      "kushtia": {
+        "supply": 20,
+        "demand": 30,
+        "farmer": 51
+      },
+      "rajbari": {
+        "supply": 36,
+        "demand": 47,
+        "farmer": 51
+      },
+      "munshiganj": {
+        "supply": 33,
+        "demand": 35,
+        "farmer": 50
+      },
+      "cumilla": {
+        "supply": 70,
+        "demand": 55,
+        "farmer": 48
+      },
+      "jhenaidah": {
+        "supply": 44,
+        "demand": 46,
+        "farmer": 50
+      },
+      "faridpur": {
+        "supply": 27,
+        "demand": 44,
+        "farmer": 52
+      },
+      "khagrachari": {
+        "supply": 38,
+        "demand": 48,
+        "farmer": 51
+      },
+      "jashore": {
+        "supply": 62,
+        "demand": 49,
+        "farmer": 48
+      },
+      "barishal": {
+        "supply": 32,
+        "demand": 50,
+        "farmer": 52
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 59
+      },
+      "rangamati": {
+        "supply": 33,
+        "demand": 34,
+        "farmer": 50
+      },
+      "khulna": {
+        "supply": 28,
+        "demand": 60,
+        "farmer": 54
+      },
+      "bandarban": {
+        "supply": 29,
+        "demand": 44,
+        "farmer": 52
+      }
+    },
+    "potol": {
+      "dinajpur": {
+        "supply": 17,
+        "demand": 34,
+        "farmer": 70
+      },
+      "rangpur": {
+        "supply": 21,
+        "demand": 50,
+        "farmer": 70
+      },
+      "naogaon": {
+        "supply": 29,
+        "demand": 32,
+        "farmer": 65
+      },
+      "bogura": {
+        "supply": 16,
+        "demand": 30,
+        "farmer": 65
+      },
+      "mymensingh": {
+        "supply": 37,
+        "demand": 55,
+        "farmer": 70
+      },
+      "sylhet": {
+        "supply": 28,
+        "demand": 65,
+        "farmer": 70
+      },
+      "rajshahi": {
+        "supply": 25,
+        "demand": 55,
+        "farmer": 70
+      },
+      "natore": {
+        "supply": 15,
+        "demand": 39,
+        "farmer": 70
+      },
+      "tangail": {
+        "supply": 43,
+        "demand": 35,
+        "farmer": 65
+      },
+      "gazipur": {
+        "supply": 44,
+        "demand": 70,
+        "farmer": 70
+      },
+      "narsingdi": {
+        "supply": 15,
+        "demand": 55,
+        "farmer": 70
+      },
+      "pabna": {
+        "supply": 62,
+        "demand": 46,
+        "farmer": 60
+      },
+      "manikganj": {
+        "supply": 42,
+        "demand": 45,
+        "farmer": 65
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 80
+      },
+      "kushtia": {
+        "supply": 92,
+        "demand": 42,
+        "farmer": 57
+      },
+      "rajbari": {
+        "supply": 36,
+        "demand": 48,
+        "farmer": 65
+      },
+      "munshiganj": {
+        "supply": 43,
+        "demand": 49,
+        "farmer": 65
+      },
+      "cumilla": {
+        "supply": 29,
+        "demand": 55,
+        "farmer": 70
+      },
+      "jhenaidah": {
+        "supply": 40,
+        "demand": 36,
+        "farmer": 65
+      },
+      "faridpur": {
+        "supply": 17,
+        "demand": 40,
+        "farmer": 70
+      },
+      "khagrachari": {
+        "supply": 39,
+        "demand": 34,
+        "farmer": 65
+      },
+      "jashore": {
+        "supply": 70,
+        "demand": 34,
+        "farmer": 59
+      },
+      "barishal": {
+        "supply": 39,
+        "demand": 50,
+        "farmer": 65
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 75
+      },
+      "rangamati": {
+        "supply": 16,
+        "demand": 48,
+        "farmer": 70
+      },
+      "khulna": {
+        "supply": 15,
+        "demand": 60,
+        "farmer": 70
+      },
+      "bandarban": {
+        "supply": 25,
+        "demand": 44,
+        "farmer": 70
+      }
+    },
+    "rosun": {
+      "dinajpur": {
+        "supply": 26,
+        "demand": 38,
+        "farmer": 70
+      },
+      "rangpur": {
+        "supply": 38,
+        "demand": 50,
+        "farmer": 70
+      },
+      "naogaon": {
+        "supply": 16,
+        "demand": 36,
+        "farmer": 75
+      },
+      "bogura": {
+        "supply": 44,
+        "demand": 34,
+        "farmer": 70
+      },
+      "mymensingh": {
+        "supply": 40,
+        "demand": 55,
+        "farmer": 75
+      },
+      "sylhet": {
+        "supply": 26,
+        "demand": 65,
+        "farmer": 75
+      },
+      "rajshahi": {
+        "supply": 70,
+        "demand": 55,
+        "farmer": 65
+      },
+      "natore": {
+        "supply": 92,
+        "demand": 30,
+        "farmer": 59
+      },
+      "tangail": {
+        "supply": 30,
+        "demand": 39,
+        "farmer": 70
+      },
+      "gazipur": {
+        "supply": 31,
+        "demand": 70,
+        "farmer": 75
+      },
+      "narsingdi": {
+        "supply": 41,
+        "demand": 55,
+        "farmer": 70
+      },
+      "pabna": {
+        "supply": 23,
+        "demand": 37,
+        "farmer": 70
+      },
+      "manikganj": {
+        "supply": 25,
+        "demand": 49,
+        "farmer": 75
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 85
+      },
+      "kushtia": {
+        "supply": 37,
+        "demand": 46,
+        "farmer": 70
+      },
+      "rajbari": {
+        "supply": 23,
+        "demand": 32,
+        "farmer": 70
+      },
+      "munshiganj": {
+        "supply": 29,
+        "demand": 33,
+        "farmer": 70
+      },
+      "cumilla": {
+        "supply": 16,
+        "demand": 55,
+        "farmer": 75
+      },
+      "jhenaidah": {
+        "supply": 23,
+        "demand": 40,
+        "farmer": 75
+      },
+      "faridpur": {
+        "supply": 62,
+        "demand": 44,
+        "farmer": 65
+      },
+      "khagrachari": {
+        "supply": 15,
+        "demand": 38,
+        "farmer": 75
+      },
+      "jashore": {
+        "supply": 29,
+        "demand": 38,
+        "farmer": 70
+      },
+      "barishal": {
+        "supply": 18,
+        "demand": 50,
+        "farmer": 75
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 85
+      },
+      "rangamati": {
+        "supply": 42,
+        "demand": 32,
+        "farmer": 70
+      },
+      "khulna": {
+        "supply": 30,
+        "demand": 60,
+        "farmer": 75
+      },
+      "bandarban": {
+        "supply": 38,
+        "demand": 48,
+        "farmer": 70
+      }
+    },
+    "ada": {
+      "dinajpur": {
+        "supply": 33,
+        "demand": 44,
+        "farmer": 80
+      },
+      "rangpur": {
+        "supply": 22,
+        "demand": 50,
+        "farmer": 85
+      },
+      "naogaon": {
+        "supply": 17,
+        "demand": 49,
+        "farmer": 85
+      },
+      "bogura": {
+        "supply": 28,
+        "demand": 47,
+        "farmer": 85
+      },
+      "mymensingh": {
+        "supply": 29,
+        "demand": 55,
+        "farmer": 85
+      },
+      "sylhet": {
+        "supply": 40,
+        "demand": 65,
+        "farmer": 85
+      },
+      "rajshahi": {
+        "supply": 24,
+        "demand": 55,
+        "farmer": 85
+      },
+      "natore": {
+        "supply": 27,
+        "demand": 36,
+        "farmer": 80
+      },
+      "tangail": {
+        "supply": 31,
+        "demand": 47,
+        "farmer": 85
+      },
+      "gazipur": {
+        "supply": 15,
+        "demand": 70,
+        "farmer": 90
+      },
+      "narsingdi": {
+        "supply": 28,
+        "demand": 55,
+        "farmer": 85
+      },
+      "pabna": {
+        "supply": 19,
+        "demand": 38,
+        "farmer": 85
+      },
+      "manikganj": {
+        "supply": 42,
+        "demand": 36,
+        "farmer": 80
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 95
+      },
+      "kushtia": {
+        "supply": 21,
+        "demand": 45,
+        "farmer": 85
+      },
+      "rajbari": {
+        "supply": 37,
+        "demand": 42,
+        "farmer": 80
+      },
+      "munshiganj": {
+        "supply": 18,
+        "demand": 30,
+        "farmer": 80
+      },
+      "cumilla": {
+        "supply": 17,
+        "demand": 55,
+        "farmer": 90
+      },
+      "jhenaidah": {
+        "supply": 40,
+        "demand": 41,
+        "farmer": 80
+      },
+      "faridpur": {
+        "supply": 33,
+        "demand": 39,
+        "farmer": 80
+      },
+      "khagrachari": {
+        "supply": 70,
+        "demand": 43,
+        "farmer": 75
+      },
+      "jashore": {
+        "supply": 30,
+        "demand": 44,
+        "farmer": 85
+      },
+      "barishal": {
+        "supply": 38,
+        "demand": 50,
+        "farmer": 80
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 95
+      },
+      "rangamati": {
+        "supply": 62,
+        "demand": 49,
+        "farmer": 75
+      },
+      "khulna": {
+        "supply": 44,
+        "demand": 60,
+        "farmer": 85
+      },
+      "bandarban": {
+        "supply": 92,
+        "demand": 39,
+        "farmer": 70
+      }
+    },
+    "chal": {
+      "dinajpur": {
+        "supply": 92,
+        "demand": 48,
+        "farmer": 41
+      },
+      "rangpur": {
+        "supply": 16,
+        "demand": 50,
+        "farmer": 50
+      },
+      "naogaon": {
+        "supply": 70,
+        "demand": 41,
+        "farmer": 43
+      },
+      "bogura": {
+        "supply": 23,
+        "demand": 48,
+        "farmer": 49
+      },
+      "mymensingh": {
+        "supply": 15,
+        "demand": 55,
+        "farmer": 51
+      },
+      "sylhet": {
+        "supply": 35,
+        "demand": 65,
+        "farmer": 49
+      },
+      "rajshahi": {
+        "supply": 42,
+        "demand": 55,
+        "farmer": 47
+      },
+      "natore": {
+        "supply": 22,
+        "demand": 39,
+        "farmer": 48
+      },
+      "tangail": {
+        "supply": 38,
+        "demand": 30,
+        "farmer": 45
+      },
+      "gazipur": {
+        "supply": 39,
+        "demand": 70,
+        "farmer": 50
+      },
+      "narsingdi": {
+        "supply": 16,
+        "demand": 55,
+        "farmer": 50
+      },
+      "pabna": {
+        "supply": 41,
+        "demand": 33,
+        "farmer": 45
+      },
+      "manikganj": {
+        "supply": 30,
+        "demand": 35,
+        "farmer": 47
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 56
+      },
+      "kushtia": {
+        "supply": 62,
+        "demand": 34,
+        "farmer": 43
+      },
+      "rajbari": {
+        "supply": 31,
+        "demand": 36,
+        "farmer": 47
+      },
+      "munshiganj": {
+        "supply": 21,
+        "demand": 34,
+        "farmer": 47
+      },
+      "cumilla": {
+        "supply": 24,
+        "demand": 55,
+        "farmer": 50
+      },
+      "jhenaidah": {
+        "supply": 28,
+        "demand": 43,
+        "farmer": 48
+      },
+      "faridpur": {
+        "supply": 21,
+        "demand": 30,
+        "farmer": 47
+      },
+      "khagrachari": {
+        "supply": 19,
+        "demand": 43,
+        "farmer": 49
+      },
+      "jashore": {
+        "supply": 37,
+        "demand": 43,
+        "farmer": 47
+      },
+      "barishal": {
+        "supply": 26,
+        "demand": 50,
+        "farmer": 49
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 54
+      },
+      "rangamati": {
+        "supply": 17,
+        "demand": 45,
+        "farmer": 49
+      },
+      "khulna": {
+        "supply": 39,
+        "demand": 60,
+        "farmer": 48
+      },
+      "bandarban": {
+        "supply": 43,
+        "demand": 41,
+        "farmer": 46
+      }
+    },
+    "dal": {
+      "dinajpur": {
+        "supply": 34,
+        "demand": 45,
+        "farmer": 80
+      },
+      "rangpur": {
+        "supply": 19,
+        "demand": 50,
+        "farmer": 85
+      },
+      "naogaon": {
+        "supply": 44,
+        "demand": 30,
+        "farmer": 75
+      },
+      "bogura": {
+        "supply": 36,
+        "demand": 48,
+        "farmer": 80
+      },
+      "mymensingh": {
+        "supply": 37,
+        "demand": 55,
+        "farmer": 85
+      },
+      "sylhet": {
+        "supply": 18,
+        "demand": 65,
+        "farmer": 90
+      },
+      "rajshahi": {
+        "supply": 25,
+        "demand": 55,
+        "farmer": 85
+      },
+      "natore": {
+        "supply": 62,
+        "demand": 37,
+        "farmer": 75
+      },
+      "tangail": {
+        "supply": 28,
+        "demand": 48,
+        "farmer": 85
+      },
+      "gazipur": {
+        "supply": 42,
+        "demand": 70,
+        "farmer": 85
+      },
+      "narsingdi": {
+        "supply": 42,
+        "demand": 55,
+        "farmer": 85
+      },
+      "pabna": {
+        "supply": 15,
+        "demand": 39,
+        "farmer": 85
+      },
+      "manikganj": {
+        "supply": 26,
+        "demand": 37,
+        "farmer": 80
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 95
+      },
+      "kushtia": {
+        "supply": 70,
+        "demand": 46,
+        "farmer": 75
+      },
+      "rajbari": {
+        "supply": 34,
+        "demand": 43,
+        "farmer": 80
+      },
+      "munshiganj": {
+        "supply": 26,
+        "demand": 38,
+        "farmer": 80
+      },
+      "cumilla": {
+        "supply": 44,
+        "demand": 55,
+        "farmer": 80
+      },
+      "jhenaidah": {
+        "supply": 24,
+        "demand": 42,
+        "farmer": 85
+      },
+      "faridpur": {
+        "supply": 92,
+        "demand": 40,
+        "farmer": 70
+      },
+      "khagrachari": {
+        "supply": 43,
+        "demand": 44,
+        "farmer": 80
+      },
+      "jashore": {
+        "supply": 27,
+        "demand": 45,
+        "farmer": 85
+      },
+      "barishal": {
+        "supply": 39,
+        "demand": 50,
+        "farmer": 80
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 95
+      },
+      "rangamati": {
+        "supply": 43,
+        "demand": 30,
+        "farmer": 75
+      },
+      "khulna": {
+        "supply": 22,
+        "demand": 60,
+        "farmer": 90
+      },
+      "bandarban": {
+        "supply": 39,
+        "demand": 40,
+        "farmer": 80
+      }
+    },
+    "rui": {
+      "dinajpur": {
+        "supply": 19,
+        "demand": 43,
+        "farmer": 380
+      },
+      "rangpur": {
+        "supply": 32,
+        "demand": 50,
+        "farmer": 375
+      },
+      "naogaon": {
+        "supply": 40,
+        "demand": 35,
+        "farmer": 355
+      },
+      "bogura": {
+        "supply": 42,
+        "demand": 46,
+        "farmer": 365
+      },
+      "mymensingh": {
+        "supply": 92,
+        "demand": 55,
+        "farmer": 325
+      },
+      "sylhet": {
+        "supply": 24,
+        "demand": 65,
+        "farmer": 395
+      },
+      "rajshahi": {
+        "supply": 27,
+        "demand": 55,
+        "farmer": 385
+      },
+      "natore": {
+        "supply": 41,
+        "demand": 42,
+        "farmer": 360
+      },
+      "tangail": {
+        "supply": 41,
+        "demand": 33,
+        "farmer": 355
+      },
+      "gazipur": {
+        "supply": 25,
+        "demand": 70,
+        "farmer": 400
+      },
+      "narsingdi": {
+        "supply": 26,
+        "demand": 55,
+        "farmer": 385
+      },
+      "pabna": {
+        "supply": 16,
+        "demand": 44,
+        "farmer": 385
+      },
+      "manikganj": {
+        "supply": 40,
+        "demand": 35,
+        "farmer": 355
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 435
+      },
+      "kushtia": {
+        "supply": 31,
+        "demand": 44,
+        "farmer": 370
+      },
+      "rajbari": {
+        "supply": 17,
+        "demand": 48,
+        "farmer": 390
+      },
+      "munshiganj": {
+        "supply": 21,
+        "demand": 36,
+        "farmer": 375
+      },
+      "cumilla": {
+        "supply": 70,
+        "demand": 55,
+        "farmer": 345
+      },
+      "jhenaidah": {
+        "supply": 38,
+        "demand": 40,
+        "farmer": 360
+      },
+      "faridpur": {
+        "supply": 19,
+        "demand": 45,
+        "farmer": 385
+      },
+      "khagrachari": {
+        "supply": 26,
+        "demand": 42,
+        "farmer": 375
+      },
+      "jashore": {
+        "supply": 62,
+        "demand": 43,
+        "farmer": 345
+      },
+      "barishal": {
+        "supply": 41,
+        "demand": 50,
+        "farmer": 370
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 425
+      },
+      "rangamati": {
+        "supply": 27,
+        "demand": 35,
+        "farmer": 365
+      },
+      "khulna": {
+        "supply": 28,
+        "demand": 60,
+        "farmer": 390
+      },
+      "bandarban": {
+        "supply": 23,
+        "demand": 38,
+        "farmer": 375
+      }
+    },
+    "dim": {
+      "dinajpur": {
+        "supply": 24,
+        "demand": 34,
+        "farmer": 35
+      },
+      "rangpur": {
+        "supply": 22,
+        "demand": 50,
+        "farmer": 36
+      },
+      "naogaon": {
+        "supply": 17,
+        "demand": 39,
+        "farmer": 36
+      },
+      "bogura": {
+        "supply": 62,
+        "demand": 37,
+        "farmer": 32
+      },
+      "mymensingh": {
+        "supply": 44,
+        "demand": 55,
+        "farmer": 35
+      },
+      "sylhet": {
+        "supply": 17,
+        "demand": 65,
+        "farmer": 38
+      },
+      "rajshahi": {
+        "supply": 32,
+        "demand": 55,
+        "farmer": 36
+      },
+      "natore": {
+        "supply": 34,
+        "demand": 46,
+        "farmer": 35
+      },
+      "tangail": {
+        "supply": 70,
+        "demand": 37,
+        "farmer": 31
+      },
+      "gazipur": {
+        "supply": 92,
+        "demand": 70,
+        "farmer": 32
+      },
+      "narsingdi": {
+        "supply": 17,
+        "demand": 55,
+        "farmer": 37
+      },
+      "pabna": {
+        "supply": 26,
+        "demand": 48,
+        "farmer": 36
+      },
+      "manikganj": {
+        "supply": 31,
+        "demand": 46,
+        "farmer": 35
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 41
+      },
+      "kushtia": {
+        "supply": 21,
+        "demand": 35,
+        "farmer": 35
+      },
+      "rajbari": {
+        "supply": 37,
+        "demand": 32,
+        "farmer": 34
+      },
+      "munshiganj": {
+        "supply": 20,
+        "demand": 47,
+        "farmer": 36
+      },
+      "cumilla": {
+        "supply": 17,
+        "demand": 55,
+        "farmer": 37
+      },
+      "jhenaidah": {
+        "supply": 29,
+        "demand": 31,
+        "farmer": 34
+      },
+      "faridpur": {
+        "supply": 41,
+        "demand": 49,
+        "farmer": 35
+      },
+      "khagrachari": {
+        "supply": 25,
+        "demand": 33,
+        "farmer": 35
+      },
+      "jashore": {
+        "supply": 30,
+        "demand": 34,
+        "farmer": 34
+      },
+      "barishal": {
+        "supply": 16,
+        "demand": 50,
+        "farmer": 37
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 40
+      },
+      "rangamati": {
+        "supply": 35,
+        "demand": 39,
+        "farmer": 34
+      },
+      "khulna": {
+        "supply": 21,
+        "demand": 60,
+        "farmer": 37
+      },
+      "bandarban": {
+        "supply": 44,
+        "demand": 49,
+        "farmer": 34
+      }
+    },
+    "murgi": {
+      "dinajpur": {
+        "supply": 26,
+        "demand": 44,
+        "farmer": 150
+      },
+      "rangpur": {
+        "supply": 25,
+        "demand": 50,
+        "farmer": 155
+      },
+      "naogaon": {
+        "supply": 20,
+        "demand": 35,
+        "farmer": 150
+      },
+      "bogura": {
+        "supply": 36,
+        "demand": 40,
+        "farmer": 145
+      },
+      "mymensingh": {
+        "supply": 70,
+        "demand": 55,
+        "farmer": 140
+      },
+      "sylhet": {
+        "supply": 18,
+        "demand": 65,
+        "farmer": 160
+      },
+      "rajshahi": {
+        "supply": 34,
+        "demand": 55,
+        "farmer": 155
+      },
+      "natore": {
+        "supply": 35,
+        "demand": 49,
+        "farmer": 150
+      },
+      "tangail": {
+        "supply": 62,
+        "demand": 45,
+        "farmer": 140
+      },
+      "gazipur": {
+        "supply": 92,
+        "demand": 70,
+        "farmer": 135
+      },
+      "narsingdi": {
+        "supply": 40,
+        "demand": 55,
+        "farmer": 150
+      },
+      "pabna": {
+        "supply": 31,
+        "demand": 36,
+        "farmer": 145
+      },
+      "manikganj": {
+        "supply": 24,
+        "demand": 35,
+        "farmer": 150
+      },
+      "dhaka": {
+        "supply": 12,
+        "demand": 95,
+        "farmer": 175
+      },
+      "kushtia": {
+        "supply": 41,
+        "demand": 32,
+        "farmer": 140
+      },
+      "rajbari": {
+        "supply": 27,
+        "demand": 38,
+        "farmer": 150
+      },
+      "munshiganj": {
+        "supply": 43,
+        "demand": 39,
+        "farmer": 145
+      },
+      "cumilla": {
+        "supply": 20,
+        "demand": 55,
+        "farmer": 160
+      },
+      "jhenaidah": {
+        "supply": 22,
+        "demand": 46,
+        "farmer": 155
+      },
+      "faridpur": {
+        "supply": 43,
+        "demand": 30,
+        "farmer": 140
+      },
+      "khagrachari": {
+        "supply": 15,
+        "demand": 44,
+        "farmer": 155
+      },
+      "jashore": {
+        "supply": 33,
+        "demand": 44,
+        "farmer": 150
+      },
+      "barishal": {
+        "supply": 18,
+        "demand": 50,
+        "farmer": 155
+      },
+      "chattogram": {
+        "supply": 12,
+        "demand": 85,
+        "farmer": 170
+      },
+      "rangamati": {
+        "supply": 28,
+        "demand": 38,
+        "farmer": 150
+      },
+      "khulna": {
+        "supply": 22,
+        "demand": 60,
+        "farmer": 160
+      },
+      "bandarban": {
+        "supply": 37,
+        "demand": 34,
+        "farmer": 145
+      }
+    }
+  }
+}

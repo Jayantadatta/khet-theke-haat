@@ -1,7 +1,25 @@
 import { Link, useSearchParams } from "react-router";
-import { ArrowRight, CheckCircle2, Trophy } from "lucide-react";
+import { ArrowRight, CheckCircle2, Trophy, MapPin, Truck } from "lucide-react";
 import { useLang, num, label } from "../i18n";
-import { crops, cities, marketsInCity, findJourney, cropById, fairRange, fairStatus } from "../data";
+import { crops, cities, marketsInCity, findJourney, cropById, fairRange, fairStatus, areasInCity, effectiveCosts } from "../data";
+import { useTx } from "../components/kit";
+
+const TX = {
+  bn: {
+    area: "আপনার এলাকা",
+    qty: "কতটুকু কিনবেন",
+    line: (km, tr, q, u, tot) => `${km} কিমি · যাতায়াত ~৳${tr} · ${q} ${u}-এর মোট ৳${tot}`,
+    bestTotal: "যাতায়াতসহ সবচেয়ে সাশ্রয়ী",
+    effNote: "মোট খরচ = দাম × পরিমাণ + আসা-যাওয়ার খরচ (আনুমানিক, GPS ছাড়া)",
+  },
+  en: {
+    area: "Your area",
+    qty: "How much",
+    line: (km, tr, q, u, tot) => `${km} km · travel ~৳${tr} · total for ${q} ${u} ৳${tot}`,
+    bestTotal: "Cheapest including travel",
+    effNote: "Total cost = price × quantity + round-trip travel (estimate, no GPS)",
+  },
+};
 import { AiBadge, CityPicker, CropIcon, CropPicker, StatusChip } from "../components/ui";
 
 const field =
@@ -9,6 +27,7 @@ const field =
 
 export default function Compare() {
   const { t, lang } = useLang();
+  const x = useTx(TX);
   const [params, setParams] = useSearchParams();
   const cityId = cities.some((c) => c.id === params.get("city")) ? params.get("city") : "dhaka";
   const cropId = crops.some((c) => c.id === params.get("crop")) ? params.get("crop") : "begun";
@@ -23,6 +42,11 @@ export default function Compare() {
 
   const crop = cropById(cropId);
   const unit = t.units[crop.unit];
+  const cityAreas = areasInCity(cityId);
+  const areaId = cityAreas.some((a) => a.id === params.get("area")) ? params.get("area") : cityAreas[0].id;
+  const qty = [1, 2, 5, 10].includes(Number(params.get("qty"))) ? Number(params.get("qty")) : 2;
+  const eff = Object.fromEntries(effectiveCosts(cropId, areaId, qty).map((e) => [e.market.id, e]));
+  const bestEff = Object.values(eff).reduce((b, e) => (e.total < b.total ? e : b));
   const range = fairRange(cropId, cityId);
   const short = (m) => label(m, lang).split(",")[0];
   const priceAt = (cId, mId) => findJourney(cId, mId).prices.retailer;
@@ -64,7 +88,7 @@ export default function Compare() {
       {/* the canopy: city and item are chosen under the tarp */}
       <div className="-mx-4 -mt-5 space-y-3 bg-tarp-600 px-4 pb-4 pt-5 text-white lg:mx-0 lg:mt-0 lg:rounded-xl lg:p-6">
         <h1 className="font-display text-[26px] font-extrabold leading-tight sm:text-[32px]">{t.compare.title}</h1>
-        <CityPicker value={cityId} onChange={(v) => set({ city: v, a: null, b: null })} legend={t.compare.city} tone="tarp" cities={cities} />
+        <CityPicker value={cityId} onChange={(v) => set({ city: v, a: null, b: null, area: null })} legend={t.compare.city} tone="tarp" cities={cities} />
         <CropPicker value={cropId} onChange={(v) => set({ crop: v })} legend={t.journey.crop} tone="tarp" />
       </div>
 
@@ -74,6 +98,30 @@ export default function Compare() {
           <CropIcon id={cropId} size={26} /> {label(crop, lang)} · {t.compare.retail} (৳/{unit})
         </h2>
         <p className="mt-1 text-sm text-muted">{t.compare.rankSub(num(mkts.length, lang))}</p>
+        <div className="mt-3 grid grid-cols-[minmax(0,1fr)_120px] gap-2">
+          <label className="min-w-0">
+            <span className="mb-1 flex items-center gap-1 text-xs font-semibold text-muted">
+              <MapPin size={13} aria-hidden="true" /> {x.area}
+            </span>
+            <select value={areaId} onChange={(e) => set({ area: e.target.value })} className="min-h-11 w-full rounded-lg bg-sheet px-3 font-semibold ring-1 ring-hair outline-none focus:ring-2 focus:ring-tarp-600">
+              {cityAreas.map((a) => (
+                <option key={a.id} value={a.id}>
+                  {a[lang]}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            <span className="mb-1 block text-xs font-semibold text-muted">{x.qty}</span>
+            <select value={qty} onChange={(e) => set({ qty: e.target.value })} className="min-h-11 w-full rounded-lg bg-sheet px-3 font-semibold ring-1 ring-hair outline-none focus:ring-2 focus:ring-tarp-600">
+              {[1, 2, 5, 10].map((n) => (
+                <option key={n} value={n}>
+                  {num(n, lang)} {unit}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
 
         <ol className="mt-3 space-y-2">
           {ranked.map((s, i) => {
@@ -109,6 +157,15 @@ export default function Compare() {
                     style={{ width: `${Math.round((s.price / max) * 100)}%` }}
                   />
                 </div>
+                <p className="mt-2 flex items-center gap-1.5 text-xs text-muted">
+                  <Truck size={13} className="shrink-0" aria-hidden="true" />
+                  {x.line(num(eff[s.m.id].km, lang), num(eff[s.m.id].travel, lang), num(qty, lang), unit, num(eff[s.m.id].total, lang))}
+                </p>
+                {bestEff.market.id === s.m.id && (
+                  <p className="mt-1 inline-flex items-center gap-1 rounded-md bg-tarp-600 px-2 py-0.5 text-xs font-bold text-white">
+                    <Truck size={12} aria-hidden="true" /> {x.bestTotal}
+                  </p>
+                )}
                 <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
                   <StatusChip status={s.status} compact />
                   {win && (
@@ -127,6 +184,7 @@ export default function Compare() {
             ? t.compare.spread(short(cheapest.m), short(dearest.m), num(spread, lang), unit, num(spreadPct, lang))
             : t.compare.same}
         </p>
+        <p className="mt-1 text-xs text-muted">{x.effNote}</p>
         <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-hair pt-3 text-sm">
           <AiBadge />
           <span>

@@ -1,0 +1,557 @@
+{
+  "note": "Demo data. Farmer prices by district and road distances are estimates for the mockup.",
+  "transportRate": {
+    "kg": 0.03,
+    "piece": 0.02,
+    "hali": 0.01
+  },
+  "items": {
+    "begun": [
+      {
+        "district": "bogura",
+        "bn": "বগুড়া",
+        "en": "Bogura",
+        "farmer": 75,
+        "km": {
+          "dhaka": 200,
+          "ctg": 440,
+          "rajshahi": 110
+        }
+      },
+      {
+        "district": "jashore",
+        "bn": "যশোর",
+        "en": "Jashore",
+        "farmer": 70,
+        "km": {
+          "dhaka": 165,
+          "ctg": 410,
+          "rajshahi": 230
+        }
+      },
+      {
+        "district": "mymensingh",
+        "bn": "ময়মনসিংহ",
+        "en": "Mymensingh",
+        "farmer": 75,
+        "km": {
+          "dhaka": 120,
+          "ctg": 330,
+          "rajshahi": 260
+        }
+      },
+      {
+        "district": "narsingdi",
+        "bn": "নরসিংদী",
+        "en": "Narsingdi",
+        "farmer": 80,
+        "km": {
+          "dhaka": 55,
+          "ctg": 210,
+          "rajshahi": 290
+        }
+      }
+    ],
+    "peyaj": [
+      {
+        "district": "pabna",
+        "bn": "পাবনা",
+        "en": "Pabna",
+        "farmer": 27,
+        "km": {
+          "dhaka": 160,
+          "ctg": 400,
+          "rajshahi": 110
+        }
+      },
+      {
+        "district": "faridpur",
+        "bn": "ফরিদপুর",
+        "en": "Faridpur",
+        "farmer": 26,
+        "km": {
+          "dhaka": 110,
+          "ctg": 340,
+          "rajshahi": 200
+        }
+      },
+      {
+        "district": "rajbari",
+        "bn": "রাজবাড়ী",
+        "en": "Rajbari",
+        "farmer": 26,
+        "km": {
+          "dhaka": 130,
+          "ctg": 370,
+          "rajshahi": 150
+        }
+      }
+    ],
+    "kachamorich": [
+      {
+        "district": "bogura",
+        "bn": "বগুড়া",
+        "en": "Bogura",
+        "farmer": 46,
+        "km": {
+          "dhaka": 200,
+          "ctg": 440,
+          "rajshahi": 110
+        }
+      },
+      {
+        "district": "manikganj",
+        "bn": "মানিকগঞ্জ",
+        "en": "Manikganj",
+        "farmer": 41,
+        "km": {
+          "dhaka": 65,
+          "ctg": 310,
+          "rajshahi": 200
+        }
+      },
+      {
+        "district": "jashore",
+        "bn": "যশোর",
+        "en": "Jashore",
+        "farmer": 46,
+        "km": {
+          "dhaka": 165,
+          "ctg": 410,
+          "rajshahi": 230
+        }
+      }
+    ],
+    "alu": [
+      {
+        "district": "munshiganj",
+        "bn": "মুন্সিগঞ্জ",
+        "en": "Munshiganj",
+        "farmer": 19,
+        "km": {
+          "dhaka": 30,
+          "ctg": 260,
+          "rajshahi": 270
+        }
+      },
+      {
+        "district": "bogura",
+        "bn": "বগুড়া",
+        "en": "Bogura",
+        "farmer": 20,
+        "km": {
+          "dhaka": 200,
+          "ctg": 440,
+          "rajshahi": 110
+        }
+      },
+      {
+        "district": "rangpur",
+        "bn": "রংপুর",
+        "en": "Rangpur",
+        "farmer": 18,
+        "km": {
+          "dhaka": 300,
+          "ctg": 540,
+          "rajshahi": 200
+        }
+      },
+      {
+        "district": "rajshahi",
+        "bn": "রাজশাহী",
+        "en": "Rajshahi",
+        "farmer": 17,
+        "km": {
+          "dhaka": 250,
+          "ctg": 500,
+          "rajshahi": 0
+        }
+      }
+    ],
+    "tomato": [
+      {
+        "district": "jashore",
+        "bn": "যশোর",
+        "en": "Jashore",
+        "farmer": 65,
+        "km": {
+          "dhaka": 165,
+          "ctg": 410,
+          "rajshahi": 230
+        }
+      },
+      {
+        "district": "rajshahi",
+        "bn": "রাজশাহী",
+        "en": "Rajshahi",
+        "farmer": 65,
+        "km": {
+          "dhaka": 250,
+          "ctg": 500,
+          "rajshahi": 0
+        }
+      },
+      {
+        "district": "cumilla",
+        "bn": "কুমিল্লা",
+        "en": "Cumilla",
+        "farmer": 70,
+        "km": {
+          "dhaka": 100,
+          "ctg": 150,
+          "rajshahi": 350
+        }
+      }
+    ],
+    "fulkopi": [
+      {
+        "district": "jashore",
+        "bn": "যশোর",
+        "en": "Jashore",
+        "farmer": 33,
+        "km": {
+          "dhaka": 165,
+          "ctg": 410,
+          "rajshahi": 230
+        }
+      },
+      {
+        "district": "narsingdi",
+        "bn": "নরসিংদী",
+        "en": "Narsingdi",
+        "farmer": 35,
+        "km": {
+          "dhaka": 55,
+          "ctg": 210,
+          "rajshahi": 290
+        }
+      },
+      {
+        "district": "bogura",
+        "bn": "বগুড়া",
+        "en": "Bogura",
+        "farmer": 30,
+        "km": {
+          "dhaka": 200,
+          "ctg": 440,
+          "rajshahi": 110
+        }
+      }
+    ],
+    "lau": [
+      {
+        "district": "narsingdi",
+        "bn": "নরসিংদী",
+        "en": "Narsingdi",
+        "farmer": 50,
+        "km": {
+          "dhaka": 55,
+          "ctg": 210,
+          "rajshahi": 290
+        }
+      },
+      {
+        "district": "cumilla",
+        "bn": "কুমিল্লা",
+        "en": "Cumilla",
+        "farmer": 50,
+        "km": {
+          "dhaka": 100,
+          "ctg": 150,
+          "rajshahi": 350
+        }
+      },
+      {
+        "district": "jashore",
+        "bn": "যশোর",
+        "en": "Jashore",
+        "farmer": 52,
+        "km": {
+          "dhaka": 165,
+          "ctg": 410,
+          "rajshahi": 230
+        }
+      }
+    ],
+    "potol": [
+      {
+        "district": "kushtia",
+        "bn": "কুষ্টিয়া",
+        "en": "Kushtia",
+        "farmer": 65,
+        "km": {
+          "dhaka": 190,
+          "ctg": 430,
+          "rajshahi": 120
+        }
+      },
+      {
+        "district": "jashore",
+        "bn": "যশোর",
+        "en": "Jashore",
+        "farmer": 70,
+        "km": {
+          "dhaka": 165,
+          "ctg": 410,
+          "rajshahi": 230
+        }
+      },
+      {
+        "district": "pabna",
+        "bn": "পাবনা",
+        "en": "Pabna",
+        "farmer": 70,
+        "km": {
+          "dhaka": 160,
+          "ctg": 400,
+          "rajshahi": 110
+        }
+      }
+    ],
+    "rosun": [
+      {
+        "district": "natore",
+        "bn": "নাটোর",
+        "en": "Natore",
+        "farmer": 70,
+        "km": {
+          "dhaka": 210,
+          "ctg": 460,
+          "rajshahi": 45
+        }
+      },
+      {
+        "district": "rajshahi",
+        "bn": "রাজশাহী",
+        "en": "Rajshahi",
+        "farmer": 75,
+        "km": {
+          "dhaka": 250,
+          "ctg": 500,
+          "rajshahi": 0
+        }
+      },
+      {
+        "district": "faridpur",
+        "bn": "ফরিদপুর",
+        "en": "Faridpur",
+        "farmer": 70,
+        "km": {
+          "dhaka": 110,
+          "ctg": 340,
+          "rajshahi": 200
+        }
+      }
+    ],
+    "ada": [
+      {
+        "district": "bandarban",
+        "bn": "বান্দরবান",
+        "en": "Bandarban",
+        "farmer": 80,
+        "km": {
+          "dhaka": 320,
+          "ctg": 75,
+          "rajshahi": 570
+        }
+      },
+      {
+        "district": "khagrachari",
+        "bn": "খাগড়াছড়ি",
+        "en": "Khagrachari",
+        "farmer": 80,
+        "km": {
+          "dhaka": 270,
+          "ctg": 110,
+          "rajshahi": 520
+        }
+      },
+      {
+        "district": "rangamati",
+        "bn": "রাঙামাটি",
+        "en": "Rangamati",
+        "farmer": 80,
+        "km": {
+          "dhaka": 310,
+          "ctg": 75,
+          "rajshahi": 560
+        }
+      }
+    ],
+    "chal": [
+      {
+        "district": "dinajpur",
+        "bn": "দিনাজপুর",
+        "en": "Dinajpur",
+        "farmer": 46,
+        "km": {
+          "dhaka": 330,
+          "ctg": 570,
+          "rajshahi": 210
+        }
+      },
+      {
+        "district": "naogaon",
+        "bn": "নওগাঁ",
+        "en": "Naogaon",
+        "farmer": 43,
+        "km": {
+          "dhaka": 250,
+          "ctg": 500,
+          "rajshahi": 100
+        }
+      },
+      {
+        "district": "kushtia",
+        "bn": "কুষ্টিয়া",
+        "en": "Kushtia",
+        "farmer": 41,
+        "km": {
+          "dhaka": 190,
+          "ctg": 430,
+          "rajshahi": 120
+        }
+      }
+    ],
+    "dal": [
+      {
+        "district": "faridpur",
+        "bn": "ফরিদপুর",
+        "en": "Faridpur",
+        "farmer": 80,
+        "km": {
+          "dhaka": 110,
+          "ctg": 340,
+          "rajshahi": 200
+        }
+      },
+      {
+        "district": "kushtia",
+        "bn": "কুষ্টিয়া",
+        "en": "Kushtia",
+        "farmer": 75,
+        "km": {
+          "dhaka": 190,
+          "ctg": 430,
+          "rajshahi": 120
+        }
+      },
+      {
+        "district": "natore",
+        "bn": "নাটোর",
+        "en": "Natore",
+        "farmer": 80,
+        "km": {
+          "dhaka": 210,
+          "ctg": 460,
+          "rajshahi": 45
+        }
+      }
+    ],
+    "rui": [
+      {
+        "district": "mymensingh",
+        "bn": "ময়মনসিংহ",
+        "en": "Mymensingh",
+        "farmer": 360,
+        "km": {
+          "dhaka": 120,
+          "ctg": 330,
+          "rajshahi": 260
+        }
+      },
+      {
+        "district": "cumilla",
+        "bn": "কুমিল্লা",
+        "en": "Cumilla",
+        "farmer": 380,
+        "km": {
+          "dhaka": 100,
+          "ctg": 150,
+          "rajshahi": 350
+        }
+      },
+      {
+        "district": "jashore",
+        "bn": "যশোর",
+        "en": "Jashore",
+        "farmer": 390,
+        "km": {
+          "dhaka": 165,
+          "ctg": 410,
+          "rajshahi": 230
+        }
+      }
+    ],
+    "dim": [
+      {
+        "district": "gazipur",
+        "bn": "গাজীপুর",
+        "en": "Gazipur",
+        "farmer": 34,
+        "km": {
+          "dhaka": 35,
+          "ctg": 270,
+          "rajshahi": 240
+        }
+      },
+      {
+        "district": "tangail",
+        "bn": "টাঙ্গাইল",
+        "en": "Tangail",
+        "farmer": 32,
+        "km": {
+          "dhaka": 95,
+          "ctg": 340,
+          "rajshahi": 170
+        }
+      },
+      {
+        "district": "bogura",
+        "bn": "বগুড়া",
+        "en": "Bogura",
+        "farmer": 35,
+        "km": {
+          "dhaka": 200,
+          "ctg": 440,
+          "rajshahi": 110
+        }
+      }
+    ],
+    "murgi": [
+      {
+        "district": "gazipur",
+        "bn": "গাজীপুর",
+        "en": "Gazipur",
+        "farmer": 145,
+        "km": {
+          "dhaka": 35,
+          "ctg": 270,
+          "rajshahi": 240
+        }
+      },
+      {
+        "district": "mymensingh",
+        "bn": "ময়মনসিংহ",
+        "en": "Mymensingh",
+        "farmer": 145,
+        "km": {
+          "dhaka": 120,
+          "ctg": 330,
+          "rajshahi": 260
+        }
+      },
+      {
+        "district": "tangail",
+        "bn": "টাঙ্গাইল",
+        "en": "Tangail",
+        "farmer": 145,
+        "km": {
+          "dhaka": 95,
+          "ctg": 340,
+          "rajshahi": 170
+        }
+      }
+    ]
+  }
+}

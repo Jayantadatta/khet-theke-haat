@@ -1,11 +1,41 @@
 import { useSearchParams } from "react-router";
-import { MapPin, Users, CalendarDays, Sprout } from "lucide-react";
+import { MapPin, Users, CalendarDays, Sprout, Truck, CheckCircle2 } from "lucide-react";
+import { BarChart, Bar, XAxis, YAxis, Cell, ResponsiveContainer, LabelList } from "recharts";
 import { useLang, num, label, shortDate } from "../i18n";
-import { crops, markets, cities, marketsInCity, findJourney, cropById, marketById } from "../data";
+import { crops, markets, cities, marketsInCity, cropById, marketById, sourceJourney, sourcesFor } from "../data";
+import { useTx } from "../components/kit";
+
+const TX = {
+  bn: {
+    srcTitle: "উৎস: কোন জেলা থেকে এল?",
+    srcSub: "জেলা বেছে নিন — উপরের দামের পথ সেই জেলার হিসাবে বদলে যাবে",
+    hint: "বাজারে 'বগুড়ার আলু' বা 'যশোরের বেগুন' — এখানে দেখুন কোন জেলার পণ্যের দাম কত।",
+    farmer: "কৃষক পান",
+    km: "দূরত্ব",
+    kmUnit: "কিমি",
+    retail: "খুচরা দাম",
+    chart: "উৎস তুলনা: জেলা অনুযায়ী কৃষকের দাম",
+    transport: "পরিবহন খরচ",
+    note: "জেলার দাম ও দূরত্ব আনুমানিক (ডেমো ডেটা)",
+  },
+  en: {
+    srcTitle: "Source: which district did it come from?",
+    srcSub: "Pick a district — the price journey above changes to that district",
+    hint: "'Bogura potatoes' or 'Jashore brinjal' at the market — see what each district's produce costs.",
+    farmer: "Farmer gets",
+    km: "Distance",
+    kmUnit: "km",
+    retail: "Retail price",
+    chart: "Source comparison: farmer price by district",
+    transport: "Transport",
+    note: "District prices and distances are estimates (demo data)",
+  },
+};
 import { CrateYard, CropPicker, ROLE_COLOR, ROLE_ICON } from "../components/ui";
 
 export default function Journey() {
   const { t, lang } = useLang();
+  const x = useTx(TX);
   const [params, setParams] = useSearchParams();
   const cropId = crops.some((c) => c.id === params.get("crop")) ? params.get("crop") : "begun";
   const marketId = markets.some((m) => m.id === params.get("market")) ? params.get("market") : "kawran";
@@ -14,11 +44,16 @@ export default function Journey() {
     next.set("crop", cropId);
     next.set("market", marketId);
     next.set(k, v);
+    if (k === "crop") next.delete("src");
     setParams(next, { replace: true });
   };
 
-  const j = findJourney(cropId, marketId);
+  const srcList = sourcesFor(cropId);
+  const srcIdx = Math.min(Math.max(0, Number(params.get("src")) || 0), srcList.length - 1);
+  const j = sourceJourney(cropId, marketId, srcIdx);
   const crop = cropById(cropId);
+  const city = marketById(marketId).city;
+  const unit = t.units[crop.unit];
 
   return (
     <div>
@@ -63,7 +98,7 @@ export default function Journey() {
             {t.journey.share}: <b className="font-display text-xl text-farmer">৳{num(j.farmerShare, lang)}</b>
           </p>
           <div className="mt-4 sm:mt-5">
-            <CrateYard journey={j} animKey={`${cropId}-${marketId}`} />
+            <CrateYard journey={j} animKey={`${cropId}-${marketId}-${srcIdx}`} />
           </div>
         </section>
 
@@ -101,7 +136,7 @@ export default function Journey() {
 
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 px-1 text-sm text-muted">
             <span className="flex items-center gap-1.5">
-              <Sprout size={16} aria-hidden="true" /> {t.journey.from}: {crop[lang === "bn" ? "sourceBn" : "sourceEn"]}
+              <Sprout size={16} aria-hidden="true" /> {t.journey.from}: {label(j.source, lang)}
             </span>
             <span className="flex items-center gap-1.5">
               <Users size={16} aria-hidden="true" /> {num(j.reports, lang)} {t.journey.reports}
@@ -115,6 +150,61 @@ export default function Journey() {
           </p>
         </section>
       </div>
+
+      <section className="mt-6" aria-labelledby="src-title">
+        <h2 id="src-title" className="font-display flex items-center gap-2 text-2xl font-extrabold">
+          <Sprout size={24} className="text-farmer" aria-hidden="true" /> {x.srcTitle}
+        </h2>
+        <p className="text-sm text-muted">{x.srcSub}</p>
+        <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-4">
+          {srcList.map((s, i) => {
+            const sj = sourceJourney(cropId, marketId, i);
+            const on = i === srcIdx;
+            return (
+              <button
+                key={s.district}
+                type="button"
+                aria-pressed={on}
+                onClick={() => set("src", String(i))}
+                className={`press flex flex-col rounded-xl p-3 text-left ${on ? "bg-farmer text-white" : "bg-sheet shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500"}`}
+              >
+                <span className="flex items-center gap-1.5 font-display text-xl font-extrabold">
+                  {on && <CheckCircle2 size={18} aria-hidden="true" />}
+                  {label(s, lang)}
+                </span>
+                <span className={`mt-1 text-xs ${on ? "text-white/85" : "text-muted"}`}>{x.farmer}</span>
+                <span className="font-display text-2xl font-extrabold leading-none">৳{num(s.farmer, lang)}</span>
+                <span className={`mt-1.5 flex items-center gap-1 text-xs ${on ? "text-white/85" : "text-muted"}`}>
+                  <Truck size={13} aria-hidden="true" /> {num(s.km[city], lang)} {x.kmUnit} · {x.retail} ৳{num(sj.prices.retailer, lang)}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+        <div className="mt-3 rounded-xl bg-sheet p-4 shadow-[0_1px_3px_rgba(20,30,20,0.08)]">
+          <h3 className="text-sm font-semibold text-muted">
+            {x.chart} (৳/{unit})
+          </h3>
+          <div className="mt-2 h-44 w-full">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart data={srcList.map((s) => ({ name: label(s, lang), v: s.farmer }))} margin={{ top: 18, right: 4, left: -18, bottom: 0 }}>
+                <XAxis dataKey="name" tick={{ fontSize: 12, fill: "#50564f" }} tickLine={false} axisLine={{ stroke: "#c9a35b", strokeWidth: 2 }} interval={0} />
+                <YAxis hide domain={[0, "dataMax + 10"]} />
+                <Bar dataKey="v" radius={[4, 4, 0, 0]} isAnimationActive={false}>
+                  {srcList.map((s, i) => (
+                    <Cell key={s.district} fill={i === srcIdx ? "#2e7d4f" : "#cfe0f5"} />
+                  ))}
+                  <LabelList dataKey="v" position="top" formatter={(v) => `৳${num(v, lang)}`} style={{ fontSize: 12, fontWeight: 700, fill: "#1c1c1a" }} />
+                </Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+          <p className="mt-2 text-xs text-muted">
+            {x.transport}: ~৳{num(j.transport, lang)}/{unit} · {x.note}
+          </p>
+        </div>
+        <p className="mt-3 rounded-lg bg-bamboo-100 px-4 py-3 text-[15px] text-[#6b5320]">{x.hint}</p>
+      </section>
     </div>
   );
 }

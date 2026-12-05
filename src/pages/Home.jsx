@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
-import { Search, ArrowRight, ShoppingBasket, Tractor, MapPin, Landmark } from "lucide-react";
+import { Search, ArrowRight, ShoppingBasket, Tractor, MapPin, Landmark, Bot, Calculator } from "lucide-react";
 import { useLang, num, label } from "../i18n";
 import { crops, topMarkups, cropById, marketById, findJourney } from "../data";
 import { CrateYard, CropIcon } from "../components/ui";
@@ -86,6 +86,27 @@ export default function Home() {
       <div className="hidden gap-3 sm:grid-cols-2 lg:grid">
         <Door to="/compare" icon={ShoppingBasket} title={t.home.buyDoor} sub={t.home.buyDoorSub} color="var(--color-retailer)" />
         <Door to="/enter" icon={Tractor} title={t.home.sellDoor} sub={t.home.sellDoorSub} color="var(--color-farmer)" />
+      </div>
+
+      <div className="-mt-3 grid grid-cols-2 gap-3 lg:mt-0">
+        {[
+          ["/bot", Bot, t.home.botCard, t.home.botCardSub, "bg-crate"],
+          ["/calculator", Calculator, t.home.calcCard, t.home.calcCardSub, "bg-tarp-700"],
+        ].map(([to, Icon, title, sub, bg]) => (
+          <Link
+            key={to}
+            to={to}
+            className="press group flex min-h-[88px] flex-col gap-2 rounded-xl bg-sheet p-3 shadow-[0_1px_3px_rgba(20,30,20,0.08)] ring-1 ring-transparent hover:ring-tarp-500 sm:flex-row sm:items-center sm:p-4"
+          >
+            <span className={`grid size-11 shrink-0 place-items-center rounded-lg text-white ${bg}`}>
+              <Icon size={24} aria-hidden="true" />
+            </span>
+            <span className="min-w-0">
+              <span className="font-display block text-lg font-extrabold leading-tight sm:text-[22px]">{title}</span>
+              <span className="block text-xs text-muted sm:text-sm">{sub}</span>
+            </span>
+          </Link>
+        ))}
       </div>
 
       <form onSubmit={onSubmit} role="search">

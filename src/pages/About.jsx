@@ -8,7 +8,7 @@ const TEAM = [
   ["Srabon", "Market Analysis", "/team/srabon.jpg"],
 ];
 
-const STEP_COLORS = ["var(--color-farmer)", "var(--color-aratdar)", "var(--color-wholesaler)", "var(--color-retailer)", "var(--color-tarp-600)"];
+const STEP_COLORS = ["var(--color-farmer)", "var(--color-aratdar)", "var(--color-wholesaler)", "var(--color-retailer)", "var(--color-tarp-600)", "var(--color-crate)", "var(--color-tarp-700)", "var(--color-fair)"];
 
 function SdgBadge({ code, text }) {
   // A plain badge in the SDG 2 colour family; not the official UN logo.
@@ -37,7 +37,17 @@ export default function About() {
       <section className="rounded-xl bg-tarp-600 p-5 text-white sm:p-6">
         <h2 className="font-display text-2xl font-extrabold">{a.problemT}</h2>
         <p className="mt-2 max-w-[62ch] text-base leading-relaxed">{a.problem}</p>
-        <p className="mt-3 text-xs text-tarp-100">{a.verifyNote}</p>
+        <h3 className="mt-4 text-sm font-bold text-tarp-100">{a.sourcesT}</h3>
+        <ul className="mt-1 space-y-2">
+          {a.sources.map(([text, name, url]) => (
+            <li key={url} className="text-[15px] leading-snug">
+              {text}{" "}
+              <a href={url} target="_blank" rel="noreferrer" className="font-semibold text-tarp-100 underline underline-offset-2 hover:text-white">
+                ({name})
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className={sheet}>

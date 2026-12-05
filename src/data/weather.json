@@ -1,0 +1,225 @@
+{
+  "note": "Demo weather for the mockup. No weather API is used.",
+  "days": {
+    "bogura": [
+      {
+        "date": "2026-12-05",
+        "icon": "fog",
+        "max": 21,
+        "min": 11
+      },
+      {
+        "date": "2026-12-06",
+        "icon": "fog",
+        "max": 22,
+        "min": 13
+      },
+      {
+        "date": "2026-12-07",
+        "icon": "fog",
+        "max": 23,
+        "min": 12
+      },
+      {
+        "date": "2026-12-08",
+        "icon": "cloud",
+        "max": 23,
+        "min": 12
+      },
+      {
+        "date": "2026-12-09",
+        "icon": "sun",
+        "max": 24,
+        "min": 11
+      },
+      {
+        "date": "2026-12-10",
+        "icon": "sun",
+        "max": 25,
+        "min": 11
+      },
+      {
+        "date": "2026-12-11",
+        "icon": "fog",
+        "max": 21,
+        "min": 13
+      }
+    ],
+    "jashore": [
+      {
+        "date": "2026-12-05",
+        "icon": "sun",
+        "max": 27,
+        "min": 12
+      },
+      {
+        "date": "2026-12-06",
+        "icon": "sun",
+        "max": 25,
+        "min": 13
+      },
+      {
+        "date": "2026-12-07",
+        "icon": "fog",
+        "max": 24,
+        "min": 14
+      },
+      {
+        "date": "2026-12-08",
+        "icon": "fog",
+        "max": 25,
+        "min": 12
+      },
+      {
+        "date": "2026-12-09",
+        "icon": "sun",
+        "max": 25,
+        "min": 13
+      },
+      {
+        "date": "2026-12-10",
+        "icon": "sun",
+        "max": 26,
+        "min": 14
+      },
+      {
+        "date": "2026-12-11",
+        "icon": "sun",
+        "max": 27,
+        "min": 12
+      }
+    ],
+    "dhaka": [
+      {
+        "date": "2026-12-05",
+        "icon": "sun",
+        "max": 28,
+        "min": 17
+      },
+      {
+        "date": "2026-12-06",
+        "icon": "haze",
+        "max": 26,
+        "min": 16
+      },
+      {
+        "date": "2026-12-07",
+        "icon": "haze",
+        "max": 27,
+        "min": 17
+      },
+      {
+        "date": "2026-12-08",
+        "icon": "sun",
+        "max": 28,
+        "min": 15
+      },
+      {
+        "date": "2026-12-09",
+        "icon": "sun",
+        "max": 26,
+        "min": 17
+      },
+      {
+        "date": "2026-12-10",
+        "icon": "cloud",
+        "max": 27,
+        "min": 15
+      },
+      {
+        "date": "2026-12-11",
+        "icon": "sun",
+        "max": 28,
+        "min": 16
+      }
+    ],
+    "rajshahi": [
+      {
+        "date": "2026-12-05",
+        "icon": "fog",
+        "max": 24,
+        "min": 11
+      },
+      {
+        "date": "2026-12-06",
+        "icon": "fog",
+        "max": 22,
+        "min": 12
+      },
+      {
+        "date": "2026-12-07",
+        "icon": "sun",
+        "max": 25,
+        "min": 12
+      },
+      {
+        "date": "2026-12-08",
+        "icon": "sun",
+        "max": 26,
+        "min": 12
+      },
+      {
+        "date": "2026-12-09",
+        "icon": "sun",
+        "max": 24,
+        "min": 12
+      },
+      {
+        "date": "2026-12-10",
+        "icon": "fog",
+        "max": 23,
+        "min": 10
+      },
+      {
+        "date": "2026-12-11",
+        "icon": "fog",
+        "max": 24,
+        "min": 10
+      }
+    ],
+    "chattogram": [
+      {
+        "date": "2026-12-05",
+        "icon": "sun",
+        "max": 28,
+        "min": 18
+      },
+      {
+        "date": "2026-12-06",
+        "icon": "sun",
+        "max": 29,
+        "min": 16
+      },
+      {
+        "date": "2026-12-07",
+        "icon": "cloud",
+        "max": 27,
+        "min": 16
+      },
+      {
+        "date": "2026-12-08",
+        "icon": "rain",
+        "max": 28,
+        "min": 17
+      },
+      {
+        "date": "2026-12-09",
+        "icon": "cloud",
+        "max": 29,
+        "min": 18
+      },
+      {
+        "date": "2026-12-10",
+        "icon": "sun",
+        "max": 27,
+        "min": 16
+      },
+      {
+        "date": "2026-12-11",
+        "icon": "sun",
+        "max": 28,
+        "min": 16
+      }
+    ]
+  }
+}

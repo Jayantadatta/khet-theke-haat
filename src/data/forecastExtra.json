@@ -1,0 +1,554 @@
+{
+  "note": "Demo data. Likely price direction and reasons are scripted for the mockup.",
+  "outlook": {
+    "begun": {
+      "dir": "up",
+      "pct": 8,
+      "confidence": 78,
+      "pct3": 4,
+      "conf3": 86,
+      "bestSource": "bogura",
+      "buyDayBn": "সোমবার",
+      "buyDayEn": "Monday",
+      "sellDayBn": "শুক্রবার",
+      "sellDayEn": "Friday",
+      "sellMarket": "hatirpool"
+    },
+    "peyaj": {
+      "dir": "down",
+      "pct": 6,
+      "confidence": 72,
+      "pct3": 3,
+      "conf3": 80,
+      "bestSource": "pabna",
+      "buyDayBn": "শুক্রবার",
+      "buyDayEn": "Friday",
+      "sellDayBn": "শুক্রবার",
+      "sellDayEn": "Friday",
+      "sellMarket": "hatirpool"
+    },
+    "kachamorich": {
+      "dir": "up",
+      "pct": 12,
+      "confidence": 66,
+      "pct3": 6,
+      "conf3": 74,
+      "bestSource": "bogura",
+      "buyDayBn": "রবিবার",
+      "buyDayEn": "Sunday",
+      "sellDayBn": "বৃহস্পতিবার",
+      "sellDayEn": "Thursday",
+      "sellMarket": "hatirpool"
+    },
+    "alu": {
+      "dir": "down",
+      "pct": 4,
+      "confidence": 81,
+      "pct3": 2,
+      "conf3": 89,
+      "bestSource": "munshiganj",
+      "buyDayBn": "শুক্রবার",
+      "buyDayEn": "Friday",
+      "sellDayBn": "শুক্রবার",
+      "sellDayEn": "Friday",
+      "sellMarket": "hatirpool"
+    },
+    "tomato": {
+      "dir": "down",
+      "pct": 9,
+      "confidence": 70,
+      "pct3": 5,
+      "conf3": 78,
+      "bestSource": "jashore",
+      "buyDayBn": "শুক্রবার",
+      "buyDayEn": "Friday",
+      "sellDayBn": "বৃহস্পতিবার",
+      "sellDayEn": "Thursday",
+      "sellMarket": "hatirpool"
+    },
+    "fulkopi": {
+      "dir": "down",
+      "pct": 11,
+      "confidence": 74,
+      "pct3": 6,
+      "conf3": 82,
+      "bestSource": "jashore",
+      "buyDayBn": "বুধবার",
+      "buyDayEn": "Wednesday",
+      "sellDayBn": "শুক্রবার",
+      "sellDayEn": "Friday",
+      "sellMarket": "hatirpool"
+    },
+    "lau": {
+      "dir": "flat",
+      "pct": 1,
+      "confidence": 69,
+      "pct3": 1,
+      "conf3": 77,
+      "bestSource": "narsingdi",
+      "buyDayBn": "বৃহস্পতিবার",
+      "buyDayEn": "Thursday",
+      "sellDayBn": "বৃহস্পতিবার",
+      "sellDayEn": "Thursday",
+      "sellMarket": "hatirpool"
+    },
+    "potol": {
+      "dir": "up",
+      "pct": 5,
+      "confidence": 64,
+      "pct3": 3,
+      "conf3": 72,
+      "bestSource": "kushtia",
+      "buyDayBn": "রবিবার",
+      "buyDayEn": "Sunday",
+      "sellDayBn": "বৃহস্পতিবার",
+      "sellDayEn": "Thursday",
+      "sellMarket": "hatirpool"
+    },
+    "rosun": {
+      "dir": "flat",
+      "pct": 2,
+      "confidence": 71,
+      "pct3": 1,
+      "conf3": 79,
+      "bestSource": "natore",
+      "buyDayBn": "বুধবার",
+      "buyDayEn": "Wednesday",
+      "sellDayBn": "বৃহস্পতিবার",
+      "sellDayEn": "Thursday",
+      "sellMarket": "hatirpool"
+    },
+    "ada": {
+      "dir": "up",
+      "pct": 7,
+      "confidence": 60,
+      "pct3": 4,
+      "conf3": 68,
+      "bestSource": "bandarban",
+      "buyDayBn": "সোমবার",
+      "buyDayEn": "Monday",
+      "sellDayBn": "শুক্রবার",
+      "sellDayEn": "Friday",
+      "sellMarket": "hatirpool"
+    },
+    "chal": {
+      "dir": "flat",
+      "pct": 1,
+      "confidence": 83,
+      "pct3": 1,
+      "conf3": 91,
+      "bestSource": "dinajpur",
+      "buyDayBn": "বৃহস্পতিবার",
+      "buyDayEn": "Thursday",
+      "sellDayBn": "শুক্রবার",
+      "sellDayEn": "Friday",
+      "sellMarket": "hatirpool"
+    },
+    "dal": {
+      "dir": "flat",
+      "pct": 2,
+      "confidence": 77,
+      "pct3": 1,
+      "conf3": 85,
+      "bestSource": "faridpur",
+      "buyDayBn": "বুধবার",
+      "buyDayEn": "Wednesday",
+      "sellDayBn": "বৃহস্পতিবার",
+      "sellDayEn": "Thursday",
+      "sellMarket": "hatirpool"
+    },
+    "rui": {
+      "dir": "up",
+      "pct": 3,
+      "confidence": 68,
+      "pct3": 2,
+      "conf3": 76,
+      "bestSource": "mymensingh",
+      "buyDayBn": "সোমবার",
+      "buyDayEn": "Monday",
+      "sellDayBn": "শুক্রবার",
+      "sellDayEn": "Friday",
+      "sellMarket": "hatirpool"
+    },
+    "dim": {
+      "dir": "up",
+      "pct": 6,
+      "confidence": 73,
+      "pct3": 3,
+      "conf3": 81,
+      "bestSource": "gazipur",
+      "buyDayBn": "সোমবার",
+      "buyDayEn": "Monday",
+      "sellDayBn": "শুক্রবার",
+      "sellDayEn": "Friday",
+      "sellMarket": "hatirpool"
+    },
+    "murgi": {
+      "dir": "down",
+      "pct": 3,
+      "confidence": 75,
+      "pct3": 2,
+      "conf3": 83,
+      "bestSource": "gazipur",
+      "buyDayBn": "বুধবার",
+      "buyDayEn": "Wednesday",
+      "sellDayBn": "বৃহস্পতিবার",
+      "sellDayEn": "Thursday",
+      "sellMarket": "hatirpool"
+    }
+  },
+  "factors": {
+    "begun": [
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "high",
+        "bn": "বগুড়ায় ঘন কুয়াশা, তোলা কমতে পারে",
+        "en": "Dense fog in Bogura may slow harvesting"
+      },
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতকালীন সবজির মৌসুম শুরু, সরবরাহ বাড়ছে",
+        "en": "Winter vegetable season is starting, supply rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "medium",
+        "bn": "ঢাকা-বগুড়া মহাসড়কে যানজট, সরবরাহ দেরি",
+        "en": "Traffic on the Dhaka-Bogura highway delays supply"
+      },
+      {
+        "kind": "behaviour",
+        "dir": "up",
+        "impact": "high",
+        "bn": "একই সপ্তাহে ৩ বাজারে হঠাৎ দাম বৃদ্ধি — তদারকি প্রয়োজন",
+        "en": "Sudden rise in 3 markets in the same week — needs monitoring"
+      }
+    ],
+    "peyaj": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "high",
+        "bn": "নতুন মুড়িকাটা পেঁয়াজ বাজারে আসছে",
+        "en": "New early-season onion is arriving"
+      },
+      {
+        "kind": "supply",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "পাবনা-ফরিদপুর থেকে সরবরাহ স্বাভাবিক",
+        "en": "Supply from Pabna and Faridpur is normal"
+      },
+      {
+        "kind": "behaviour",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কিছু আড়তে মজুতের সন্দেহ, নজর রাখা হচ্ছে",
+        "en": "Possible stockpiling at some wholesale depots, being watched"
+      }
+    ],
+    "kachamorich": [
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "high",
+        "bn": "কুয়াশা ও ঠান্ডায় ফলন কম",
+        "en": "Fog and cold reduce yield"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "medium",
+        "bn": "বগুড়া থেকে ট্রাক কম আসছে",
+        "en": "Fewer trucks arriving from Bogura"
+      },
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "low",
+        "bn": "জানুয়ারিতে নতুন ফলন আসবে",
+        "en": "New harvest due in January"
+      }
+    ],
+    "alu": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "high",
+        "bn": "হিমাগারের আলু বাজারে ছাড়া হচ্ছে",
+        "en": "Cold-storage potatoes are being released"
+      },
+      {
+        "kind": "supply",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "মুন্সিগঞ্জ থেকে সরবরাহ পর্যাপ্ত",
+        "en": "Plenty of supply from Munshiganj"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "রংপুরে কুয়াশায় নতুন আলু তোলা দেরি",
+        "en": "Fog in Rangpur delays the new potato harvest"
+      }
+    ],
+    "tomato": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "fulkopi": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "lau": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "potol": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "rosun": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "ada": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "chal": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "dal": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "rui": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "dim": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ],
+    "murgi": [
+      {
+        "kind": "season",
+        "dir": "down",
+        "impact": "medium",
+        "bn": "শীতের মৌসুমে সরবরাহ বাড়ছে",
+        "en": "Winter season supply is rising"
+      },
+      {
+        "kind": "supply",
+        "dir": "up",
+        "impact": "low",
+        "bn": "পরিবহন খরচ সামান্য বেড়েছে",
+        "en": "Transport cost rose slightly"
+      },
+      {
+        "kind": "weather",
+        "dir": "up",
+        "impact": "low",
+        "bn": "কুয়াশায় কিছু এলাকায় তোলা দেরি",
+        "en": "Fog delays harvesting in some areas"
+      }
+    ]
+  }
+}

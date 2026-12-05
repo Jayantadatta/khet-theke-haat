@@ -1,13 +1,11 @@
 import { Link } from "react-router";
-import { TrendingUp, BadgeCheck, Info, ArrowRight } from "lucide-react";
+import { ArrowRight, LogIn } from "lucide-react";
 import { useLang } from "../i18n";
 import { PageTitle } from "../components/ui";
+import { NAV } from "../components/Layout";
 
-const LINKS = [
-  { to: "/forecast", key: "forecast", icon: TrendingUp },
-  { to: "/traders", key: "traders", icon: BadgeCheck },
-  { to: "/about", key: "about", icon: Info },
-];
+// Everything that is not in the phone's bottom bar, plus login.
+const LINKS = [...NAV.filter((n) => !n.phone), { to: "/login", key: "login", icon: LogIn }];
 
 export default function More() {
   const { t } = useLang();
@@ -17,7 +15,7 @@ export default function More() {
       <ul className="divide-y divide-hair rounded-xl bg-sheet shadow-[0_1px_3px_rgba(20,30,20,0.08)]">
         {LINKS.map(({ to, key, icon: Icon }) => (
           <li key={to}>
-            <Link to={to} className="group flex min-h-[76px] items-center gap-3 px-4 py-3 hover:bg-tarp-50">
+            <Link to={to} className="group flex min-h-[72px] items-center gap-3 px-4 py-3 hover:bg-tarp-50">
               <span className="grid size-11 shrink-0 place-items-center rounded-lg bg-tarp-600 text-white">
                 <Icon size={22} aria-hidden="true" />
               </span>

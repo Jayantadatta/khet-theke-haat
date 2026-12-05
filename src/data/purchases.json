@@ -1,0 +1,108 @@
+{
+  "note": "Demo purchase history of one buyer. Fake data for the pattern-reminder preview.",
+  "user": "u-consumer",
+  "items": [
+    {
+      "date": "2026-11-20",
+      "crop": "begun",
+      "qty": 1,
+      "market": "kawran",
+      "price": 125
+    },
+    {
+      "date": "2026-11-21",
+      "crop": "alu",
+      "qty": 3,
+      "market": "mohammadpur",
+      "price": 24
+    },
+    {
+      "date": "2026-11-22",
+      "crop": "murgi",
+      "qty": 1.5,
+      "market": "mohammadpur",
+      "price": 170
+    },
+    {
+      "date": "2026-11-25",
+      "crop": "tomato",
+      "qty": 1,
+      "market": "kawran",
+      "price": 130
+    },
+    {
+      "date": "2026-11-27",
+      "crop": "dim",
+      "qty": 2,
+      "market": "jatrabari",
+      "price": 40
+    },
+    {
+      "date": "2026-11-28",
+      "crop": "chal",
+      "qty": 5,
+      "market": "mohammadpur",
+      "price": 56
+    },
+    {
+      "date": "2026-11-29",
+      "crop": "murgi",
+      "qty": 1.5,
+      "market": "mohammadpur",
+      "price": 170
+    },
+    {
+      "date": "2026-12-01",
+      "crop": "peyaj",
+      "qty": 2,
+      "market": "kawran",
+      "price": 50
+    },
+    {
+      "date": "2026-12-03",
+      "crop": "kachamorich",
+      "qty": 0.25,
+      "market": "kawran",
+      "price": 100
+    },
+    {
+      "date": "2026-12-04",
+      "crop": "dim",
+      "qty": 2,
+      "market": "jatrabari",
+      "price": 40
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-07",
+      "spent": 7420,
+      "saved": 0
+    },
+    {
+      "month": "2026-08",
+      "spent": 7180,
+      "saved": 0
+    },
+    {
+      "month": "2026-09",
+      "spent": 7650,
+      "saved": 210
+    },
+    {
+      "month": "2026-10",
+      "spent": 7290,
+      "saved": 380
+    },
+    {
+      "month": "2026-11",
+      "spent": 6940,
+      "saved": 520
+    },
+    {
+      "month": "2026-12",
+      "spent": 1850,
+      "saved": 140
+    }
+  ]
+}

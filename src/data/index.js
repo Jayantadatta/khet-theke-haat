@@ -64,3 +64,90 @@ export function fairStatus(price, range) {
 export function crateUnit(retail) {
   return [5, 10, 20, 25, 50].find((u) => retail / u <= 12) ?? 50;
 }
+
+// ---------- extra demo data (all local JSON; see README "Demo data")
+import sourcesData from "./sources.json";
+import distancesData from "./distances.json";
+import botDemo from "./botDemo.json";
+import purchasesData from "./purchases.json";
+import usersData from "./users.json";
+import heatmapData from "./heatmap.json";
+import weatherData from "./weather.json";
+import forecastExtra from "./forecastExtra.json";
+import plansData from "./plans.json";
+
+export { botDemo, forecastExtra };
+export const plans = plansData.plans;
+export const users = usersData.users;
+export const recentReports = usersData.recentReports;
+export const purchases = purchasesData.items;
+export const monthlySpend = purchasesData.monthly;
+export const weather = weatherData.days;
+export const districts = heatmapData.districts;
+export const heatmap = heatmapData.items;
+export const areas = distancesData.areas;
+export const SELLER_ROLES = ["farmer", "aratdar", "wholesaler", "retailer"];
+
+export const userByRole = (role) => users.find((u) => u.role === role);
+export const areaById = (id) => areas.find((a) => a.id === id);
+export const areasInCity = (cityId) => areas.filter((a) => a.city === cityId);
+export const districtById = (id) => districts.find((d) => d.id === id);
+export const sourcesFor = (cropId) => sourcesData.items[cropId];
+
+/**
+ * The price chain when the item comes from another source district.
+ * Display arithmetic only: the main source keeps the journey's own numbers; another district
+ * shifts the farmer price by its difference and every later step by the extra transport cost.
+ */
+export function sourceJourney(cropId, marketId, sourceIdx = 0) {
+  const j = findJourney(cropId, marketId);
+  const list = sourcesFor(cropId);
+  const s = list[sourceIdx] ?? list[0];
+  const s0 = list[0];
+  const city = marketById(marketId).city;
+  const rate = sourcesData.transportRate[cropById(cropId).unit];
+  const dFarm = s.farmer - s0.farmer;
+  const dMove = Math.round((s.km[city] - s0.km[city]) * rate);
+  const p = j.prices;
+  const prices = {
+    farmer: p.farmer + dFarm,
+    aratdar: p.aratdar + dFarm + dMove,
+    wholesaler: p.wholesaler + dFarm + dMove,
+    retailer: p.retailer + dFarm + dMove,
+  };
+  return { ...describeJourney({ ...j, prices }), source: s, transport: Math.round(s.km[city] * rate) };
+}
+
+/** Price × quantity + round-trip travel from an area to each market of its city. */
+export function effectiveCosts(cropId, areaId, qty) {
+  const area = areaById(areaId);
+  return Object.entries(area.markets)
+    .map(([marketId, { km, travel }]) => {
+      const price = findJourney(cropId, marketId).prices.retailer;
+      return { market: marketById(marketId), price, km, travel, goods: price * qty, total: price * qty + travel };
+    })
+    .sort((a, b) => a.total - b.total);
+}
+
+const DAY_MS = 86400000;
+const dayOf = (iso) => new Date(`${iso}T00:00:00Z`).getUTCDay();
+/**
+ * Pattern reminder (demo logic): the same item bought on the same weekday in two
+ * consecutive weeks. Returns one habit per item with the next date of that weekday.
+ */
+export function shoppingHabits(items = purchases, todayIso = today) {
+  const out = [];
+  const seen = new Set();
+  for (const a of items)
+    for (const b of items) {
+      const gap = (new Date(b.date) - new Date(a.date)) / DAY_MS;
+      if (a.crop === b.crop && gap === 7 && !seen.has(a.crop)) {
+        seen.add(a.crop);
+        const wd = dayOf(b.date);
+        const ahead = (wd - dayOf(todayIso) + 7) % 7 || 7;
+        const next = new Date(new Date(`${todayIso}T00:00:00Z`).getTime() + ahead * DAY_MS).toISOString().slice(0, 10);
+        out.push({ crop: a.crop, weekday: wd, dates: [a.date, b.date], next, market: b.market, qty: b.qty });
+      }
+    }
+  return out.sort((x, y) => x.next.localeCompare(y.next));
+}

@@ -1,0 +1,81 @@
+{
+  "note": "Proposed prices for the business model. Demo only; no payment is taken.",
+  "plans": [
+    {
+      "id": "basic",
+      "priceBn": "ফ্রি",
+      "priceEn": "Free",
+      "nameBn": "বেসিক",
+      "nameEn": "Basic",
+      "featBn": [
+        "দামের পথ",
+        "বাজার তুলনা",
+        "ন্যায্য দাম বোর্ডের সারাংশ",
+        "সপ্তাহে ২টি AI রিপোর্ট"
+      ],
+      "featEn": [
+        "Price journey",
+        "Market comparison",
+        "Fair-price board summary",
+        "2 AI reports a week"
+      ]
+    },
+    {
+      "id": "personal",
+      "priceBn": "৳৪৯/মাস",
+      "priceEn": "৳49/month",
+      "nameBn": "প্রিমিয়াম ব্যক্তিগত",
+      "nameEn": "Premium Personal",
+      "featBn": [
+        "সীমাহীন বট বিশ্লেষণ ও রিপোর্ট",
+        "পুরো ৭ দিনের পূর্বাভাস",
+        "কেনাকাটার রিমাইন্ডার",
+        "PDF রিপোর্ট"
+      ],
+      "featEn": [
+        "Unlimited bot analysis and reports",
+        "Full 7-day forecast",
+        "Shopping reminders",
+        "PDF reports"
+      ]
+    },
+    {
+      "id": "business",
+      "priceBn": "৳১৯৯/মাস",
+      "priceEn": "৳199/month",
+      "nameBn": "ব্যবসায়ী (পাইকার/আড়তদার)",
+      "nameEn": "Business (wholesaler/aratdar)",
+      "featBn": [
+        "প্রিমিয়ামের সব সুবিধা",
+        "হিসাব যন্ত্র প্রো",
+        "চাহিদা-সরবরাহ ম্যাপের বিস্তারিত",
+        "একসাথে অনেক পণ্যের দাম-সতর্কতা"
+      ],
+      "featEn": [
+        "Everything in Premium",
+        "Calculator pro",
+        "Full demand-supply map details",
+        "Bulk price alerts"
+      ]
+    },
+    {
+      "id": "b2b",
+      "priceBn": "যোগাযোগ করুন",
+      "priceEn": "Contact us",
+      "nameBn": "B2B / প্রতিষ্ঠান",
+      "nameEn": "B2B / Organisations",
+      "featBn": [
+        "সুপারশপ, সরকারি বাজার মনিটর, এনজিও, গবেষকদের জন্য",
+        "পুরো ন্যায্য দাম বোর্ড",
+        "ডেটা এক্সপোর্ট",
+        "API (ভবিষ্যতে)"
+      ],
+      "featEn": [
+        "For supermarkets, government market monitors, NGOs and researchers",
+        "Full fair-price board",
+        "Data export",
+        "API (future)"
+      ]
+    }
+  ]
+}

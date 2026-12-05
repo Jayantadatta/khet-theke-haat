@@ -1,0 +1,64 @@
+{
+  "note": "Scripted demo answers. No AI model runs in this mockup.",
+  "fallback": {
+    "bn": "ডেমো সংস্করণে আমি শুধু উপরের প্রশ্নগুলোর উত্তর দিতে পারি। পূর্ণ সংস্করণে যেকোনো বাজার-প্রশ্নের উত্তর দেব।",
+    "en": "In the demo I can only answer the questions above. The full version will answer any market question."
+  },
+  "voiceQuestion": "q1",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "best",
+      "deep": true,
+      "crop": "alu",
+      "qty": 5,
+      "bn": "কোথা থেকে আলু কিনলে সবচেয়ে সাশ্রয়?",
+      "en": "Where is it cheapest to buy potatoes?",
+      "answerBn": "আপনার এলাকা থেকে প্রতিটি বাজারের দূরত্ব আর যাতায়াত খরচ যোগ করে ৫ কেজি আলুর মোট খরচ হিসাব করেছি। শুধু কেজির দাম নয়, মোট খরচ দেখুন:",
+      "answerEn": "I added the distance and travel cost from your area to each market and worked out the total cost of 5 kg of potatoes. Look at the total, not just the price per kg:"
+    },
+    {
+      "id": "q2",
+      "kind": "forecast",
+      "deep": false,
+      "crop": "begun",
+      "link": "/forecast",
+      "bn": "এই সপ্তাহে বেগুনের দাম বাড়বে না কমবে?",
+      "en": "Will brinjal prices go up or down this week?",
+      "answerBn": "সম্ভাব্য: আগামী ৩ দিনে কৃষক পর্যায়ে বেগুনের দাম সামান্য বাড়তে পারে (প্রায় +৪%, আস্থা ৮৬%)। কারণ: বগুড়ায় ঘন কুয়াশায় তোলা কমতে পারে। কারওয়ান বাজারে সবচেয়ে ভালো দাম সম্ভবত বৃহস্পতিবার (~৳৮৬/কেজি)। পুরো ৭ দিনের পূর্বাভাস প্রিমিয়ামে।",
+      "answerEn": "Likely: brinjal farm prices may rise a little over the next 3 days (about +4%, confidence 86%). Reason: dense fog in Bogura may slow harvesting. The best price at Kawran Bazar is likely on Thursday (~৳86/kg). The full 7-day forecast is in Premium."
+    },
+    {
+      "id": "q3",
+      "kind": "heatmap",
+      "deep": true,
+      "crop": "potol",
+      "link": "/heatmap?crop=potol",
+      "bn": "পটল কোথায় পাঠালে বেশি দাম পাব?",
+      "en": "Where should I send pointed gourd for a better price?",
+      "answerBn": "যশোর ও কুষ্টিয়ায় পটলের উৎপাদন বেশি, তাই সেখানে কৃষক পান কম (যশোরে প্রায় ৳৫৯/কেজি)। ঢাকা ও চট্টগ্রামে চাহিদা বেশি, উৎপাদন কম। যশোর থেকে ঢাকায় পাঠালে লাভ বেশি: ঢাকায় পাইকারি দাম প্রায় ৳৯০/কেজি, পরিবহন খরচ প্রায় ৳৫/কেজি।",
+      "answerEn": "Jashore and Kushtia grow a lot of pointed gourd, so farmers there get less (about ৳59/kg in Jashore). Dhaka and Chattogram have high demand and little supply. Sending from Jashore to Dhaka earns more: the Dhaka wholesale price is about ৳90/kg and transport is about ৳5/kg."
+    },
+    {
+      "id": "q4",
+      "kind": "fair",
+      "deep": false,
+      "crop": "begun",
+      "link": "/fair",
+      "bn": "কারওয়ান বাজারে আজ ন্যায্য দাম কত?",
+      "en": "What is the fair price at Kawran Bazar today?",
+      "answerBn": "আজ কারওয়ান বাজারে বেগুনের ন্যায্য খুচরা দাম ৳১১০–১২৫/কেজি (আস্থা ৭৫%)। বিক্রি হচ্ছে ৳১২৫/কেজি — সীমার মধ্যে। সব পণ্যের ন্যায্য দাম বোর্ডে দেখুন।",
+      "answerEn": "Today the fair retail price of brinjal at Kawran Bazar is ৳110–125/kg (confidence 75%). It sells at ৳125/kg — within the range. See every item on the fair-price board."
+    },
+    {
+      "id": "q5",
+      "kind": "spending",
+      "deep": true,
+      "link": "/dashboard",
+      "bn": "আমার মাসিক বাজার খরচ কত?",
+      "en": "How much do I spend on groceries each month?",
+      "answerBn": "গত মাসে (নভেম্বর) আপনার বাজার খরচ ৳৬,৯৪০। সস্তা বাজার বেছে নিয়ে সাশ্রয় করেছেন ৳৫২০। মাসে মাসে খরচ আপনার ড্যাশবোর্ডে দেখুন।",
+      "answerEn": "Last month (November) you spent ৳6,940 on groceries. By choosing cheaper markets you saved ৳520. See month by month on your dashboard."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "note": "Demo users. Names, phone numbers and NID numbers are fake.",
+  "users": [
+    {
+      "id": "u-farmer",
+      "role": "farmer",
+      "nameBn": "ডেমো কৃষক করিম",
+      "nameEn": "Demo Farmer Karim",
+      "phone": "01700-000-001",
+      "nid": "0000-DEMO-1001",
+      "market": "kawran",
+      "area": "motijheel",
+      "district": "bogura",
+      "crops": [
+        "begun",
+        "kachamorich"
+      ],
+      "reported": [
+        [
+          "2026-12-05",
+          "begun",
+          75,
+          "sold"
+        ],
+        [
+          "2026-12-03",
+          "begun",
+          72,
+          "sold"
+        ],
+        [
+          "2026-12-01",
+          "kachamorich",
+          45,
+          "sold"
+        ],
+        [
+          "2026-11-28",
+          "begun",
+          70,
+          "sold"
+        ]
+      ]
+    },
+    {
+      "id": "u-aratdar",
+      "role": "aratdar",
+      "nameBn": "ডেমো আড়তদার সবুজ",
+      "nameEn": "Demo Aratdar Sobuj",
+      "phone": "01700-000-002",
+      "nid": "0000-DEMO-1002",
+      "market": "kawran",
+      "area": "motijheel",
+      "trust": 92,
+      "reports": 214,
+      "flags": 0,
+      "mine": [
+        [
+          "begun",
+          84
+        ],
+        [
+          "peyaj",
+          34
+        ],
+        [
+          "alu",
+          22
+        ]
+      ]
+    },
+    {
+      "id": "u-wholesaler",
+      "role": "wholesaler",
+      "nameBn": "ডেমো পাইকার রফিক",
+      "nameEn": "Demo Wholesaler Rafiq",
+      "phone": "01700-000-003",
+      "nid": "0000-DEMO-1003",
+      "market": "kawran",
+      "area": "motijheel",
+      "trust": 41,
+      "reports": 38,
+      "flags": 1,
+      "mine": [
+        [
+          "begun",
+          130
+        ],
+        [
+          "tomato",
+          92
+        ],
+        [
+          "fulkopi",
+          46
+        ]
+      ]
+    },
+    {
+      "id": "u-retailer",
+      "role": "retailer",
+      "nameBn": "ডেমো দোকানি মিনা",
+      "nameEn": "Demo Retailer Mina",
+      "phone": "01700-000-004",
+      "nid": "0000-DEMO-1004",
+      "market": "mohammadpur",
+      "area": "mohammadpur-area",
+      "trust": 78,
+      "reports": 96,
+      "flags": 0,
+      "mine": [
+        [
+          "begun",
+          115
+        ],
+        [
+          "alu",
+          26
+        ],
+        [
+          "dim",
+          39
+        ]
+      ]
+    },
+    {
+      "id": "u-consumer",
+      "role": "consumer",
+      "nameBn": "ডেমো ক্রেতা রিনা",
+      "nameEn": "Demo Buyer Rina",
+      "phone": "01700-000-005",
+      "nid": "0000-DEMO-1005",
+      "market": "mohammadpur",
+      "area": "dhanmondi",
+      "saved": [
+        "mohammadpur",
+        "jatrabari"
+      ]
+    }
+  ],
+  "recentReports": [
+    {
+      "role": "farmer",
+      "action": "sold",
+      "crop": "begun",
+      "market": "kawran",
+      "price": 75,
+      "date": "2026-12-05",
+      "time": "07:40"
+    },
+    {
+      "role": "aratdar",
+      "action": "sold",
+      "crop": "begun",
+      "market": "kawran",
+      "price": 85,
+      "date": "2026-12-05",
+      "time": "08:15"
+    },
+    {
+      "role": "wholesaler",
+      "action": "bought",
+      "crop": "begun",
+      "market": "kawran",
+      "price": 85,
+      "date": "2026-12-05",
+      "time": "08:20"
+    },
+    {
+      "role": "retailer",
+      "action": "bought",
+      "crop": "alu",
+      "market": "mohammadpur",
+      "price": 24,
+      "date": "2026-12-05",
+      "time": "09:05"
+    },
+    {
+      "role": "consumer",
+      "action": "bought",
+      "crop": "dim",
+      "market": "jatrabari",
+      "price": 41,
+      "date": "2026-12-05",
+      "time": "10:30"
+    },
+    {
+      "role": "wholesaler",
+      "action": "sold",
+      "crop": "begun",
+      "market": "kawran",
+      "price": 130,
+      "date": "2026-12-05",
+      "time": "10:45"
+    }
+  ]
+}

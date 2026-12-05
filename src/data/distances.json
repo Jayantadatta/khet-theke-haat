@@ -1,0 +1,245 @@
+{
+  "note": "Demo data. Distances and travel costs are rough estimates; no GPS is used.",
+  "areas": [
+    {
+      "id": "motijheel",
+      "bn": "মতিঝিল",
+      "en": "Motijheel",
+      "city": "dhaka",
+      "markets": {
+        "kawran": {
+          "km": 3.5,
+          "travel": 55
+        },
+        "mohammadpur": {
+          "km": 8.2,
+          "travel": 100
+        },
+        "jatrabari": {
+          "km": 3.1,
+          "travel": 50
+        },
+        "hatirpool": {
+          "km": 4,
+          "travel": 60
+        }
+      }
+    },
+    {
+      "id": "mirpur",
+      "bn": "মিরপুর",
+      "en": "Mirpur",
+      "city": "dhaka",
+      "markets": {
+        "kawran": {
+          "km": 8.5,
+          "travel": 105
+        },
+        "mohammadpur": {
+          "km": 4.6,
+          "travel": 65
+        },
+        "jatrabari": {
+          "km": 14,
+          "travel": 160
+        },
+        "hatirpool": {
+          "km": 8,
+          "travel": 100
+        }
+      }
+    },
+    {
+      "id": "dhanmondi",
+      "bn": "ধানমন্ডি",
+      "en": "Dhanmondi",
+      "city": "dhaka",
+      "markets": {
+        "kawran": {
+          "km": 3,
+          "travel": 50
+        },
+        "mohammadpur": {
+          "km": 3.2,
+          "travel": 50
+        },
+        "jatrabari": {
+          "km": 8.5,
+          "travel": 105
+        },
+        "hatirpool": {
+          "km": 1.6,
+          "travel": 35
+        }
+      }
+    },
+    {
+      "id": "uttara",
+      "bn": "উত্তরা",
+      "en": "Uttara",
+      "city": "dhaka",
+      "markets": {
+        "kawran": {
+          "km": 14,
+          "travel": 160
+        },
+        "mohammadpur": {
+          "km": 15.5,
+          "travel": 175
+        },
+        "jatrabari": {
+          "km": 20,
+          "travel": 220
+        },
+        "hatirpool": {
+          "km": 16,
+          "travel": 180
+        }
+      }
+    },
+    {
+      "id": "mohammadpur-area",
+      "bn": "মোহাম্মদপুর",
+      "en": "Mohammadpur",
+      "city": "dhaka",
+      "markets": {
+        "kawran": {
+          "km": 4.8,
+          "travel": 70
+        },
+        "mohammadpur": {
+          "km": 1.1,
+          "travel": 30
+        },
+        "jatrabari": {
+          "km": 11,
+          "travel": 130
+        },
+        "hatirpool": {
+          "km": 4.2,
+          "travel": 60
+        }
+      }
+    },
+    {
+      "id": "agrabad",
+      "bn": "আগ্রাবাদ",
+      "en": "Agrabad",
+      "city": "ctg",
+      "markets": {
+        "reazuddin": {
+          "km": 3.2,
+          "travel": 50
+        },
+        "chawkbazar": {
+          "km": 5.5,
+          "travel": 75
+        },
+        "kazirdewri": {
+          "km": 4.1,
+          "travel": 60
+        }
+      }
+    },
+    {
+      "id": "gec",
+      "bn": "জিইসি মোড়",
+      "en": "GEC Circle",
+      "city": "ctg",
+      "markets": {
+        "reazuddin": {
+          "km": 3,
+          "travel": 50
+        },
+        "chawkbazar": {
+          "km": 2.6,
+          "travel": 45
+        },
+        "kazirdewri": {
+          "km": 1.8,
+          "travel": 40
+        }
+      }
+    },
+    {
+      "id": "halishahar",
+      "bn": "হালিশহর",
+      "en": "Halishahar",
+      "city": "ctg",
+      "markets": {
+        "reazuddin": {
+          "km": 6,
+          "travel": 80
+        },
+        "chawkbazar": {
+          "km": 8.4,
+          "travel": 105
+        },
+        "kazirdewri": {
+          "km": 7.2,
+          "travel": 90
+        }
+      }
+    },
+    {
+      "id": "boalia",
+      "bn": "বোয়ালিয়া",
+      "en": "Boalia",
+      "city": "rajshahi",
+      "markets": {
+        "shaheb": {
+          "km": 0.8,
+          "travel": 30
+        },
+        "laxmipur": {
+          "km": 2.4,
+          "travel": 45
+        },
+        "binodpur": {
+          "km": 4.5,
+          "travel": 65
+        }
+      }
+    },
+    {
+      "id": "uposhohor",
+      "bn": "উপশহর",
+      "en": "Uposhohor",
+      "city": "rajshahi",
+      "markets": {
+        "shaheb": {
+          "km": 3.6,
+          "travel": 55
+        },
+        "laxmipur": {
+          "km": 2.1,
+          "travel": 40
+        },
+        "binodpur": {
+          "km": 6,
+          "travel": 80
+        }
+      }
+    },
+    {
+      "id": "kazla",
+      "bn": "কাজলা",
+      "en": "Kazla",
+      "city": "rajshahi",
+      "markets": {
+        "shaheb": {
+          "km": 3,
+          "travel": 50
+        },
+        "laxmipur": {
+          "km": 4.8,
+          "travel": 70
+        },
+        "binodpur": {
+          "km": 1.5,
+          "travel": 35
+        }
+      }
+    }
+  ]
+}
