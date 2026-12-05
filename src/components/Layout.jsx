@@ -153,6 +153,25 @@ function HeaderTools({ align = "right" }) {
   );
 }
 
+/** Login (or, once logged in, the user's name → dashboard), shown at the top of every page. Demo only. */
+function AccountLink({ variant }) {
+  const { t, lang } = useLang();
+  const app = useApp();
+  const on = app.loggedIn;
+  const Icon = on ? LayoutDashboard : LogIn;
+  const text = on ? (lang === "bn" ? app.user.nameBn : app.user.nameEn) : t.nav.login;
+  const look =
+    variant === "rail"
+      ? `mx-2 mt-3 flex min-h-12 items-center justify-center gap-2.5 rounded-lg px-3 font-bold text-white ${on ? "bg-tarp-700 hover:brightness-110" : "bg-crate hover:bg-[#e06d12]"}`
+      : `inline-flex min-h-10 max-w-[55%] shrink-0 items-center gap-2 rounded-full px-4 text-sm font-bold text-white ${on ? "bg-tarp-700" : "bg-crate hover:bg-[#e06d12]"}`;
+  return (
+    <Link to={on ? "/dashboard" : "/login"} className={`press ${look}`}>
+      <Icon size={18} className="shrink-0" aria-hidden="true" />
+      <span className="truncate">{text}</span>
+    </Link>
+  );
+}
+
 /** Floating Bazar Bot + Calculator buttons on every page. */
 function Fabs() {
   const { t } = useLang();
@@ -222,16 +241,18 @@ export default function Layout() {
             <span className="block text-xs font-medium text-tarp-100">{t.appSub} · FTM</span>
           </span>
         </Link>
-        <div className="mx-2 mt-5 flex items-center gap-2">
+        <div className="mx-2 mt-6 flex items-center gap-2.5">
           <HeaderTools align="left" />
           <LangButton className="flex-1 justify-center" />
         </div>
+        <AccountLink variant="rail" />
+        <div className="mx-2 mt-5 h-px bg-white/20" aria-hidden="true" />
         <p className="mx-2 mt-auto rounded-md bg-tarp-700 px-3 py-2 text-xs font-medium text-tarp-100">{t.demoBanner}</p>
       </aside>
 
       <nav
         aria-label={t.navLabel}
-        className="fixed inset-x-0 bottom-0 z-40 bg-tarp-600 pb-[env(safe-area-inset-bottom)] lg:inset-x-auto lg:bottom-16 lg:left-4 lg:top-[136px] lg:w-[216px] lg:overflow-y-auto lg:bg-transparent lg:pb-0"
+        className="fixed inset-x-0 bottom-0 z-40 bg-tarp-600 pb-[env(safe-area-inset-bottom)] lg:inset-x-auto lg:bottom-16 lg:left-4 lg:top-[240px] lg:w-[216px] lg:overflow-y-auto lg:bg-transparent lg:pb-0"
       >
         <ul className="mx-auto grid max-w-3xl grid-cols-5 lg:max-w-none lg:grid-cols-1 lg:gap-0.5">
           {[...NAV, { to: "/more", key: "more", icon: Ellipsis, phone: true, phoneOnly: true }].map(({ to, key, icon: Icon, end, phone, phoneOnly }) => (
@@ -258,7 +279,10 @@ export default function Layout() {
         </ul>
       </nav>
 
-      <p className="bg-bamboo-100 px-4 pb-1 pt-3 text-center text-xs font-medium text-[#6b5320] lg:hidden">{t.demoBanner}</p>
+      <div className="flex items-center justify-between gap-3 bg-bamboo-100 px-4 pb-2.5 pt-4 lg:hidden">
+        <p className="min-w-0 text-xs font-medium text-[#6b5320]">{t.demoBanner}</p>
+        <AccountLink variant="strip" />
+      </div>
 
       <main id="main" tabIndex={-1} className="mx-auto min-w-0 max-w-5xl px-4 pb-44 pt-5 outline-none lg:px-10 lg:pb-24 lg:pt-10">
         <div key={pathname} className="page-enter">
